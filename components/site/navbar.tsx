@@ -39,10 +39,10 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b bg-[#0b1118]/95">
-      <div className="mx-auto flex h-[4.4rem] max-w-[92rem] items-center gap-6 px-5 sm:px-8 xl:px-10">
-        <Link href="/" className="focus-ring shrink-0" aria-label="Impact Horizon home">
+      <div className="mx-auto flex h-[4.4rem] max-w-[92rem] items-center gap-2 px-4 sm:gap-6 sm:px-8 xl:px-10">
+        <Link href="/" className="focus-ring min-w-0" aria-label="Impact Horizon home">
           <span className="display block text-[1.28rem] leading-none">Impact Horizon</span>
-          <span className="mt-1.5 block text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500">
+          <span className="mt-1.5 block truncate text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500">
             Corporate responsibility research
           </span>
         </Link>
@@ -60,7 +60,7 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center xl:ml-2">
+        <div className="ml-auto flex shrink-0 items-center xl:ml-2">
           <Link
             href="/search"
             className="focus-ring flex min-h-10 items-center gap-2 border-l border-white/15 px-4 text-sm text-slate-400 hover:text-white"
