@@ -9,6 +9,49 @@ import { CompanyLogo } from "@/components/impact/company-logo";
 import { GradeBadge } from "@/components/ui/primitives";
 import { InteractiveBarChart, InteractiveRadarChart } from "@/components/impact/charts";
 import { average } from "@/lib/industry-data";
+import { coverDescriptions } from "@/lib/publication-metadata";
+
+function ArticleProse({ body }: { body: string }) {
+  const blocks = body.trim().split(/\n\s*\n/);
+  return blocks.map((block, index) => {
+    const numbered = /^\d+\.\s/.test(block);
+    const bulleted = /^[-*]\s/.test(block);
+    if (
+      (numbered || bulleted) &&
+      index > 0 &&
+      (numbered ? /^\d+\.\s/ : /^[-*]\s/).test(blocks[index - 1])
+    )
+      return null;
+    if (numbered || bulleted) {
+      const marker = numbered ? /^\d+\.\s/ : /^[-*]\s/;
+      const items = [];
+      for (let cursor = index; cursor < blocks.length && marker.test(blocks[cursor]); cursor++) {
+        items.push(...blocks[cursor].split("\n").map((line) => line.replace(marker, "")));
+      }
+      const List = numbered ? "ol" : "ul";
+      return (
+        <List key={index} className={`${numbered ? "list-decimal" : "list-disc"} space-y-3 pl-6`}>
+          {items.map((item, i) => (
+            <li key={i}>{item}</li>
+          ))}
+        </List>
+      );
+    }
+    if (block.startsWith("> "))
+      return (
+        <blockquote key={index} className="border-l-2 border-cyan pl-5 italic">
+          {block.replace(/^>\s?/gm, "")}
+        </blockquote>
+      );
+    if (/^#{2,3}\s/.test(block))
+      return (
+        <h3 key={index} className="display text-xl">
+          {block.replace(/^#{2,3}\s/, "")}
+        </h3>
+      );
+    return <p key={index}>{block}</p>;
+  });
+}
 
 export function generateStaticParams() {
   return publications.map(({ slug }) => ({ slug }));
@@ -79,44 +122,51 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
       <ReadingProgress />
-      <header className="grid-bg border-b bg-gradient-to-br from-[#0a2233] via-ink to-[#07131f]">
+      <header className="border-b">
         <div className="page-shell pb-14 pt-10 md:pb-20">
           <Link href="/research" className="text-sm text-cyan">
             ← Back to Research
           </Link>
-          <div className="mt-10 grid items-end gap-10 xl:grid-cols-[minmax(0,1fr)_28rem]">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[.22em] text-cyan">
-                {article.type} · {article.date} · {article.read} read
+          <div className="mt-10 space-y-8">
+            <div className="mx-auto max-w-[74ch]">
+              <p className="flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold uppercase tracking-[.22em] text-cyan">
+                <span>
+                  {article.category} · {article.type}
+                </span>
               </p>
-              <h1 className="display mt-6 max-w-5xl text-5xl leading-[.98] md:text-7xl">
+              <h1 className="display mt-5 text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
                 {article.title}
               </h1>
               <p className="mt-8 max-w-4xl text-xl leading-9 text-slate-300 md:text-2xl">
                 {article.excerpt}
               </p>
-              <p className="mt-6 text-sm text-slate-500">
-                By {article.author} · {article.category} · {article.readingLevel}
+              <p className="mt-6 flex flex-wrap gap-x-4 gap-y-2 border-t pt-4 text-sm text-slate-300">
+                <span>By {article.author}</span>
+                <time dateTime={article.publishedAt}>{article.date}</time>
+                <span>{article.read} read</span>
               </p>
               <div className="mt-7">
                 <ResearchActions slug={article.slug} title={article.title} />
               </div>
             </div>
-            <figure>
-              <div className="relative aspect-[4/3] overflow-hidden border shadow-2xl shadow-black/30">
+            <figure className="mx-auto max-w-6xl">
+              <div className="relative aspect-[3/2] overflow-hidden sm:aspect-video">
                 <Image
                   src={article.cover}
                   fill
                   priority
-                  sizes="(max-width: 1280px) 100vw, 448px"
+                  sizes="(max-width: 1200px) 95vw, 1152px"
                   style={{ objectPosition: article.coverPosition }}
                   className="object-cover"
-                  alt={`Research cover for ${article.title}`}
+                  alt={coverDescriptions[article.slug] ?? article.title}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/65 via-transparent to-transparent" />
               </div>
               <figcaption className="mt-3 text-xs leading-5 text-slate-500">
-                Editorial research visual supporting {article.category.toLowerCase()} analysis.
+                {coverDescriptions[article.slug]}. Photo via{" "}
+                <a className="underline" href="https://unsplash.com/license">
+                  Unsplash
+                </a>
+                .
               </figcaption>
             </figure>
           </div>
@@ -129,7 +179,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <TableOfContents article={article} className="mt-5" />
         </details>
         <div className="grid gap-14 xl:grid-cols-[minmax(0,1fr)_19rem]">
-          <main className="min-w-0">
+          <div className="mx-auto w-full min-w-0 max-w-[74ch]">
             <section className="border-b py-14" aria-labelledby="research-design">
               <p className="text-xs uppercase tracking-[.2em] text-cyan">At a glance</p>
               <h2 id="research-design" className="display mt-4 text-4xl">
@@ -142,25 +192,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               </div>
             </section>
 
-            <div className="editorial-copy max-w-4xl text-lg leading-9 text-slate-300 md:text-xl">
+            <div className="text-[1.125rem] leading-[1.65] text-slate-200 md:text-[1.1875rem]">
               {article.sections.map((section, index) => (
                 <section
                   id={`section-${index + 1}`}
-                  className="scroll-mt-28 border-b py-14"
+                  className="scroll-mt-28 border-b py-9 md:py-11"
                   key={section.heading}
                 >
-                  <p className="text-xs font-semibold uppercase tracking-[.2em] text-cyan">
-                    {String(index + 1).padStart(2, "0")}
-                  </p>
-                  <h2 className="display mt-4 text-3xl text-white md:text-5xl">
-                    {section.heading}
-                  </h2>
+                  <h2 className="display text-2xl text-white md:text-3xl">{section.heading}</h2>
                   <div className="mt-7 space-y-6">
-                    {section.body.split("\n\n").map((paragraph) => (
-                      <p key={paragraph.slice(0, 56)}>{paragraph}</p>
-                    ))}
+                    <ArticleProse body={section.body} />
                   </div>
-                  {index === 1 && (
+                  {index === 1 && !section.body.includes(article.thesis) && (
                     <blockquote className="my-12 border-l-4 border-cyan pl-7 text-2xl font-medium leading-10 text-white md:text-3xl">
                       {article.thesis}
                       <footer className="mt-4 text-sm font-normal uppercase tracking-wider text-cyan">
@@ -170,7 +213,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   )}
                   {index === 3 && <EvidenceProcess />}
                   {index === 4 && (
-                    <div className="my-12 grid gap-6 lg:grid-cols-2">
+                    <div className="my-8 grid gap-6">
                       <figure className="min-w-0 border-y py-6">
                         <InteractiveBarChart
                           title="Case-study company scores"
@@ -202,6 +245,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               ))}
             </div>
 
+            <section className="border-b py-8" aria-label="About the author">
+              <h2 className="display text-2xl">About the author</h2>
+              <p className="mt-3 font-semibold">{article.author}</p>
+              <p className="mt-2 leading-7 text-slate-400">
+                {author?.bio ??
+                  (article.author === "Impact Horizon Research Team"
+                    ? "The Impact Horizon Research Team researches corporate responsibility and publishes the methodology used to evaluate company disclosures."
+                    : "Contributor to Impact Horizon’s research library.")}
+              </p>
+            </section>
             <section id="sources" className="scroll-mt-28 border-b py-14">
               <p className="text-xs uppercase tracking-[.2em] text-cyan">Sources and references</p>
               <h2 className="display mt-4 text-4xl md:text-5xl">Follow the evidence.</h2>
@@ -317,7 +370,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <strong className="mt-2 block group-hover:text-cyan">{next.title}</strong>
               </Link>
             </nav>
-          </main>
+          </div>
 
           <aside className="hidden xl:block">
             <div className="sticky top-28 space-y-7">

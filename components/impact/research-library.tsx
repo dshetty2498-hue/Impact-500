@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { publications } from "@/lib/data";
+import { coverDescriptions, newestFirst } from "@/lib/publication-metadata";
 
 export function ResearchLibrary() {
   const [query, setQuery] = useState("");
@@ -14,7 +15,7 @@ export function ResearchLibrary() {
   const years = ["All", ...new Set(publications.map((article) => article.publishedAt.slice(0, 4)))];
   const results = useMemo(
     () =>
-      publications.filter(
+      newestFirst(publications).filter(
         (article) =>
           (category === "All" || article.category === category) &&
           (year === "All" || article.publishedAt.startsWith(year)) &&
@@ -74,7 +75,7 @@ export function ResearchLibrary() {
             <div className="relative aspect-[16/10] overflow-hidden bg-panel">
               <Image
                 src={article.cover}
-                alt=""
+                alt={coverDescriptions[article.slug] ?? article.title}
                 fill
                 sizes="(max-width: 768px) 100vw, 33vw"
                 className="object-cover opacity-80 transition group-hover:opacity-100"
@@ -82,8 +83,10 @@ export function ResearchLibrary() {
               />
             </div>
             <div>
-              <p className="text-xs uppercase tracking-wider text-cyan">
-                {article.category} · {article.date}
+              <p className="flex flex-wrap gap-x-4 gap-y-2 text-xs uppercase tracking-wider text-cyan">
+                <span>{article.category}</span>
+                <time dateTime={article.publishedAt}>{article.date}</time>
+                <span>{article.read} read</span>
               </p>
               <h2 className="display mt-3 text-2xl leading-tight group-hover:text-cyan">
                 {article.title}

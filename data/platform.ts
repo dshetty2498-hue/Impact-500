@@ -11,6 +11,7 @@ import { supplementalCompanies, supplementalIndustries } from "@/data/fortune-su
 import { fortune5002026, fortune500LeadershipMeta } from "@/data/fortune-500-2026.generated";
 import { companyFoundings } from "@/data/company-foundings.generated";
 import { gradeForScore } from "@/lib/grading";
+import { reportPhotographs } from "@/lib/publication-metadata";
 import { validateCompanyLeadership } from "@/lib/leadership-validation";
 import { industrySlug, normalizeIndustryName, validateIndustryRegistry } from "@/lib/industry-data";
 import { validateCompanyIntelligence } from "@/lib/company-intelligence";
@@ -1307,7 +1308,7 @@ export const reportRecords: AnnualReport[] = reportCatalog.map(
     summary,
     href: `/research/${slug}`,
     pdf: "/reports/impact-horizon-annual-report-2026.pdf",
-    cover: "/images/research-cover.png",
+    cover: reportPhotographs[slug],
     citation: `Impact500 Institute. (2026). ${title}.`,
   }),
 );

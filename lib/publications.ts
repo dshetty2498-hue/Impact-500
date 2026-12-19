@@ -7,6 +7,7 @@ import type {
   ResearchPublication,
 } from "@/lib/domain/types";
 import { average, median } from "@/lib/industry-data";
+import { formatPublicationDate, reportPhotographs } from "@/lib/publication-metadata";
 
 type TopicConfig = {
   question: string;
@@ -498,7 +499,7 @@ function createPublication(
   );
   return {
     ...base,
-    cover: config.cover ?? base.cover,
+    cover: reportPhotographs[base.slug] ?? config.cover ?? base.cover,
     readMinutes: Math.max(base.readMinutes, 28),
     read: `${Math.max(base.readMinutes, 28)} min`,
     sections,
@@ -534,9 +535,7 @@ const reportArticles: ResearchArticle[] = reportRecords.map((report) => ({
   excerpt: report.summary,
   author: "Impact Horizon Research Team",
   publishedAt: report.publishedAt,
-  date: new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" }).format(
-    new Date(`${report.publishedAt}T00:00:00Z`),
-  ),
+  date: formatPublicationDate(report.publishedAt),
   readMinutes: 30,
   read: "30 min",
   readingLevel: "Professional / Grade 11–12",

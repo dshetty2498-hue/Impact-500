@@ -1,8 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, BookOpen, Calendar, Clock, Download, FileText, Quote } from "lucide-react";
-import { reports, research } from "@/lib/data";
+import { publications, reports as reportRecords } from "@/lib/data";
 import { pageMetadata } from "@/lib/metadata";
+import { coverDescriptions, formatPublicationDate, newestFirst } from "@/lib/publication-metadata";
 import { SectionTitle } from "@/components/ui/primitives";
 
 export const metadata = pageMetadata(
@@ -22,6 +23,7 @@ const formats = [
 ];
 
 export default function PublicationsPage() {
+  const reports = newestFirst(reportRecords);
   return (
     <main className="page-shell">
       <SectionTitle
@@ -93,7 +95,7 @@ export default function PublicationsPage() {
           </p>
         </div>
         <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {reports.map((report, index) => (
+          {reports.map((report) => (
             <article
               id={report.slug}
               key={report.slug}
@@ -102,7 +104,7 @@ export default function PublicationsPage() {
               <div className="relative aspect-[16/8] overflow-hidden">
                 <Image
                   src={report.cover}
-                  alt={`${report.title} cover`}
+                  alt={coverDescriptions[report.slug] ?? report.title}
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover opacity-65 transition duration-500 group-hover:scale-105 group-hover:opacity-80"
@@ -113,16 +115,22 @@ export default function PublicationsPage() {
                 </span>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-semibold leading-snug">{report.title}</h3>
+                <h3 className="text-xl font-semibold leading-snug">
+                  <Link href={report.href} className="hover:text-cyan">
+                    {report.title}
+                  </Link>
+                </h3>
                 <p className="mt-3 text-sm leading-6 text-slate-400">{report.summary}</p>
                 <div className="mt-5 flex flex-wrap gap-4 text-xs text-slate-500">
                   <span className="flex items-center gap-1.5">
                     <Calendar className="size-3.5" />
-                    {report.publishedAt}
+                    <time dateTime={report.publishedAt}>
+                      {formatPublicationDate(report.publishedAt)}
+                    </time>
                   </span>
                   <span className="flex items-center gap-1.5">
                     <Clock className="size-3.5" />
-                    {12 + (index % 5) * 3} min read
+                    {publications.find((article) => article.slug === report.slug)?.read} read
                   </span>
                 </div>
                 <div className="mt-6 flex gap-2">
@@ -152,13 +160,19 @@ export default function PublicationsPage() {
       <section className="mt-20">
         <p className="text-xs uppercase tracking-[.2em] text-cyan">Latest releases</p>
         <div className="mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-          {research.map((item) => (
+          {newestFirst(publications.filter((item) => !item.isReport)).map((item) => (
             <Link key={item.slug} href={`/research/${item.slug}`} className="premium-card group">
+              <div className="relative mb-5 aspect-video overflow-hidden">
+                <Image src={item.cover} alt={coverDescriptions[item.slug] ?? item.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+              </div>
               <span className="text-xs uppercase tracking-wider text-cyan">{item.type}</span>
               <h2 className="mt-6 text-xl font-semibold leading-snug group-hover:text-cyan">
                 {item.title}
               </h2>
               <p className="mt-4 text-sm leading-6 text-slate-400">{item.excerpt}</p>
+              <p className="mt-4 flex flex-wrap gap-3 text-xs text-slate-400">
+                <time dateTime={item.publishedAt}>{item.date}</time><span>{item.read} read</span>
+              </p>
               <span className="mt-7 flex items-center gap-2 text-sm font-semibold text-cyan">
                 View publication <ArrowRight className="size-4" />
               </span>
