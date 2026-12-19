@@ -278,7 +278,6 @@ export default function HomePage() {
                   <Image
                     src={research[0].cover}
                     fill
-                    priority
                     sizes="(max-width:1024px) 100vw, 65vw"
                     style={{ objectPosition: research[0].coverPosition }}
                     className="object-cover opacity-80 transition group-hover:opacity-100"
