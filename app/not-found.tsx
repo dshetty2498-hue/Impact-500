@@ -7,9 +7,14 @@ export default function NotFound() {
       <p className="mt-5 text-zinc-400">
         The research you requested may have moved or is no longer published.
       </p>
-      <Link className="mt-8 inline-block rounded-lg bg-accent px-5 py-3" href="/">
-        Return home
-      </Link>
+      <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <Link className="button-primary" href="/search">
+          Search Impact Horizon
+        </Link>
+        <Link className="button-secondary" href="/">
+          Return home
+        </Link>
+      </div>
     </section>
   );
 }

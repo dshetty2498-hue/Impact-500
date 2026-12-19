@@ -38,7 +38,7 @@ export default function HomePage() {
   return (
     <>
       <section className="border-b bg-[#0d151e]">
-        <div className="mx-auto grid max-w-[88rem] gap-12 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-[1.35fr_.65fr] lg:items-end xl:px-10">
+        <div className="mx-auto grid max-w-[88rem] gap-10 px-5 py-12 sm:px-8 md:py-20 lg:grid-cols-[1.1fr_.9fr] lg:items-center xl:px-10">
           <div>
             <p className="editorial-kicker">Independent research institute · 2026 index</p>
             <Link
@@ -48,18 +48,41 @@ export default function HomePage() {
               Latest Research Cycle: {currentResearchCycle.dateLabel} ·{" "}
               {currentResearchCycle.status === "complete" ? "Complete" : "Updating"}
             </Link>
-            <h1 className="display mt-6 max-w-5xl text-5xl leading-[.98] sm:text-6xl lg:text-[5.25rem]">
-              Impact Horizon
+            <h1 className="display mt-6 max-w-[15ch] text-4xl leading-[1.06] sm:text-6xl lg:text-[4.35rem]">
+              Corporate responsibility, backed by evidence.
             </h1>
-            <p className="display mt-4 max-w-4xl text-3xl leading-tight text-slate-300 sm:text-4xl">
-              Corporate responsibility research, made transparent.
-            </p>
             <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-400">
               We turn public disclosures, filings, and reported outcomes into comparable research on
               America&apos;s largest companies—so readers can see the evidence behind every finding.
             </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/research" className="button-primary">
+                Explore research <ArrowRight className="size-4" />
+              </Link>
+              <Link href="/leaderboard" className="button-secondary">
+                Browse companies
+              </Link>
+            </div>
           </div>
-          <dl className="grid grid-cols-2 border-y lg:grid-cols-1">
+          <figure>
+            <div className="relative aspect-[4/3] overflow-hidden">
+              <Image
+                src="/images/research/photo-1.jpg"
+                alt="Glass office towers viewed from street level"
+                fill
+                priority
+                sizes="(max-width: 1023px) 95vw, 600px"
+                className="object-cover"
+              />
+            </div>
+            <figcaption className="mt-3 text-xs text-slate-400">
+              Photo via{" "}
+              <a href="https://unsplash.com/license" className="underline">
+                Unsplash
+              </a>
+            </figcaption>
+          </figure>
+          <dl className="grid grid-cols-2 gap-x-5 border-y sm:grid-cols-4 lg:col-span-2">
             <Stat value={companies.length.toLocaleString()} label="Company profiles" />
             <Stat
               value={String(new Set(companies.map((company) => company.industry)).size)}
@@ -279,7 +302,8 @@ export default function HomePage() {
                   className="group block py-6 first:pt-0"
                 >
                   <p className="text-[.68rem] uppercase tracking-wider text-cyan">
-                    {article.category} · {article.read}
+                    {article.category} · {article.read} ·{" "}
+                    <time dateTime={article.publishedAt}>{article.date}</time>
                   </p>
                   <h3 className="mt-3 text-xl font-semibold leading-snug group-hover:text-cyan">
                     {article.title}

@@ -305,7 +305,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <div className="mt-7 grid gap-5 md:grid-cols-2">
                 {related.map((item) => (
                   <Link href={`/research/${item.slug}`} key={item.slug} className="premium-card">
+                    <div className="relative mb-4 aspect-video overflow-hidden rounded-sm">
+                      <Image
+                        src={item.cover}
+                        alt={coverDescriptions[item.slug] ?? item.title}
+                        fill
+                        sizes="(max-width: 768px) 90vw, 350px"
+                        className="object-cover"
+                      />
+                    </div>
                     <span className="text-xs uppercase tracking-wider text-cyan">{item.type}</span>
+                    <time className="mt-1 block text-xs text-slate-400" dateTime={item.publishedAt}>
+                      {item.date}
+                    </time>
                     <strong className="mt-4 block text-xl">{item.title}</strong>
                     <p className="mt-3 text-sm leading-6 text-slate-400">{item.excerpt}</p>
                   </Link>
@@ -378,22 +390,6 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 <p className="text-xs uppercase tracking-wider text-cyan">On this page</p>
                 <TableOfContents article={article} className="mt-4" />
               </nav>
-              {author && (
-                <section className="border-t pt-6">
-                  <p className="text-xs uppercase tracking-wider text-slate-500">
-                    About the author
-                  </p>
-                  <h2 className="mt-4 font-semibold">{author.name}</h2>
-                  <p className="mt-1 text-xs text-cyan">{author.role}</p>
-                  <p className="mt-4 line-clamp-6 text-sm leading-6 text-slate-500">{author.bio}</p>
-                  <Link
-                    href={`/team#${author.slug}`}
-                    className="mt-4 inline-block text-xs text-cyan"
-                  >
-                    Research profile →
-                  </Link>
-                </section>
-              )}
             </div>
           </aside>
         </div>
