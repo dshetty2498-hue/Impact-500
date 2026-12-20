@@ -25,6 +25,12 @@ export function Footer() {
         <div>
           <h2 className="text-sm font-medium">Quick links</h2>
           <div className="mt-4 grid gap-2">
+            <Link
+              href="/annual-reports"
+              className="focus-ring w-fit text-sm text-zinc-400 hover:text-white"
+            >
+              Annual Reports
+            </Link>
             {navItems.slice(0, 6).map(([l, h]) => (
               <Link
                 className="focus-ring w-fit text-sm text-zinc-400 hover:translate-x-0.5 hover:text-white"

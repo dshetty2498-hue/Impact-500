@@ -2,6 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+@media print {
+  body:has(.annual-edition) {
+    background: white;
+    color: #17212c;
+  }
+  body:has(.annual-edition) #content {
+    min-height: 0;
+  }
+  body:has(.annual-edition) header:not(.annual-edition header),
+  body:has(.annual-edition) footer,
+  body:has(.annual-edition) aside,
+  body:has(.annual-edition) .annual-actions {
+    display: none !important;
+  }
+  .annual-edition,
+  .annual-edition * {
+    color: #17212c !important;
+  }
+  .annual-edition .surface-card,
+  .annual-edition .bg-panel {
+    background: white;
+  }
+  .annual-edition figure,
+  .annual-edition blockquote,
+  .annual-edition tr {
+    break-inside: avoid;
+  }
+  .annual-edition h2,
+  .annual-edition h3 {
+    break-after: avoid;
+  }
+  .annual-edition {
+    padding: 0;
+    print-color-adjust: exact;
+  }
+}
+
 .high-contrast {
   filter: contrast(1.18);
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { publications, companies, industries, team } from "@/lib/data";
 import { articleMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
 import { ReadingProgress, ResearchActions } from "@/components/impact/research-tools";
@@ -75,6 +75,8 @@ export async function generateMetadata({
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (slug === "annual-outlook-2025") permanentRedirect("/annual-reports/2025");
+  if (slug === "impact-horizon-2026") permanentRedirect("/annual-reports/2026");
   const article = publications.find((item) => item.slug === slug);
   if (!article) notFound();
   const articleIndex = publications.findIndex((item) => item.slug === slug);
