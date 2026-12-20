@@ -8,14 +8,15 @@ import { cn } from "@/lib/utils";
 
 const links = [
   ["Home", "/"],
-  ["Leaderboard", "/leaderboard"],
+  ["Public Index", "/public-index"],
   ["Industries", "/industries"],
   ["Compare", "/compare"],
   ["Map", "/map"],
   ["Research", "/research"],
+  ["Research Notebook", "/research-notebook"],
   ["Reports", "/publications"],
   ["Methodology", "/methodology"],
-  ["About", "/about"],
+  ["Research Institute", "/about"],
 ] as const;
 
 export function Navbar() {
@@ -44,7 +45,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b bg-[#0b1118]">
       <div className="mx-auto flex h-[4.4rem] max-w-[92rem] items-center gap-2 px-4 sm:gap-6 sm:px-8 xl:px-10">
-        <Link href="/" className="focus-ring min-w-0">
+        <Link href="/" prefetch={false} className="focus-ring min-w-0">
           <span className="display block text-[1.28rem] leading-none">Impact Horizon</span>
           <span className="mt-1.5 hidden truncate text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500 sm:block">
             Corporate responsibility research
@@ -57,6 +58,7 @@ export function Navbar() {
             <Link
               key={href}
               href={href}
+              prefetch={false}
               aria-current={active(href) ? "page" : undefined}
               className={cn("nav-link", active(href) && "nav-link-active")}
             >
@@ -68,6 +70,7 @@ export function Navbar() {
         <div className="ml-auto flex shrink-0 items-center xl:ml-2">
           <Link
             href="/search"
+            prefetch={false}
             className="focus-ring flex min-h-10 items-center gap-2 border-l border-white/15 px-4 text-sm text-slate-400 hover:text-white"
             aria-label="Search Impact Horizon"
           >
@@ -97,6 +100,7 @@ export function Navbar() {
             <Link
               href={href}
               key={href}
+              prefetch={false}
               className={cn(
                 "focus-ring flex items-center justify-between border-b py-4 text-base",
                 active(href) ? "text-cyan" : "text-slate-200",

@@ -7,10 +7,12 @@ import { useEffect, useState } from "react";
 
 const labels: Record<string, string> = {
   companies: "Companies",
-  research: "Research",
   publications: "Reports",
   annual: "Annual report",
   leaderboard: "Leaderboard",
+  "public-index": "Public Index",
+  "research-notebook": "Research Notebook",
+  research: "Research",
   explorer: "Data explorer",
   map: "Headquarters map",
 };

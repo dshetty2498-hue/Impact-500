@@ -26,7 +26,7 @@ export default function AnnualReports() {
           </p>
         </header>
         <div className={styles.archiveGrid}>
-          {annualReports.map((report) => (
+          {annualReports.map((report, index) => (
             <article key={report.year} className={styles.editionCard}>
               <div className={styles.thumbnail}>
                 <Image
@@ -34,6 +34,7 @@ export default function AnnualReports() {
                   alt={report.alt}
                   fill
                   priority
+                  fetchPriority={index === 0 ? "high" : "auto"}
                   sizes="(max-width: 760px) 100vw, 560px"
                 />
                 <span>{report.year}</span>

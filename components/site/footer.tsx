@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { navItems } from "@/lib/data";
 import { Newsletter } from "@/components/site/newsletter";
 import { instituteLinks } from "@/components/institute/institute-nav";
 import { currentResearchCycle } from "@/data/research-cycles";
@@ -31,7 +30,12 @@ export function Footer() {
             >
               Annual Reports
             </Link>
-            {navItems.slice(0, 6).map(([l, h]) => (
+            {[
+              ["Public Index", "/public-index"],
+              ["Research Notebook", "/research-notebook"],
+              ["Research Library", "/research"],
+              ["Research Institute", "/about"],
+            ].map(([l, h]) => (
               <Link
                 className="focus-ring w-fit text-sm text-zinc-400 hover:translate-x-0.5 hover:text-white"
                 href={h}

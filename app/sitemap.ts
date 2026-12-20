@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/leaderboard",
+    "/public-index",
     "/companies",
     "/compare",
     "/explorer",
@@ -14,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/dashboard",
     "/map",
     "/research",
+    "/research-notebook",
     "/publications",
     "/insights",
     "/trends",

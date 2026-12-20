@@ -1,7 +1,9 @@
 import Link from "next/link";
 
 export const instituteLinks = [
-  ["Overview", "/about"],
+  ["Research Institute", "/about"],
+  ["Research Notebook", "/research-notebook"],
+  ["Public Index", "/public-index"],
   ["Founder", "/founder"],
   ["Building Impact500", "/building-impact-horizon"],
   ["Team", "/team"],

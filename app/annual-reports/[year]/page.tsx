@@ -69,6 +69,7 @@ function Cover({ report }: { report: AnnualEdition }) {
           src={report.cover}
           fill
           priority
+          fetchPriority="high"
           quality={85}
           sizes="100vw"
         />

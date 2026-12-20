@@ -1,5 +1,3 @@
-"use client";
-
 import { ClerkProvider } from "@clerk/nextjs";
 import { MemberDataProvider } from "@/components/member/member-data";
 

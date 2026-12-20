@@ -17,7 +17,7 @@ import { TeamGrid } from "@/components/impact/team-grid";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "About Impact500",
+  "Research Institute",
   "Corporate responsibility research for the modern economy.",
   "/about",
 );
@@ -94,7 +94,7 @@ export default function About() {
         <div className="page-shell pb-20 pt-10">
           <InstituteNav />
           <p className="mt-16 text-xs font-semibold uppercase tracking-[.3em] text-emerald-400">
-            About Impact500
+            Research Institute
           </p>
           <h1 className="display mt-6 max-w-5xl text-5xl leading-[.98] sm:text-7xl lg:text-[5.4rem]">
             Corporate Responsibility Research for the Modern Economy.
@@ -113,7 +113,7 @@ export default function About() {
         </div>
       </section>
 
-      <div className="page-shell space-y-24">
+      <div className="page-shell space-y-24 overflow-x-clip">
         <section className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[.24em] text-cyan">Our story</p>
