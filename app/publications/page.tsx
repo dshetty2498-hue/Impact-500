@@ -36,11 +36,17 @@ export default function PublicationsPage() {
         text="A growing collection of decision-ready publications, from executive briefs to the institute’s flagship annual assessment."
       />
       <div className="mt-10 flex flex-wrap gap-2">
-        {formats.map((format) => (
-          <span key={format} className="chip">
-            {format}
-          </span>
-        ))}
+        {formats.map((format) =>
+          format === "Annual Reports" ? (
+            <Link key={format} className="chip text-cyan" href="/annual-reports">
+              Annual Reports <ArrowRight className="size-3.5" />
+            </Link>
+          ) : (
+            <span key={format} className="chip">
+              {format}
+            </span>
+          ),
+        )}
       </div>
       <section className="mt-16 grid gap-6 lg:grid-cols-[1.25fr_.75fr]">
         <article className="grid-bg rounded-[2rem] border bg-gradient-to-br from-accent/25 to-panel p-8 md:p-12">
@@ -163,7 +169,13 @@ export default function PublicationsPage() {
           {newestFirst(publications.filter((item) => !item.isReport)).map((item) => (
             <Link key={item.slug} href={`/research/${item.slug}`} className="premium-card group">
               <div className="relative mb-5 aspect-video overflow-hidden">
-                <Image src={item.cover} alt={coverDescriptions[item.slug] ?? item.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+                <Image
+                  src={item.cover}
+                  alt={coverDescriptions[item.slug] ?? item.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
               </div>
               <span className="text-xs uppercase tracking-wider text-cyan">{item.type}</span>
               <h2 className="mt-6 text-xl font-semibold leading-snug group-hover:text-cyan">
@@ -171,7 +183,8 @@ export default function PublicationsPage() {
               </h2>
               <p className="mt-4 text-sm leading-6 text-slate-400">{item.excerpt}</p>
               <p className="mt-4 flex flex-wrap gap-3 text-xs text-slate-400">
-                <time dateTime={item.publishedAt}>{item.date}</time><span>{item.read} read</span>
+                <time dateTime={item.publishedAt}>{item.date}</time>
+                <span>{item.read} read</span>
               </p>
               <span className="mt-7 flex items-center gap-2 text-sm font-semibold text-cyan">
                 View publication <ArrowRight className="size-4" />

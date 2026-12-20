@@ -64,7 +64,7 @@ export function AccessibilityControls() {
     return () => window.removeEventListener("keydown", close);
   }, [open]);
   return (
-    <div className="fixed bottom-4 left-4 z-50 print:hidden">
+    <div className="accessibility-widget fixed bottom-4 left-4 z-50 print:hidden">
       <button
         ref={triggerRef}
         onClick={() => setOpen((value) => !value)}

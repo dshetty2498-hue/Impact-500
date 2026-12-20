@@ -1,9 +1,17 @@
+export const editionPdf = (year: number) => `/reports/impact-horizon-${year}-digital-edition.pdf`;
+
+// Estimated from the edited text of the digital editions.
+export const annualReadingMinutes: Record<string, number> = {
+  "annual-outlook-2025": 5,
+  "impact-horizon-2026": 5,
+};
+
 export const reportPhotographs: Record<string, string> = {
-  "annual-outlook-2025": "/images/research/photo-1.jpg",
+  "annual-outlook-2025": "/images/annual/2025.jpg",
   "ai-accountability": "/images/research/photo-2.jpg",
   "credible-climate": "/images/research/photo-3.jpg",
   "retail-workforce-signal": "/images/research/photo-4.jpg",
-  "impact-horizon-2026": "/images/research/photo-5.jpg",
+  "impact-horizon-2026": "/images/annual/2026.jpg",
   "technology-outlook": "/images/research/photo-6.jpg",
   "healthcare-benchmark": "/images/research/photo-7.jpg",
   "energy-sustainability": "/images/research/photo-8.jpg",
@@ -28,11 +36,11 @@ export function newestFirst<T extends { publishedAt: string }>(items: readonly T
 }
 
 export const coverDescriptions: Record<string, string> = {
-  "annual-outlook-2025": "Glass office towers viewed from street level",
+  "annual-outlook-2025": "Wind turbines on a ridge above vineyards in Mölsheim at sunset",
   "ai-accountability": "Rows of equipment in a data center",
   "credible-climate": "Wind turbines in an open landscape",
   "retail-workforce-signal": "Clothing racks and displays inside a shop",
-  "impact-horizon-2026": "Shared office interior",
+  "impact-horizon-2026": "Late sunlight reflects off the glass office towers of Manhattan",
   "technology-outlook": "Close-up of electronic circuitry",
   "healthcare-benchmark": "Hospital building",
   "energy-sustainability": "Electricity infrastructure and power lines",

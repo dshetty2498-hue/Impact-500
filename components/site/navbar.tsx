@@ -22,7 +22,11 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const path = usePathname();
   const active = (href: string) =>
-    href === "/" ? path === "/" : path === href || path.startsWith(`${href}/`);
+    href === "/"
+      ? path === "/"
+      : path === href ||
+        path.startsWith(`${href}/`) ||
+        (href === "/publications" && path.startsWith("/annual-reports"));
 
   useEffect(() => setOpen(false), [path]);
   useEffect(() => {
@@ -38,13 +42,14 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b bg-[#0b1118]/95">
+    <header className="sticky top-0 z-50 border-b bg-[#0b1118]">
       <div className="mx-auto flex h-[4.4rem] max-w-[92rem] items-center gap-2 px-4 sm:gap-6 sm:px-8 xl:px-10">
-        <Link href="/" className="focus-ring min-w-0" aria-label="Impact Horizon home">
+        <Link href="/" className="focus-ring min-w-0">
           <span className="display block text-[1.28rem] leading-none">Impact Horizon</span>
-          <span className="mt-1.5 block truncate text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500">
+          <span className="mt-1.5 hidden truncate text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500 sm:block">
             Corporate responsibility research
           </span>
+          <span className="sr-only"> Home</span>
         </Link>
 
         <nav className="ml-auto hidden items-stretch gap-2 xl:flex" aria-label="Main navigation">

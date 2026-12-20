@@ -86,7 +86,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <ResearchCycleNotice cycle={currentResearchCycle} previousCycle={previousResearchCycle} />
           <Footer />
           <AccessibilityControls />
-          <Analytics />
+          {process.env.VERCEL === "1" && <Analytics />}
         </AuthShell>
       </body>
     </html>

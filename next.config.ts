@@ -19,6 +19,21 @@ const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   experimental: { optimizePackageImports: ["lucide-react", "recharts"] },
   poweredByHeader: false,
+  async redirects() {
+    return [
+      { source: "/annual-report", destination: "/annual-reports/2026", permanent: true },
+      {
+        source: "/research/annual-outlook-2025",
+        destination: "/annual-reports/2025",
+        permanent: true,
+      },
+      {
+        source: "/research/impact-horizon-2026",
+        destination: "/annual-reports/2026",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

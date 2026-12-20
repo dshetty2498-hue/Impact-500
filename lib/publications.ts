@@ -7,7 +7,11 @@ import type {
   ResearchPublication,
 } from "@/lib/domain/types";
 import { average, median } from "@/lib/industry-data";
-import { formatPublicationDate, reportPhotographs } from "@/lib/publication-metadata";
+import {
+  annualReadingMinutes,
+  formatPublicationDate,
+  reportPhotographs,
+} from "@/lib/publication-metadata";
 
 type TopicConfig = {
   question: string;
@@ -497,11 +501,12 @@ function createPublication(
       category: "Corporate Sources" as const,
     })),
   );
+  const readMinutes = annualReadingMinutes[base.slug] ?? Math.max(base.readMinutes, 28);
   return {
     ...base,
     cover: reportPhotographs[base.slug] ?? config.cover ?? base.cover,
-    readMinutes: Math.max(base.readMinutes, 28),
-    read: `${Math.max(base.readMinutes, 28)} min`,
+    readMinutes,
+    read: `${readMinutes} min`,
     sections,
     keyTakeaways: findings.slice(0, 3).map((finding) => finding.finding),
     researchQuestion: config.question,

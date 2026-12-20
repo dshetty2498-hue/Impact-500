@@ -35,7 +35,7 @@ export function PageTools() {
 
   return (
     <>
-      {segments.length > 0 && (
+      {segments.length > 0 && segments[0] !== "annual-reports" && (
         <div className="border-b border-white/[.06] bg-white/[.012]">
           <nav
             aria-label="Breadcrumb"
@@ -65,11 +65,11 @@ export function PageTools() {
           </nav>
         </div>
       )}
-      {showTop && (
+      {showTop && segments[0] !== "annual-reports" && (
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="focus-ring fixed bottom-5 right-5 z-40 grid size-11 place-items-center rounded-full border border-white/15 bg-panel/95 text-slate-300 shadow-xl backdrop-blur hover:-translate-y-0.5 hover:border-cyan/40 hover:text-white"
+          className="focus-ring fixed bottom-5 right-5 z-40 grid size-11 place-items-center rounded-full border border-white/15 bg-panel/95 text-slate-300 shadow-xl backdrop-blur hover:-translate-y-0.5 hover:border-cyan/40 hover:text-white print:hidden"
           aria-label="Back to top"
         >
           <ArrowUp className="size-4" />

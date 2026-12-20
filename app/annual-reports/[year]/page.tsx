@@ -1,335 +1,398 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { annual2025 } from "@/data/annual-2025";
-import { annual2026 } from "@/data/annual-2026";
-import { companies, industries, publications, research, team } from "@/lib/data";
-import { currentResearchCycle } from "@/data/research-cycles";
-import { AnnualPrint } from "@/components/impact/annual-print";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Download } from "lucide-react";
+import {
+  annualReports,
+  founder,
+  framework,
+  publicationFor,
+  reportFor,
+  type AnnualEdition,
+} from "@/lib/annual-reports";
+import { team } from "@/lib/data";
+import { articleMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
+import { coverDescriptions } from "@/lib/publication-metadata";
+import { ReportContents, ReportNumber } from "@/components/impact/annual-print";
+import { FrameworkChart, IndustryChart, OutputChart } from "../figures";
+import styles from "../annual.module.css";
+
+type Props = { params: Promise<{ year: string }> };
 
 export function generateStaticParams() {
-  return [{ year: "2025" }, { year: "2026" }];
-}
-export async function generateMetadata({ params }: { params: Promise<{ year: string }> }) {
-  const report = (await params).year === "2025" ? annual2025 : annual2026;
-  return { title: report.title, description: report.tagline };
+  return annualReports.map(({ year }) => ({ year: String(year) }));
 }
 
-const sections = [
-  "Mission and vision",
-  "Year at a glance",
-  "Impact metrics",
-  "Milestones",
-  "Programs and initiatives",
-  "Stories and financials",
-  "Team and supporters",
-  "Looking ahead",
-];
-const published = (year: number) =>
-  publications.filter((item) => item.publishedAt.startsWith(String(year)));
-
-export default async function AnnualEdition({ params }: { params: Promise<{ year: string }> }) {
-  const { year } = await params;
-  if (year !== "2025" && year !== "2026") notFound();
-  const latest = year === "2026";
-  const report = latest ? annual2026 : annual2025;
-  const original = research.find((item) => item.slug === "annual-outlook-2025")!;
-  const previousCount = published(2025).length;
-  const currentCount = published(2026).length;
-  const founder = team.find((member) => member.slug === "daksh-shetty");
-  const stats = latest
-    ? [
-        [currentCount, "Catalog publications"],
-        [companies.length, "Company profiles"],
-        [industries.length, "Industries"],
-      ]
-    : [[previousCount, "Catalog publications"]];
-  return (
-    <article className="annual-edition page-shell">
-      <Link href="/annual-reports" className="text-sm text-cyan">
-        ← Annual reports
-      </Link>
-      <header className="mt-8 grid items-center gap-8 border-y py-8 lg:grid-cols-2">
-        <div>
-          <p className="editorial-kicker">{year} edition</p>
-          <h1 className="display mt-4 text-4xl leading-tight sm:text-6xl">{report.title}</h1>
-          <p className="mt-5 text-xl text-slate-300">{report.tagline}</p>
-          {!latest && (
-            <p className="mt-4 text-sm text-slate-400">
-              {original.author} · <time dateTime={original.publishedAt}>{original.date}</time>
-            </p>
-          )}
-          <div className="annual-actions mt-6">
-            <AnnualPrint />
-          </div>
-          {latest && (
-            <a
-              className="annual-actions mt-3 inline-block text-sm text-cyan underline"
-              href="/reports/impact-horizon-annual-report-2026.pdf"
-              download
-            >
-              Download original 2026 PDF
-            </a>
-          )}
-        </div>
-        <figure>
-          <div className="relative aspect-video overflow-hidden">
-            <Image
-              src={report.cover}
-              alt={report.alt}
-              fill
-              priority
-              sizes="(max-width: 1023px) 95vw, 640px"
-              className="object-cover"
-            />
-          </div>
-          <figcaption className="mt-2 text-xs text-slate-400">
-            Cover photo via{" "}
-            <a href="https://unsplash.com/license" className="underline">
-              Unsplash
-            </a>
-            .
-          </figcaption>
-        </figure>
-      </header>
-      <nav
-        aria-label="Report contents"
-        className="annual-actions sticky top-[4.4rem] z-10 flex flex-wrap gap-x-4 gap-y-2 border-b bg-ink py-3 text-sm"
-      >
-        {sections.map((section, index) => (
-          <a className="text-cyan hover:underline" key={section} href={`#annual-${index}`}>
-            {section}
-          </a>
-        ))}
-      </nav>
-      <div className="mx-auto max-w-4xl">
-        <Section title="From the founder">
-          {latest ? (
-            <>
-              <blockquote className="border-l-2 border-cyan pl-5 text-xl">
-                “Transparency is not a courtesy — it is a corporate obligation. Impact500 was
-                founded on one conviction: that the companies shaping our world must be held to the
-                highest standard of accountability.”
-              </blockquote>
-              <p className="display text-xl">Daksh Shetty · Founder, Impact500</p>
-              <p className="text-sm text-slate-400">
-                Excerpt from the founder’s letter in the original 2026 PDF.
-              </p>
-            </>
-          ) : (
-            <Missing>Signed 2025 founder letter</Missing>
-          )}
-        </Section>
-        <Section id={0} title={sections[0]}>
-          <p>
-            Make corporate responsibility evidence comparable and accessible. Build a research
-            institute that documents its sources and makes the limits of its findings clear.
-          </p>
-          {!latest &&
-            original.sections.map((section) => (
-              <div key={section.heading}>
-                <h3 className="display text-xl text-white">{section.heading}</h3>
-                <p className="mt-2">{section.body}</p>
-              </div>
-            ))}
-        </Section>
-        <Section id={1} title={sections[1]}>
-          <dl className="grid gap-4 sm:grid-cols-3">
-            {stats.map(([value, label]) => (
-              <div key={label} className="border-t-2 border-cyan bg-panel p-5">
-                <dt>{label}</dt>
-                <dd className="display mt-2 text-4xl text-white">{value}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="text-sm text-slate-400">
-            Catalog figures use recorded publication dates. Coverage figures use the current shared
-            company and industry registries.
-          </p>
-          <Missing>
-            Audience reach, views, volunteer count, research hours
-            {!latest && ", and year-end company and industry coverage"}
-          </Missing>
-        </Section>
-        <Section id={2} title={sections[2]}>
-          <figure>
-            <h3 className="display text-2xl text-white">
-              {latest ? "Publications by year" : "2025 catalog coverage"}
-            </h3>
-            <table className="mt-4 w-full border-y text-left text-sm">
-              <caption className="sr-only">Publication counts by recorded publication year</caption>
-              <thead>
-                <tr>
-                  <th scope="col" className="py-3">
-                    Year
-                  </th>
-                  <th scope="col">Publications</th>
-                </tr>
-              </thead>
-              <tbody>
-                {(latest
-                  ? [
-                      [2025, previousCount],
-                      [2026, currentCount],
-                    ]
-                  : [[2025, previousCount]]
-                ).map(([label, value]) => (
-                  <tr key={label} className="border-t">
-                    <th scope="row" className="py-3">
-                      {label}
-                    </th>
-                    <td>
-                      <div className="flex items-center gap-3">
-                        <div
-                          aria-hidden="true"
-                          className="h-2 rounded bg-cyan"
-                          style={{
-                            width: `${(value / Math.max(latest ? currentCount : previousCount, 1)) * 75}%`,
-                          }}
-                        />
-                        {value}
-                      </div>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <figcaption className="mt-3 text-sm text-slate-400">
-              Source: Impact Horizon publication catalog, grouped by recorded publish date. This
-              measures catalog output.
-            </figcaption>
-          </figure>
-          {latest && (
-            <p>
-              {previousCount
-                ? `↑ ${Math.round(((currentCount - previousCount) / previousCount) * 100)}% in catalog publications versus 2025.`
-                : "Growth percentage unavailable without a prior-year count."}
-            </p>
-          )}
-          {latest && (
-            <p>
-              The {currentResearchCycle.dateLabel} scoring review is {currentResearchCycle.status}.{" "}
-              {currentResearchCycle.companiesReviewed} completed assessments are recorded for that
-              cycle.
-            </p>
-          )}
-        </Section>
-        <Section id={3} title={sections[3]}>
-          <ol className="divide-y border-y">
-            {report.milestones.map((item) => (
-              <li className="grid gap-1 py-4 sm:grid-cols-[10rem_1fr]" key={item.date}>
-                <span className="text-cyan">{item.date}</span>
-                <span>{item.title}</span>
-              </li>
-            ))}
-          </ol>
-          {!latest && <Missing>Additional dated 2025 milestones</Missing>}
-        </Section>
-        <Section id={4} title={sections[4]}>
-          <div className="surface-card">
-            <Link
-              href={latest ? "/leaderboard" : "/research"}
-              className="text-lg font-semibold text-cyan"
-            >
-              {latest ? "Impact500 company index" : "Annual outlook"}
-            </Link>
-            <p className="mt-2">
-              {latest
-                ? `Browse ${companies.length} company profiles and the evidence linked to each profile.`
-                : original.excerpt}
-            </p>
-          </div>
-          <Missing>Program-level outcomes and approved program photography</Missing>
-        </Section>
-        <Section id={5} title={sections[5]}>
-          <Missing>Approved participant or partner testimonials</Missing>
-          <Missing>Funding, revenue, and spending figures</Missing>
-        </Section>
-        <Section id={6} title={sections[6]}>
-          {latest ? (
-            <ul className="grid gap-3 sm:grid-cols-2">
-              {team.map((member) => (
-                <li className="surface-card flex items-center gap-3" key={member.slug}>
-                  <span
-                    aria-hidden="true"
-                    className="grid size-10 shrink-0 place-items-center rounded-full bg-elevated text-sm text-cyan"
-                  >
-                    {member.name
-                      .split(" ")
-                      .map((word) => word[0])
-                      .slice(0, 2)
-                      .join("")}
-                  </span>
-                  <span>
-                    <strong className="block text-white">{member.name}</strong>
-                    <span className="text-sm">{member.role}</span>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <Missing>Verified 2025 team roster</Missing>
-          )}
-          {latest && (
-            <p className="text-sm text-slate-400">
-              Source: current public team directory. Historical membership dates are unavailable.
-            </p>
-          )}
-          <Missing>Confirmed partners and supporters</Missing>
-        </Section>
-        <Section id={7} title={sections[7]}>
-          <p>{report.priorities}</p>
-          <p>
-            Thank you for reading and for helping make corporate responsibility research easier to
-            examine.
-          </p>
-          <div className="annual-actions flex flex-wrap gap-3">
-            <Link href="/contact" className="button-primary">
-              Contact the team
-            </Link>
-            <Link href="/research" className="button-secondary">
-              Explore research
-            </Link>
-          </div>
-        </Section>
-      </div>
-      {founder && latest && (
-        <p className="mx-auto max-w-4xl text-sm text-slate-400">
-          Leadership source{" "}
-          <Link className="underline" href="/founder">
-            {founder.name}, founder profile
-          </Link>
-          .
-        </p>
-      )}
-    </article>
+export async function generateMetadata({ params }: Props) {
+  const report = reportFor((await params).year);
+  if (!report) notFound();
+  return articleMetadata(
+    `${report.year} Annual Report · ${report.headline} ${report.emphasis}`,
+    report.tagline,
+    report.href,
+    { authors: [report.author], image: report.cover, publishedTime: report.publishedAt },
   );
 }
 
-function Section({
+function Chapter({
   id,
+  number,
+  label,
   title,
   children,
 }: {
-  id?: number;
+  id: string;
+  number: number;
+  label: string;
   title: string;
   children: React.ReactNode;
 }) {
   return (
-    <section
-      id={id === undefined ? undefined : `annual-${id}`}
-      className="scroll-mt-48 space-y-4 border-b py-9 text-lg leading-relaxed text-slate-300"
-    >
-      <h2 className="display text-3xl text-white">{title}</h2>
+    <section className={styles.chapter} id={id} aria-labelledby={`${id}-heading`}>
+      <p className={styles.kicker}>
+        <span>{String(number).padStart(2, "0")}</span>
+        {label}
+      </p>
+      <h2 id={`${id}-heading`}>{title}</h2>
       {children}
     </section>
   );
 }
 
-function Missing({ children }: { children: React.ReactNode }) {
+function Cover({ report }: { report: AnnualEdition }) {
   return (
-    <p className="border-l-2 border-amber-400 bg-panel p-3 text-sm text-amber-200">
-      <strong>Data needed:</strong> {children}
-    </p>
+    <>
+      <header className={styles.cover}>
+        <Image
+          className={styles.coverPhoto}
+          alt={report.alt}
+          src={report.cover}
+          fill
+          priority
+          quality={85}
+          sizes="100vw"
+        />
+        <div className={styles.container}>
+          <div className={styles.coverBar}>
+            <Link href="/annual-reports">
+              <ArrowLeft size={17} aria-hidden /> Annual reports
+            </Link>
+            <a className={styles.download} href={report.pdf} download>
+              <Download size={16} aria-hidden /> Download PDF
+            </a>
+          </div>
+          <div className={styles.coverText}>
+            <p className={styles.kicker}>{report.year} Annual Report</p>
+            <h1>
+              <span className="sr-only">{report.year} Annual Report · </span>
+              {report.headline} <em>{report.emphasis}</em>
+            </h1>
+            <p>{report.tagline}</p>
+          </div>
+          <div className={styles.byline}>
+            <p>{report.author}</p>
+            <div className={styles.meta}>
+              <time dateTime={report.publishedAt}>{report.date}</time>
+              <span>{report.read} read</span>
+            </div>
+          </div>
+          <p className={styles.credit}>
+            {report.credit.place}
+            <span aria-hidden> · </span>
+            <a href={report.credit.href}>{report.credit.name} / Unsplash</a>
+          </p>
+        </div>
+      </header>
+      <div className={styles.stats}>
+        <div className={styles.container}>
+          <h2>
+            {report.year} <em>at a glance</em>
+          </h2>
+          <dl>
+            {report.stats.map(({ value, label }) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>
+                  <ReportNumber value={value} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </>
+  );
+}
+
+function FieldNotes({ report }: { report: AnnualEdition }) {
+  const notes = report.fieldwork;
+  const photo = publicationFor(notes.photo);
+  return (
+    <Chapter id="fieldwork" number={3} label={notes.label} title={notes.title}>
+      <p>{notes.intro}</p>
+      <figure className={styles.photograph}>
+        <Image
+          src={photo.cover}
+          width={1200}
+          height={680}
+          alt={coverDescriptions[photo.slug]}
+          sizes="(max-width: 900px) 95vw, 820px"
+        />
+        <figcaption>
+          {notes.caption} <a href="https://unsplash.com/license">Photo via Unsplash</a>.
+        </figcaption>
+      </figure>
+      <div className={styles.cases} data-comparison={Boolean(notes.cases[0].figure)}>
+        {notes.cases.map((item) => (
+          <div className={styles.case} key={item.title}>
+            <h3>{item.title}</h3>
+            {item.figure && (
+              <p className={styles.caseNumber}>
+                <strong>{item.figure}</strong>
+                {item.unit}
+              </p>
+            )}
+            {item.body.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+            <Link className={styles.textLink} href={item.href}>
+              {item.link} <ArrowUpRight size={16} aria-hidden />
+            </Link>
+          </div>
+        ))}
+      </div>
+      {notes.takeaway && <p>{notes.takeaway}</p>}
+    </Chapter>
+  );
+}
+
+function Contributors() {
+  return (
+    <div className={styles.team}>
+      <h3>The people behind the research</h3>
+      <ul>
+        {team.map((member) => (
+          <li key={member.slug}>
+            <Link href={`/team#${member.slug}`}>
+              {member.photo ? (
+                <Image
+                  width={46}
+                  height={46}
+                  src={member.photo}
+                  alt=""
+                  style={{ objectPosition: member.photoPosition }}
+                />
+              ) : (
+                <span aria-hidden>
+                  {member.name
+                    .split(" ")
+                    .map((part) => part[0])
+                    .join("")}
+                </span>
+              )}
+              <span>
+                <strong>{member.name}</strong>
+                {member.role}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p>
+        Current <Link href="/team">team directory</Link> · Research, leadership and design
+      </p>
+    </div>
+  );
+}
+
+function FurtherReading({ report }: { report: AnnualEdition }) {
+  const other = annualReports.find((item) => item.year !== report.year);
+  return (
+    <section className={styles.further} aria-labelledby="further-heading">
+      <div className={styles.container}>
+        <div>
+          <h2 id="further-heading">Further reading</h2>
+          <Link href="/annual-reports">
+            All annual reports <ArrowRight size={17} aria-hidden />
+          </Link>
+        </div>
+        <div className={styles.related}>
+          {other && (
+            <Link href={other.href}>
+              <Image
+                alt={other.alt}
+                src={other.cover}
+                width={620}
+                height={395}
+                sizes="(max-width: 700px) 95vw, 380px"
+              />
+              <p>{other.year} Annual Report</p>
+              <h3>
+                {other.headline} <em>{other.emphasis}</em>
+              </h3>
+            </Link>
+          )}
+          {report.related.map((slug) => {
+            const related = publicationFor(slug);
+            return (
+              <Link key={slug} href={`/research/${slug}`}>
+                <Image
+                  alt={coverDescriptions[slug]}
+                  src={related.cover}
+                  width={620}
+                  height={395}
+                  sizes="(max-width: 700px) 95vw, 380px"
+                />
+                <p>
+                  {related.type} · {related.date}
+                </p>
+                <h3>{related.title}</h3>
+              </Link>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default async function AnnualReport({ params }: Props) {
+  const report = reportFor((await params).year);
+  if (!report) notFound();
+  const { opening, analysis, review, close, quote } = report;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Report",
+    name: report.title,
+    headline: `${report.headline} ${report.emphasis}`,
+    datePublished: report.publishedAt,
+    dateModified: "2026-12-20",
+    author: { "@type": report.year === 2025 ? "Person" : "Organization", name: report.author },
+    publisher: { "@id": `${siteUrl}/#organization` },
+    description: report.tagline,
+    mainEntityOfPage: `${siteUrl}${report.href}`,
+    image: `${siteUrl}${report.cover}`,
+  };
+
+  return (
+    <article className={styles.report} data-year={report.year}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
+      />
+      <Cover report={report} />
+      <div className={styles.spread}>
+        <div className={styles.rail}>
+          <ReportContents contents={report.contents} year={report.year} />
+        </div>
+        <div className={styles.story}>
+          <Chapter id="opening" number={1} label={opening.label} title={opening.title}>
+            {opening.paragraphs.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+            {founder && (
+              <figure className={styles.quote}>
+                <blockquote>“{quote.text}”</blockquote>
+                <figcaption>
+                  {founder.photo && <Image alt="" width={52} height={52} src={founder.photo} />}
+                  <span>
+                    <strong>{founder.name}</strong> · {founder.role}
+                    <br />
+                    <a href={quote.href}>{quote.attribution}</a>
+                  </span>
+                </figcaption>
+              </figure>
+            )}
+            <p className={styles.mission}>
+              <strong>Our mission</strong> We make corporate responsibility research accessible to
+              students, journalists and communities. We want anyone reading a company’s claims to be
+              able to check the evidence and compare it with a peer.
+            </p>
+          </Chapter>
+          <Chapter id="analysis" number={2} label={analysis.label} title={analysis.title}>
+            {analysis.paragraphs.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+            {report.year === 2025 ? (
+              <>
+                <FrameworkChart />
+                <h3>Inside the distribution center</h3>
+                <dl className={styles.questions}>
+                  {framework.map(({ label, question }) => (
+                    <div key={label}>
+                      <dt>{label}</dt>
+                      <dd>{question}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </>
+            ) : (
+              <IndustryChart />
+            )}
+            <p>{analysis.takeaway}</p>
+          </Chapter>
+          <FieldNotes report={report} />
+          <Chapter id="publications" number={4} label={review.label} title={review.title}>
+            <p>{review.intro}</p>
+            {report.comparison && <OutputChart comparison={report.comparison} />}
+            <h3>Milestones</h3>
+            <ol className={styles.timeline}>
+              {review.milestones.map(({ date, title, detail, href }) => (
+                <li key={date}>
+                  <time dateTime={date}>
+                    {new Intl.DateTimeFormat("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      timeZone: "UTC",
+                    }).format(new Date(date))}
+                  </time>
+                  <div>
+                    <Link href={href}>
+                      {title}
+                      <ArrowUpRight aria-hidden size={15} />
+                    </Link>
+                    <p>{detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </Chapter>
+          <Chapter id="outlook" number={5} label={close.label} title={close.title}>
+            {close.paragraphs.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+            {report.year === 2026 && <Contributors />}
+            <div className={styles.thanks}>
+              <h3>Thank you for reading.</h3>
+              <p>Have a source we should examine or a question about a finding? We welcome both.</p>
+              <Link className={styles.textLink} href="/contact">
+                Contact the team <ArrowRight size={17} aria-hidden />
+              </Link>
+            </div>
+          </Chapter>
+          <Chapter id="sources" number={6} label="Sources" title="Notes and references">
+            <p className={styles.note}>
+              This digital edition revisits the {report.year} report, originally published on{" "}
+              {report.date}. Impact Horizon updated the analysis on December 20, 2026.
+              {report.year === 2025
+                ? " The original outlook is credited to Maya Chen. The workforce study followed in March. Current company profiles provide context for the examples."
+                : " Coverage figures describe the 2026 index. The company examples use self-reported figures with different definitions. Neither example establishes a change in rank."}
+            </p>
+            <ol className={styles.sources}>
+              {report.sources.map(({ href, title, note }) => (
+                <li key={href}>
+                  <a href={href}>
+                    {title}
+                    <ArrowUpRight size={15} aria-hidden />
+                  </a>
+                  <p>{note}</p>
+                </li>
+              ))}
+            </ol>
+          </Chapter>
+        </div>
+      </div>
+      <FurtherReading report={report} />
+    </article>
   );
 }

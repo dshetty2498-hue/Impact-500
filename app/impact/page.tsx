@@ -2,7 +2,7 @@ import { InstituteNav } from "@/components/institute/institute-nav";
 import { MetricCounter } from "@/components/impact/home-sections";
 import { SectionTitle } from "@/components/ui/primitives";
 import { pageMetadata } from "@/lib/metadata";
-import { companies } from "@/lib/data";
+import { companies, industries, publications, team } from "@/lib/data";
 
 export const metadata = pageMetadata(
   "Project Impact",
@@ -13,13 +13,9 @@ export const metadata = pageMetadata(
 export default function ImpactPage() {
   const metrics = [
     [companies.length, "", "Company profiles"],
-    [companies.length * 4, "+", "Modeled CSR indicators"],
-    [6800, "+", "Research hours (illustrative)"],
-    [4, "", "Reports published"],
-    [36, "", "Research articles"],
-    [new Set(companies.map((company) => company.industry)).size, "", "Industries covered"],
-    [9, "", "Platform versions"],
-    [12000, "+", "Research visits (illustrative)"],
+    [industries.length, "", "Industries covered"],
+    [publications.length, "", "Research publications"],
+    [team.length, "", "Team members"],
   ] as const;
   return (
     <main className="page-shell">
@@ -40,11 +36,11 @@ export default function ImpactPage() {
       </div>
       <section className="surface-card mt-16">
         <p className="text-xs uppercase tracking-wider text-cyan">How to read these figures</p>
-        <h2 className="mt-5 text-3xl font-semibold">Activity is not the same as impact.</h2>
+        <h2 className="mt-5 text-3xl font-semibold">What the numbers cover</h2>
         <p className="mt-5 max-w-4xl leading-8 text-zinc-400">
-          These measures describe the scale of the research program and platform. They do not claim
-          causal social outcomes. Visitor figures remain illustrative until privacy-preserving
-          production analytics are connected and independently reviewed.
+          These totals come from the company index, industry directory, research library and team
+          directory. Each publication counts once, including annual reports. The figures describe
+          the scope of our research and do not measure changes in corporate behavior.
         </p>
       </section>
     </main>
