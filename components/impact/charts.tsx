@@ -72,7 +72,7 @@ function Frame({
           <Download className="size-4" />
         </button>
       </figcaption>
-      <div className="h-72 w-full min-w-0 [contain:inline-size] md:h-80">{children}</div>
+      <div className="h-72 w-full min-w-0 overflow-clip [contain:inline-size] [&_.recharts-legend-wrapper]:max-w-full md:h-80">{children}</div>
       {data && series && (
         <details className="mt-4 rounded-lg border border-white/10 p-3 text-sm">
           <summary className="focus-ring cursor-pointer font-medium text-slate-300">
