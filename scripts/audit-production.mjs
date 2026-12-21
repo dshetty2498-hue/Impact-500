@@ -2,7 +2,7 @@ const base = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");
 
 async function get(path, asJson = false) {
   const response = await fetch(`${base}${path}`, {
-    headers: { "user-agent": "ImpactHorizonProductionAudit/1.0" },
+    headers: { "user-agent": "Impact500ProductionAudit/1.0" },
   });
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
   return asJson ? response.json() : response.text();
@@ -72,7 +72,7 @@ errors.push(
 );
 
 for (const [path, markers] of [
-  ["/", ["Latest Research Cycle:", "September–October 2026"]],
+  ["/", ["Latest Research Cycle:", cycle.current.dateLabel]],
   ["/research-cycles", ["Research-cycle status and history", "Updating", "Publication gate"]],
   ["/leaderboard", ["last published results", "Full company directory"]],
   ["/compare", ["Published cycle", "Risk profile"]],

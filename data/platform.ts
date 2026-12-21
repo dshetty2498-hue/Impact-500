@@ -21,6 +21,32 @@ import { currentResearchCyclePackage } from "@/data/current-research-cycle.gener
 import { publishedResearchCyclePackages } from "@/data/research-cycle-packages.generated";
 import { applyResearchCyclePackages } from "@/lib/research-cycle-package";
 
+import descriptions from "./industry-descriptions.json";
+import directory from "./company-facts.generated.json";
+import { headquartersCoordinates } from "./headquarters-coordinates.generated";
+
+type DirectoryFacts = {
+  logo?: string;
+  hq: string;
+  employees: number;
+  website: string;
+  ticker: string;
+  exchange?: string;
+  marketCapBillions?: number;
+  ceo: string;
+  title?: string;
+  appointed?: number;
+  profile: string;
+  leadership?: string;
+  photo?: NonNullable<Company["executive"]>["photo"];
+  ir?: string;
+  report?: string;
+  disclosures?: string;
+  filing?: string;
+  filingYear?: number;
+};
+const companyFacts: Record<string, DirectoryFacts> = directory;
+const reviewDate = "2026-12-20";
 const accessed = "2026-07-21";
 const source = (name: string, url: string, year = 2025) => [
   {
@@ -32,7 +58,7 @@ const source = (name: string, url: string, year = 2025) => [
   },
   {
     title: "Impact500 evidence and materiality review",
-    publisher: "Impact500 Research Desk",
+    publisher: "Impact500 Research Team",
     year: 2026,
     url: "/methodology",
     accessed,
@@ -178,18 +204,6 @@ const verifiedExecutives: Record<string, NonNullable<Company["executive"]>> = {
     verifiedAt: "2026-08-23",
     status: "verified",
   },
-  "hormel-foods": {
-    name: "Jeffrey M. Ettinger",
-    title: "Interim Chief Executive Officer",
-    appointedYear: 2025,
-    headshot: null,
-    biography:
-      "Jeffrey M. Ettinger currently serves as Hormel Foods’ interim chief executive officer. John Ghingo has been appointed to succeed him effective October 26, 2026, so the announced successor is not represented as current before that date.",
-    sourceUrl:
-      "https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-names-john-ghingo-next-chief-executive-officer/",
-    verifiedAt: "2026-08-23",
-    status: "verified",
-  },
   hershey: {
     name: "Kirk Tanner",
     title: "President and Chief Executive Officer",
@@ -279,17 +293,6 @@ const verifiedExecutives: Record<string, NonNullable<Company["executive"]>> = {
     verifiedAt: "2026-08-11",
     status: "verified",
   },
-  apple: {
-    name: "Tim Cook",
-    title: "Chief Executive Officer",
-    appointedYear: 2011,
-    headshot: null,
-    biography:
-      "Tim Cook is Apple’s chief executive officer and has served in the role since August 2011. He previously served as the company’s chief operating officer.",
-    sourceUrl: "https://www.apple.com/leadership/tim-cook/",
-    verifiedAt: "2026-08-11",
-    status: "verified",
-  },
   target: {
     name: "Michael J. Fiddelke",
     title: "Chief Executive Officer",
@@ -322,11 +325,7 @@ const enrichCompany = (company: Company): Company => {
     .toLowerCase()}, while future research will continue to test disclosure quality, implementation evidence, and outcomes against sector peers. For companies in this industry, ${profile.priorities} are central responsibility issues. The opportunities identified in this report are forward-looking practices, not findings of misconduct or evidence that a program is absent. Structural facts retain their source year, and readers should consult the evidence and document sections before using the profile for decisions.`;
   const rawWebsite = company.website.trim().replace(/(?:%20)+$/i, "");
   const website = rawWebsite.startsWith("http") ? rawWebsite : `https://${rawWebsite}`;
-  const secUrl =
-    company.ticker && company.ticker !== "Private"
-      ? `https://www.sec.gov/edgar/search/#/q=${encodeURIComponent(company.ticker)}`
-      : "https://www.sec.gov/edgar/search/";
-  const executive = verifiedExecutives[company.slug] ?? company.executive;
+  const executive = company.executive;
   if (!executive) {
     throw new Error(`${company.name}: current executive leadership record is required.`);
   }
@@ -341,9 +340,6 @@ const enrichCompany = (company: Company): Company => {
   return {
     ...company,
     website,
-    logo:
-      company.logo ??
-      `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(website)}&sz=256`,
     grade,
     ceo: executive.name,
     executive,
@@ -360,26 +356,6 @@ const enrichCompany = (company: Company): Company => {
         ]
       : company.researchNotes,
     recentNews: hasUnverifiedNews ? [] : company.recentNews,
-    keyDocuments: company.keyDocuments ?? [
-      {
-        title: "Corporate reports and disclosures",
-        publisher: company.name,
-        url: website,
-        status: "discovery",
-      },
-      {
-        title: "Investor relations and annual reporting",
-        publisher: company.name,
-        url: website,
-        status: "discovery",
-      },
-      {
-        title: "SEC company filings",
-        publisher: "U.S. Securities and Exchange Commission",
-        url: secUrl,
-        status: "verified",
-      },
-    ],
   };
 };
 
@@ -834,19 +810,15 @@ const slugifyCompany = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 const currentFortuneCompanies: Company[] = fortune5002026.map(
-  ([
-    rank,
-    name,
-    revenueMillions,
-    industry,
-    headquartersState,
-    chiefExecutive,
-    leadershipSource,
-  ]) => {
+  ([rank, name, revenueMillions, industry]) => {
     const slug = slugifyCompany(name);
+    const facts = companyFacts[slug];
+    if (!facts || !headquartersCoordinates[facts.hq])
+      throw new Error("Incomplete directory entry for " + slug);
     const legacySlug = currentSlugAliases[slug] ?? slug;
     const legacy = legacyCompanyRecords.find((company) => company.slug === legacySlug);
-    const foundingRecord = companyFoundings[slug];
+    const foundingRecord =
+      companyFoundings[slug] ?? companyFoundings[slug.replaceAll("-and-", "-")];
     const seed = [...slug].reduce<number>((sum, character) => sum + character.charCodeAt(0), rank);
     const pillars = {
       Environmental: 58 + (seed % 35),
@@ -861,39 +833,44 @@ const currentFortuneCompanies: Company[] = fortune5002026.map(
     // Earlier generated files contained synthetic year-by-year sequences. They
     // are intentionally not carried into the versioned cycle history.
     const historicalScores = [{ year: 2026, score }];
-    const sourceUrl =
-      leadershipSource === "sec-cross-check"
-        ? fortune500LeadershipMeta.publicCompanyCrossCheckUrl
-        : fortune500LeadershipMeta.baselineLeadershipSourceUrl;
-    const executive = verifiedExecutives[slug] ?? {
-      name: chiefExecutive.replaceAll(" & ", " and "),
-      title: chiefExecutive.includes(" & ")
-        ? "Co-Chief Executive Officers"
-        : "Chief Executive Officer",
-      appointedYear: null,
-      headshot: null,
-      biography: `${chiefExecutive.replaceAll(" & ", " and ")} currently leads ${name}. Impact Horizon last checked this leadership record on ${fortune500LeadershipMeta.leadershipCheckedAt}.`,
-      sourceUrl,
-      verifiedAt: fortune500LeadershipMeta.leadershipCheckedAt,
-      status: "verified" as const,
+    const curated = verifiedExecutives[slug];
+    const executive: NonNullable<Company["executive"]> = {
+      name: curated?.name ?? facts.ceo,
+      title:
+        curated?.title ??
+        facts.title ??
+        (facts.ceo.includes(" and ") ? "Co-Chief Executive Officers" : "Chief Executive Officer"),
+      appointedYear: curated?.appointedYear ?? facts.appointed ?? null,
+      biography: curated?.biography ?? "",
+      sourceUrl: curated?.sourceUrl ?? facts.leadership ?? facts.profile,
+      photo: facts.photo,
+      headshot: facts.photo ? "/ceos/" + slug + ".jpg" : null,
+      verifiedAt: reviewDate,
+      status: "verified",
     };
-    const leadershipCitation = {
-      title: `${name} current chief executive record`,
-      publisher: leadershipSource === "sec-cross-check" ? "CEO Tracker / SEC data" : "DemandSage",
-      year: 2026,
-      url: sourceUrl,
-      accessed: fortune500LeadershipMeta.leadershipCheckedAt,
-    };
-
+    const keyDocuments: NonNullable<Company["keyDocuments"]> = [];
+    function document(title: string, url?: string, publisher = name as string) {
+      if (url) keyDocuments.push({ title, url, publisher, status: "verified" });
+    }
+    document("Sustainability & impact report", facts.report);
+    document("Responsibility disclosures", facts.disclosures);
+    document("Form 10-K · filed " + facts.filingYear, facts.filing, "U.S. SEC");
+    document("Investor relations", facts.ir);
+    document("Company profile & leadership", facts.profile, "Fortune");
+    if (executive.sourceUrl !== facts.profile)
+      document("Executive leadership", executive.sourceUrl);
     return {
       ...(legacy ?? {}),
       slug,
       name,
-      ticker: legacy?.ticker ?? "Private",
+      ticker: facts.ticker,
+      exchange: facts.exchange,
+      evidenceCoverage: facts.report ? "In-depth review" : "Standard review",
+      keyDocuments,
       industry: normalizeIndustryName(industry),
       industrySlug: industrySlug(industry),
-      headquarters: legacy?.headquarters ?? headquartersState,
-      location: legacy?.location ?? headquartersState,
+      headquarters: facts.hq,
+      location: facts.hq,
       founded: foundingRecord?.founded ?? legacy?.founded ?? null,
       founding: foundingRecord
         ? {
@@ -905,17 +882,15 @@ const currentFortuneCompanies: Company[] = fortune5002026.map(
             status: foundingRecord.status,
           }
         : undefined,
-      employees: legacy?.employees ?? 0,
+      employees: facts.employees,
       revenueBillions: Number((revenueMillions / 1000).toFixed(1)),
       ceo: executive.name,
       executive,
-      marketCapBillions: legacy?.marketCapBillions ?? null,
+      marketCapBillions: facts.marketCapBillions ?? null,
       fortuneRank: rank,
       fortuneRankYear: fortune500LeadershipMeta.fortuneYear,
-      website: (legacy?.website ?? fortune500LeadershipMeta.rankSourceUrl)
-        .trim()
-        .replace(/(?:%20)+$/i, ""),
-      logo: legacy?.logo ?? null,
+      website: facts.website,
+      logo: facts.logo ?? null,
       score,
       grade: gradeForScore(score),
       change: 0,
@@ -923,7 +898,7 @@ const currentFortuneCompanies: Company[] = fortune5002026.map(
       historicalScores,
       summary:
         legacy?.summary ??
-        `${name} is evaluated within the ${industry.toLowerCase()} sector using Impact Horizon’s four-pillar corporate-responsibility framework.`,
+        `${name} is evaluated within the ${industry.toLowerCase()} sector using Impact500’s four-pillar corporate-responsibility framework.`,
       strengths: legacy?.strengths ?? [
         "Enterprise-scale operations",
         "Published corporate information",
@@ -935,15 +910,31 @@ const currentFortuneCompanies: Company[] = fortune5002026.map(
         "Added to the current 2026 Fortune 500 research universe.",
       ],
       sources: [
-        ...(legacy?.sources ?? []),
         {
           title: "Fortune 500 ranking (2026)",
           publisher: "Fortune",
           year: 2026,
-          url: fortune500LeadershipMeta.rankSourceUrl,
-          accessed: "2026-08-23",
+          url: "https://fortune.com/ranking/fortune500/2026/",
+          accessed: reviewDate,
         },
-        leadershipCitation,
+        ...(facts.exchange
+          ? [
+              {
+                title: "Company tickers and exchanges",
+                publisher: "U.S. SEC",
+                year: 2026,
+                url: "https://www.sec.gov/files/company_tickers_exchange.json",
+                accessed: reviewDate,
+              },
+            ]
+          : []),
+        ...keyDocuments.map(({ title, url, publisher }) => ({
+          title,
+          url,
+          publisher,
+          year: url === facts.filing ? (facts.filingYear ?? 2026) : 2026,
+          accessed: reviewDate,
+        })),
       ],
       relatedCompanies: legacy?.relatedCompanies ?? [],
       lastReviewed: "2026-08-23",
@@ -1002,16 +993,13 @@ export const industryRecords: Industry[] = [
     (industry) => industry.slug === slug || normalizeIndustryName(industry.name) === name,
   );
   const profile = sectorProfile(name);
-  const description = legacy?.description;
-  const generic = description?.startsWith("Comparative corporate-responsibility research");
+  const description = (descriptions as Record<string, string>)[slug];
+  if (!description) throw new Error("Missing industry description for " + slug);
   return {
     slug,
     name,
-    description:
-      !description || generic
-        ? `${name} companies operate across ${profile.markets}. Their scale connects capital, workers, suppliers, customers, infrastructure, and communities, so the sector is evaluated through company-level evidence and material operating context.`
-        : `${description} Impact Horizon examines how the industry’s operating model affects workers, suppliers, customers, communities, natural resources, and long-term financial resilience.`,
-    outlook: `${legacy?.outlook ?? `Impact Horizon monitors responsibility performance across ${name.toLowerCase()}.`} Current analysis prioritizes ${profile.priorities}, with particular attention to measurable outcomes, stable reporting boundaries, and accountable implementation.`,
+    description,
+    outlook: `${legacy?.outlook ?? `Impact500 monitors responsibility performance across ${name.toLowerCase()}.`} Current analysis prioritizes ${profile.priorities}, with particular attention to measurable outcomes, stable reporting boundaries, and accountable implementation.`,
     keyIssues: legacy?.keyIssues ?? [
       "Climate resilience",
       "Workforce outcomes",
@@ -1029,16 +1017,14 @@ const compactResearchRecords = [
   {
     slug: "annual-outlook-2025",
     type: "Annual publication",
-    category: "Annual outlook",
+    category: "Annual report",
     tags: ["Rankings", "Corporate responsibility", "Outlook"],
     title: "The 2025 Impact500 Annual Report",
     excerpt:
       "Where corporate responsibility is headed next—and the organizations prepared to lead it.",
-    author: "Maya Chen",
-    publishedAt: "2025-01-16",
-    date: "January 16, 2025",
-    readMinutes: 18,
-    read: "18 min",
+    author: "Impact500 Research Team",
+    publishedAt: "2026-07-22",
+    date: "July 22, 2026",
     cover: "/images/research/annual-outlook-2025.png",
     coverPosition: "50% 52%",
     featured: true,
@@ -1061,11 +1047,9 @@ const compactResearchRecords = [
     tags: ["AI", "Governance", "Technology"],
     title: "Is AI changing the accountability equation?",
     excerpt: "The governance signals that matter as enterprise AI moves from promise to practice.",
-    author: "Jon Bell",
-    publishedAt: "2024-12-08",
-    date: "December 8, 2024",
-    readMinutes: 8,
-    read: "8 min",
+    author: "Impact500 Research Team",
+    publishedAt: "2026-07-22",
+    date: "July 22, 2026",
     cover: "/images/research/ai-accountability.png",
     coverPosition: "25% 64%",
     featured: true,
@@ -1088,11 +1072,9 @@ const compactResearchRecords = [
     tags: ["Climate", "Disclosure", "Net zero"],
     title: "What credible climate leadership looks like now",
     excerpt: "Why targets alone are no longer enough to signal real operational progress.",
-    author: "Elena Ruiz",
-    publishedAt: "2024-11-14",
-    date: "November 14, 2024",
-    readMinutes: 6,
-    read: "6 min",
+    author: "Impact500 Research Team",
+    publishedAt: "2026-07-22",
+    date: "July 22, 2026",
     cover: "/images/research/credible-climate.png",
     coverPosition: "76% 64%",
     featured: false,
@@ -1116,11 +1098,9 @@ const compactResearchRecords = [
     title: "The workforce signals missing from retail ESG reports",
     excerpt:
       "A practical framework for separating workforce activity metrics from durable employee outcomes.",
-    author: "Elena Ruiz",
-    publishedAt: "2025-03-21",
-    date: "March 21, 2025",
-    readMinutes: 10,
-    read: "10 min",
+    author: "Impact500 Research Team",
+    publishedAt: "2026-07-22",
+    date: "July 22, 2026",
     cover: "/images/research/retail-workforce-signal.png",
     coverPosition: "55% 35%",
     featured: true,
@@ -1136,7 +1116,10 @@ const compactResearchRecords = [
     ],
     related: ["annual-outlook-2025"],
   },
-] satisfies Omit<ResearchArticle, "readingLevel" | "keyTakeaways" | "references">[];
+] satisfies Omit<
+  ResearchArticle,
+  "readingLevel" | "keyTakeaways" | "references" | "readMinutes" | "read"
+>[];
 
 const editorialSections = (article: (typeof compactResearchRecords)[number]) => {
   const topic = article.title.toLowerCase();
@@ -1187,33 +1170,32 @@ const editorialSections = (article: (typeof compactResearchRecords)[number]) => 
   return sections.map(([heading, body]) => ({ heading, body }));
 };
 
-export const researchRecords: ResearchArticle[] = compactResearchRecords.map((article) => ({
-  ...article,
-  readMinutes: Math.max(article.readMinutes, 12),
-  read: `${Math.max(article.readMinutes, 12)} min`,
-  readingLevel: "Professional / Grade 11–12",
-  sections: editorialSections(article),
-  keyTakeaways: [
-    "Credibility depends on measurable outcomes, clear ownership, and consistent reporting boundaries.",
-    "Policies and targets are strongest when connected to capital allocation and operating controls.",
-    "Sector context matters, but the underlying evidence standard should remain comparable.",
-  ],
-  references: [
-    { title: "Impact500 research methodology", url: "/methodology" },
-    {
-      title: "U.S. Securities and Exchange Commission filings",
-      url: "https://www.sec.gov/edgar/search/",
-    },
-    {
-      title: "Global Reporting Initiative standards",
-      url: "https://www.globalreporting.org/standards/",
-    },
-  ],
-}));
+export const researchRecords: Omit<ResearchArticle, "read" | "readMinutes">[] =
+  compactResearchRecords.map((article) => ({
+    ...article,
+    readingLevel: "Professional / Grade 11–12",
+    sections: editorialSections(article),
+    keyTakeaways: [
+      "Credibility depends on measurable outcomes, clear ownership, and consistent reporting boundaries.",
+      "Policies and targets are strongest when connected to capital allocation and operating controls.",
+      "Sector context matters, but the underlying evidence standard should remain comparable.",
+    ],
+    references: [
+      { title: "Impact500 research methodology", url: "/methodology" },
+      {
+        title: "U.S. Securities and Exchange Commission filings",
+        url: "https://www.sec.gov/edgar/search/",
+      },
+      {
+        title: "Global Reporting Initiative standards",
+        url: "https://www.globalreporting.org/standards/",
+      },
+    ],
+  }));
 
 const reportCatalog = [
   [
-    "impact-horizon-2026",
+    "impact500-2026",
     "2026 Annual Corporate Responsibility Report",
     "Flagship annual",
     "2026-07-24",
@@ -1266,7 +1248,7 @@ const reportCatalog = [
     "Most Improved Companies Report",
     "Momentum report",
     "2026-04-17",
-    "Where disclosure, governance, environmental performance, and community investment improved most.",
+    "How to measure changes in disclosure, governance, environmental performance and community investment.",
   ],
   [
     "transparency",
@@ -1306,13 +1288,10 @@ export const reportRecords: AnnualReport[] = reportCatalog.map(
     edition,
     publishedAt,
     summary,
-    href: slug === "impact-horizon-2026" ? "/annual-reports/2026" : `/research/${slug}`,
-    pdf:
-      slug === "impact-horizon-2026"
-        ? editionPdf(2026)
-        : "/reports/impact-horizon-annual-report-2026.pdf",
+    href: slug === "impact500-2026" ? "/annual-reports/2026" : `/research/${slug}`,
+    pdf: slug === "impact500-2026" ? editionPdf(2026) : `/reports/impact500-${slug}.pdf`,
     cover: reportPhotographs[slug],
-    citation: `Impact500 Institute. (2026). ${title}.`,
+    citation: `Impact500. (2026). ${title}.`,
   }),
 );
 
@@ -1358,7 +1337,7 @@ const compactNewsRecords = [
 
 export const newsRecords: NewsItem[] = compactNewsRecords.map((item) => ({
   ...item,
-  author: "Impact500 Research Desk",
+  author: "Impact500 Research Team",
   publication: "Impact500 Newsroom",
   keyTakeaways: [
     item.summary,
@@ -1377,7 +1356,7 @@ export const researcherRecords: Researcher[] = [
     slug: "daksh-shetty",
     name: "Daksh Shetty",
     role: "Founder & Research Lead",
-    bio: "Daksh Shetty is a student researcher whose academic and professional interests span business, public policy, sustainability, financial literacy, and responsible corporate leadership. He created Impact Horizon after recognizing that important company disclosures were often fragmented, technical, and difficult for students and the public to compare.\n\nAs Founder and Research Lead, Daksh directs the organization’s strategy, research program, evaluation framework, publication standards, and platform development. He established the four-pillar methodology, coordinates company and industry research, reviews evidence quality, and translates complex public disclosures into accessible comparative intelligence.\n\nHis long-term goal is to build Impact Horizon into a trusted public research institution that helps students, researchers, journalists, business professionals, and policymakers ask better questions about corporate responsibility.",
+    bio: "Daksh Shetty is a student researcher whose academic and professional interests span business, public policy, sustainability, financial literacy, and responsible corporate leadership. He created Impact500 after recognizing that important company disclosures were often fragmented, technical, and difficult for students and the public to compare.\n\nAs Founder & Research Lead, Daksh directs the organization’s strategy, research program, evaluation framework, publication standards, and platform development. He established the four-pillar methodology, coordinates company and industry research, reviews evidence quality, and translates complex public disclosures into accessible comparative intelligence.\n\nHis long-term goal is to build Impact500 into a trusted public research institution that helps students, researchers, journalists, business professionals, and policymakers ask better questions about corporate responsibility.",
     industryCoverage: ["Cross-industry Research", "Corporate Governance", "Public Policy"],
     profileSections: [
       {
@@ -1394,7 +1373,7 @@ export const researcherRecords: Researcher[] = [
       },
       {
         label: "Project Timeline",
-        body: "Exploration began in 2023, the framework was developed in 2024, the platform launched in 2025, and national coverage expanded in 2026.",
+        body: "Founded in 2024, Impact500 completed its database and platform in 2025 and expanded to the full Fortune 500 in 2026.",
       },
       {
         label: "Research Philosophy",
@@ -1405,7 +1384,7 @@ export const researcherRecords: Researcher[] = [
         body: "Business strategy, public policy, sustainability, financial literacy, governance, and economic development.",
       },
       {
-        label: "Why Impact Horizon",
+        label: "Why Impact500",
         body: "The project was created to turn fragmented corporate disclosure into intelligence that people can understand and use.",
       },
       {
@@ -1424,7 +1403,7 @@ export const researcherRecords: Researcher[] = [
     slug: "ayaan-motiwala",
     name: "Ayaan Motiwala",
     role: "Researcher",
-    bio: "Ayaan Motiwala is a senior at Uplift North Hills Preparatory with strong interests in business, leadership, and professional development. Outside the classroom, he enjoys going to the gym and playing basketball. His high-school experience includes business competitions and internships, and he earned first place at SMU ACAP.\n\nAyaan joined Impact Horizon to apply those interests to evidence-based corporate research. He reviewed public sources across the Energy and Retail industries, identified relevant company information, and organized supporting evidence for consistent evaluations.\n\nHis work strengthened the platform’s source base and helped the research team compare company disclosures across industries with different operating risks and responsibility priorities.",
+    bio: "Ayaan Motiwala is a senior at Uplift North Hills Preparatory with strong interests in business, leadership, and professional development. Outside the classroom, he enjoys going to the gym and playing basketball. His high-school experience includes business competitions and internships, and he earned first place at SMU ACAP.\n\nAyaan joined Impact500 to apply those interests to evidence-based corporate research. He reviewed public sources across the Energy and Retail industries, identified relevant company information, and organized supporting evidence for consistent evaluations.\n\nHis work strengthened the platform’s source base and helped the research team compare company disclosures across industries with different operating risks and responsibility priorities.",
     industryCoverage: ["Energy", "Retail"],
     focus: "Energy and retail industries",
     contribution:
@@ -1436,7 +1415,7 @@ export const researcherRecords: Researcher[] = [
     slug: "prabhav-pola",
     name: "Prabhav Pola",
     role: "Researcher",
-    bio: "Prabhav Pola is a senior at Coppell High School with interests in entrepreneurship, business strategy, and competitive leadership. He is a Texas DECA State Champion in Principles of Entrepreneurship and placed fourth at the NABA ACAP competition while serving as CEO of his team’s business pitch. Outside academics, he operates an automotive detailing business and enjoys basketball and video games.\n\nPrabhav joined Impact Horizon to bring an entrepreneurial and analytical perspective to corporate responsibility research. He led research across Food & Beverage, Tobacco, Transportation, and Chemicals, reviewing reports and evaluating industry-specific trends.\n\nHis work improved cross-company consistency, expanded sector coverage, and helped connect individual disclosures to broader patterns in operational responsibility, supply chains, and stakeholder impact.",
+    bio: "Prabhav Pola is a senior at Coppell High School with interests in entrepreneurship, business strategy, and competitive leadership. He is a Texas DECA State Champion in Principles of Entrepreneurship and placed fourth at the NABA ACAP competition while serving as CEO of his team’s business pitch. Outside academics, he operates an automotive detailing business and enjoys basketball and video games.\n\nPrabhav joined Impact500 to bring an entrepreneurial and analytical perspective to corporate responsibility research. He led research across Food & Beverage, Tobacco, Transportation, and Chemicals, reviewing reports and evaluating industry-specific trends.\n\nHis work improved cross-company consistency, expanded sector coverage, and helped connect individual disclosures to broader patterns in operational responsibility, supply chains, and stakeholder impact.",
     industryCoverage: ["Food & Beverage", "Tobacco", "Transportation", "Chemicals"],
     focus: "Food and beverage, tobacco, transportation, and chemicals industries",
     contribution:
@@ -1448,7 +1427,7 @@ export const researcherRecords: Researcher[] = [
     slug: "manvith-vippala",
     name: "Manvith Vippala",
     role: "Researcher",
-    bio: "Manvith Vippala is a senior at Uplift North Hills Preparatory with interests in investing, financial markets, and community service. Outside school, he enjoys going to the gym and helps operate a nonprofit organization supporting underserved communities in India, an experience that has strengthened his interest in service and responsible leadership.\n\nManvith joined Impact Horizon to examine how major companies communicate financial and social responsibility. He researched the Financial Services and Automotive industries, reviewing public articles and company materials and organizing evidence used during evaluation.\n\nHis contribution broadened the platform’s industry coverage and supported more consistent comparisons of governance, financial responsibility, workforce practices, and public commitments.",
+    bio: "Manvith Vippala is a senior at Uplift North Hills Preparatory with interests in investing, financial markets, and community service. Outside school, he enjoys going to the gym and helps operate a nonprofit organization supporting underserved communities in India, an experience that has strengthened his interest in service and responsible leadership.\n\nManvith joined Impact500 to examine how major companies communicate financial and social responsibility. He researched the Financial Services and Automotive industries, reviewing public articles and company materials and organizing evidence used during evaluation.\n\nHis contribution broadened the platform’s industry coverage and supported more consistent comparisons of governance, financial responsibility, workforce practices, and public commitments.",
     industryCoverage: ["Financial Services", "Automotive"],
     focus: "Financial services and automotive industries",
     contribution:
@@ -1460,7 +1439,7 @@ export const researcherRecords: Researcher[] = [
     slug: "madhav-kumar",
     name: "Madhav Kumar",
     role: "Researcher",
-    bio: "Madhav Kumar is a senior at Coppell High School with interests in technology, business, teamwork, and community engagement. He enjoys working out and plays both offensive and defensive line for the Coppell High School football team. He is also involved with several nonprofit organizations.\n\nMadhav joined Impact Horizon to apply disciplined research to the Technology and Consumer Goods industries. He reviewed publicly available company information, identified relevant responsibility evidence, and supported the evaluation of companies with complex products, supply chains, and stakeholder relationships.\n\nHis work expanded the project’s evidence base and helped the team maintain consistent research practices across two large and rapidly changing sectors.",
+    bio: "Madhav Kumar is a senior at Coppell High School with interests in technology, business, teamwork, and community engagement. He enjoys working out and plays both offensive and defensive line for the Coppell High School football team. He is also involved with several nonprofit organizations.\n\nMadhav joined Impact500 to apply disciplined research to the Technology and Consumer Goods industries. He reviewed publicly available company information, identified relevant responsibility evidence, and supported the evaluation of companies with complex products, supply chains, and stakeholder relationships.\n\nHis work expanded the project’s evidence base and helped the team maintain consistent research practices across two large and rapidly changing sectors.",
     industryCoverage: ["Technology", "Consumer Goods"],
     focus: "Technology and consumer goods industries",
     contribution:
@@ -1472,7 +1451,7 @@ export const researcherRecords: Researcher[] = [
     slug: "ritvesh-achivenkata",
     name: "Ritvesh Achivenkata",
     role: "Researcher",
-    bio: "Ritvesh Achivenkata is an incoming senior at Coppell High School with interests in research, business, and community engagement. Outside school, he enjoys basketball and video games and volunteers with multiple high schools in his community.\n\nRitvesh joined Impact Horizon to investigate responsibility issues in Healthcare and Aerospace. He identified relevant articles, company disclosures, and background sources, then organized that evidence for use in company assessments.\n\nHis research strengthened sector coverage and helped the platform evaluate highly regulated industries where safety, ethics, governance, innovation, and public trust are especially important.",
+    bio: "Ritvesh Achivenkata is a senior at Coppell High School with interests in research, business, and community engagement. Outside school, he enjoys basketball and video games and volunteers with multiple high schools in his community.\n\nRitvesh joined Impact500 to investigate responsibility issues in Healthcare and Aerospace. He identified relevant articles, company disclosures, and background sources, then organized that evidence for use in company assessments.\n\nHis research strengthened sector coverage and helped the platform evaluate highly regulated industries where safety, ethics, governance, innovation, and public trust are especially important.",
     industryCoverage: ["Healthcare", "Aerospace"],
     focus: "Healthcare and aerospace industries",
     contribution:
@@ -1484,7 +1463,7 @@ export const researcherRecords: Researcher[] = [
     slug: "arya-bonthu",
     name: "Arya Bonthu",
     role: "Researcher",
-    bio: "Arya Bonthu is an incoming senior at Coppell High School with interests in media, technology, education, and leadership. He enjoys watching television shows and spending time with friends and helps lead an educational youth program at his local recreation center.\n\nArya joined Impact Horizon to develop research experience while contributing to a public educational resource. He studied companies in the Media and Semiconductor industries, collecting and organizing public evidence used in company assessments.\n\nHis work expanded coverage of two information-intensive sectors and supported consistent analysis of governance, innovation, workforce responsibility, supply chains, and public influence.",
+    bio: "Arya Bonthu is a senior at Coppell High School with interests in media, technology, education, and leadership. He enjoys watching television shows and spending time with friends and helps lead an educational youth program at his local recreation center.\n\nArya joined Impact500 to develop research experience while contributing to a public educational resource. He studied companies in the Media and Semiconductor industries, collecting and organizing public evidence used in company assessments.\n\nHis work expanded coverage of two information-intensive sectors and supported consistent analysis of governance, innovation, workforce responsibility, supply chains, and public influence.",
     industryCoverage: ["Media", "Semiconductors"],
     focus: "Media and semiconductor industries",
     contribution:
@@ -1496,7 +1475,7 @@ export const researcherRecords: Researcher[] = [
     slug: "sidharth-kerthipati",
     name: "Sidharth Kerthipati",
     role: "Researcher",
-    bio: "Sidharth Kerthipati is a junior at Coppell High School with a strong interest in business, financial literacy, and professional development. Outside of school, he enjoys running cross country and spending time with friends. He is actively involved in a financial literacy and professional experience program at his local recreation center, where he helps students develop financial knowledge, leadership, and career-readiness skills.\n\nFor Impact Horizon, Sidharth conducted research across the Materials and Wholesale industries. His work included reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research contributed to expanding the platform's industry coverage and strengthening the accuracy of the Impact Horizon research database.",
+    bio: "Sidharth Kerthipati is a junior at Coppell High School with a strong interest in business, financial literacy, and professional development. Outside of school, he enjoys running cross country and spending time with friends. He is actively involved in a financial literacy and professional experience program at his local recreation center, where he helps students develop financial knowledge, leadership, and career-readiness skills.\n\nFor Impact500, Sidharth conducted research across the Materials and Wholesale industries. His work included reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research contributed to expanding the platform's industry coverage and strengthening the accuracy of the Impact500 research database.",
     industryCoverage: ["Materials", "Wholesale"],
     focus: "Materials and wholesale industries",
     contribution:
@@ -1508,7 +1487,7 @@ export const researcherRecords: Researcher[] = [
     slug: "krithik-nambhari",
     name: "Krithik Nambhari",
     role: "Researcher",
-    bio: "Krithik Nambhari is a senior at Coppell High School with an interest in business, financial technology, and pursuing a future career in fintech. Outside of school, he enjoys playing video games and spending time with friends. Krithik is a 3-time DECA state qualifier and a 1-time Texas Youth & Government state qualifier, experiences that have strengthened his interests in business, leadership, and professional development. He also currently serves in the U.S. Army Reserve.\n\nFor Impact Horizon, Krithik conducted research across the Industrial and Logistics industries. His work involved reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research helped expand Impact Horizon's industry coverage and contributed to the depth and reliability of the company's research database.",
+    bio: "Krithik Nambhari is a senior at Coppell High School with an interest in business, financial technology, and pursuing a future career in fintech. Outside of school, he enjoys playing video games and spending time with friends. Krithik is a 3-time DECA state qualifier and a 1-time Texas Youth & Government state qualifier, experiences that have strengthened his interests in business, leadership, and professional development. He also currently serves in the U.S. Army Reserve.\n\nFor Impact500, Krithik conducted research across the Industrial and Logistics industries. His work involved reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research helped expand Impact500's industry coverage and contributed to the depth and reliability of the company's research database.",
     industryCoverage: ["Industrials", "Logistics"],
     focus: "Industrials and Logistics",
     focusAreas: [
@@ -1520,7 +1499,7 @@ export const researcherRecords: Researcher[] = [
       "Industry benchmarking",
     ],
     contribution:
-      "Krithik reviewed corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources across the Industrial and Logistics industries. His research supported consistent company evaluations and helped strengthen Impact Horizon's coverage of corporate responsibility trends within these sectors.",
+      "Krithik reviewed corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources across the Industrial and Logistics industries. His research supported consistent company evaluations and helped strengthen Impact500's coverage of corporate responsibility trends within these sectors.",
     photoPosition: "center",
     photo: "/images/team/krithik-nambhari.png",
   },
@@ -1528,11 +1507,11 @@ export const researcherRecords: Researcher[] = [
     slug: "vihaan-desai",
     name: "Vihaan Desai",
     role: "Researcher",
-    bio: "Vihaan Desai is a junior at Coppell High School with interests in law, debate, and public policy. He is a Texas Youth & Government State Qualifier and is a member of Coppell High School Debate, where he participates as a member of the Congress team. In his free time, Vihaan enjoys playing basketball and spending time with his friends. He is interested in pursuing a career in law in the future.\n\nFor Impact Horizon, Vihaan conducted research across the Transportation and Food & Drug Stores industries. His work involved reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research helped expand Impact Horizon's industry coverage and contributed to the platform's broader corporate responsibility research database.",
+    bio: "Vihaan Desai is a junior at Coppell High School with interests in law, debate, and public policy. He is a Texas Youth & Government State Qualifier and is a member of Coppell High School Debate, where he participates as a member of the Congress team. In his free time, Vihaan enjoys playing basketball and spending time with his friends. He is interested in pursuing a career in law in the future.\n\nFor Impact500, Vihaan conducted research across the Transportation and Food & Drug Stores industries. His work involved reviewing corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources to support consistent and evidence-based company evaluations. His research helped expand Impact500's industry coverage and contributed to the platform's broader corporate responsibility research database.",
     industryCoverage: ["Transportation", "Food & Drug Stores"],
     focus: "Transportation and Food & Drug Stores",
     contribution:
-      "Vihaan reviewed corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources across the Transportation and Food & Drug Stores industries. His research supported consistent, evidence-based company evaluations and helped expand Impact Horizon's coverage of these sectors.",
+      "Vihaan reviewed corporate responsibility reports, sustainability disclosures, annual reports, SEC filings, and other publicly available sources across the Transportation and Food & Drug Stores industries. His research supported consistent, evidence-based company evaluations and helped expand Impact500's coverage of these sectors.",
     photoPosition: "center",
     photo: "/images/team/vihaan-desai.jpg",
   },
@@ -1540,7 +1519,7 @@ export const researcherRecords: Researcher[] = [
     slug: "sid-harish",
     name: "Sid Harish",
     role: "Design Specialist",
-    bio: "Sid Harish is an incoming junior at Coppell High School with interests in visual communication, digital products, and user experience. Outside school, he enjoys playing soccer and watching movies, interests that complement his attention to teamwork and visual storytelling.\n\nSid joined Impact Horizon to help make complex research easier to navigate and understand. As Design Specialist, he contributed to page layout, interface consistency, information hierarchy, and the overall usability of the website.\n\nHis work helped translate the research team’s evidence and methodology into a more accessible platform, improving how students, researchers, and the public discover and interpret company information.",
+    bio: "Sid Harish is a junior at Coppell High School with interests in visual communication, digital products, and user experience. Outside school, he enjoys playing soccer and watching movies, interests that complement his attention to teamwork and visual storytelling.\n\nSid joined Impact500 to help make complex research easier to navigate and understand. As Design Specialist, he contributed to page layout, interface consistency, information hierarchy, and the overall usability of the website.\n\nHis work helped translate the research team’s evidence and methodology into a more accessible platform, improving how students, researchers, and the public discover and interpret company information.",
     industryCoverage: ["Platform Design", "Research Communication"],
     focus: "Visual design and user experience",
     contribution:

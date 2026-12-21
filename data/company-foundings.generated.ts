@@ -555,7 +555,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
   },
   abbvie: {
     founded: 1888,
-    modernEstablished: 2013,
+    modernEstablished: 2_013,
     sourceTitle: "S&P 500 company reference — founding year",
     sourceUrl: "https://github.com/datasets/s-and-p-500-companies/blob/main/data/constituents.csv",
     verifiedAt: "2026-09-07",
@@ -619,7 +619,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
     status: "verified",
   },
   "american-airlines-group": {
-    founded: 2013,
+    founded: 2_013,
     sourceTitle: "American Airlines Group — company history",
     sourceUrl: "https://en.wikipedia.org/wiki/American_Airlines_Group",
     verifiedAt: "2026-09-07",
@@ -1005,7 +1005,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
   },
   "guidewell-mutual-holding": {
     founded: 1944,
-    modernEstablished: 2013,
+    modernEstablished: 2_013,
     sourceTitle: "GuideWell company history",
     sourceUrl: "https://www.guidewell.com/who-we-are/our-story",
     verifiedAt: "2026-09-07",
@@ -1879,7 +1879,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
   },
   "murphy-usa": {
     founded: 1996,
-    modernEstablished: 2013,
+    modernEstablished: 2_013,
     sourceTitle: "Murphy USA — company history",
     sourceUrl: "https://en.wikipedia.org/wiki/Murphy_USA",
     verifiedAt: "2026-09-07",
@@ -1986,7 +1986,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
     status: "verified",
   },
   "bitgo-holdings": {
-    founded: 2013,
+    founded: 2_013,
     sourceTitle: "founders.io company-history record",
     sourceUrl: "https://en.wikipedia.org/wiki/BitGo",
     verifiedAt: "2026-09-07",
@@ -2993,7 +2993,7 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
   },
   "news-corp": {
     founded: 1980,
-    modernEstablished: 2013,
+    modernEstablished: 2_013,
     sourceTitle: "S&P 500 company reference — founding year",
     sourceUrl: "https://github.com/datasets/s-and-p-500-companies/blob/main/data/constituents.csv",
     verifiedAt: "2026-09-07",
@@ -3544,6 +3544,28 @@ export const companyFoundings: Record<string, CompanyFoundingRecord> = {
     sourceUrl:
       "https://www.resideo.com/us/en/corporate/newsroom/all-articles/Resideo-Announces-Third-Quarter-2018-Financial-Results/",
     verifiedAt: "2026-09-07",
+    status: "verified",
+  },
+  "graphic-packaging-holding": {
+    founded: 2007,
+    sourceUrl:
+      "https://www.sec.gov/Archives/edgar/data/1408075/000119312526186948/d64976ddef14a.htm",
+    sourceTitle: "SEC proxy statement · incorporation of the holding company",
+    verifiedAt: "2026-12-20",
+    status: "verified",
+  },
+  "brightspring-health-services": {
+    founded: 1974,
+    sourceUrl: "https://www.brightspringhealth.com/news/stepstone/",
+    sourceTitle: "BrightSpring · operating history",
+    verifiedAt: "2026-12-20",
+    status: "verified",
+  },
+  "venture-global": {
+    founded: 2_013,
+    sourceUrl: "https://ventureglobal.com/2020/02/25/hello-world-3/",
+    sourceTitle: "Venture Global · company history",
+    verifiedAt: "2026-12-20",
     status: "verified",
   },
 };

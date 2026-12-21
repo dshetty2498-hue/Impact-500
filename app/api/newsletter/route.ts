@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSupabase } from "@/lib/supabase/server";
-import { sendImpactHorizonEmail } from "@/lib/email";
+import { sendImpact500Email } from "@/lib/email";
 import {
   clean,
   cleanLine,
@@ -47,13 +47,13 @@ export async function POST(request: Request) {
   if (error)
     return NextResponse.json({ error: "We could not save your subscription." }, { status: 500 });
   try {
-    await sendImpactHorizonEmail({
+    await sendImpact500Email({
       replyTo: email,
-      subject: "[Impact Horizon Newsletter Subscription] New subscriber",
+      subject: "[Impact500 Newsletter Subscription] New subscriber",
       text: [
         "Submission type: NEWSLETTER SUBSCRIPTION",
         "",
-        "A new newsletter subscription was received through Impact Horizon.",
+        "A new newsletter subscription was received through Impact500.",
         "",
         `Name: ${name || "Not provided"}`,
         `Email: ${email}`,

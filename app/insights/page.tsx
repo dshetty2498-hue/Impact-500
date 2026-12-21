@@ -1,3 +1,5 @@
+import { publicationPath } from "@/lib/publication-metadata";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
 import { ArrowRight, Building2, Clock3, Leaf, Scale, Users } from "lucide-react";
 import { companies, research } from "@/lib/data";
@@ -11,7 +13,7 @@ export const metadata = pageMetadata(
 );
 
 export default function InsightsPage() {
-  const leaders = [...companies].sort((a, b) => b.score - a.score);
+  const leaders = [...companies].sort(compareCompanyScores);
   const pillars = [
     [Leaf, "Environmental leaders", "Environmental"],
     [Scale, "Ethics leaders", "Ethics"],
@@ -69,7 +71,7 @@ export default function InsightsPage() {
         <p className="text-xs uppercase tracking-[.2em] text-cyan">Analyst perspectives</p>
         <div className="mt-7 grid gap-5 md:grid-cols-3">
           {research.slice(0, 3).map((item) => (
-            <Link key={item.slug} href={`/research/${item.slug}`} className="premium-card">
+            <Link key={item.slug} href={publicationPath(item.slug)} className="premium-card">
               <span className="text-xs text-cyan">{item.category}</span>
               <h2 className="mt-5 text-2xl font-semibold">{item.title}</h2>
               <p className="mt-4 leading-7 text-slate-400">{item.excerpt}</p>

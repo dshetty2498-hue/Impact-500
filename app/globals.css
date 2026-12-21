@@ -354,3 +354,81 @@ button:hover {
     color: black;
   }
 }
+
+/* Keep wide charts and tables inside their scrolling regions during resize. */
+.page-shell .grid > :is(div, article, figure, label, section) {
+  min-width: 0;
+}
+.page-shell :is(h1, h2, h3, dd) {
+  overflow-wrap: anywhere;
+}
+.page-shell select.form-control {
+  max-width: 100%;
+}
+@media print {
+  #accessibility-menu,
+  body > aside,
+  nav[aria-label="Breadcrumb"],
+  [aria-labelledby="research-cycle-notice-title"] {
+    display: none !important;
+  }
+  .research-publication header {
+    display: block !important;
+  }
+  .research-publication,
+  .company-comparison {
+    max-width: none;
+    padding: 0;
+    overflow: visible;
+  }
+  :is(.research-publication, .company-comparison) * {
+    color: #162c3a !important;
+    border-color: #c6cfd4 !important;
+    box-shadow: none !important;
+  }
+  :is(.research-publication, .company-comparison)
+    :is(div, section, p, header, span, article, strong) {
+    background-color: transparent !important;
+  }
+  .research-publication :is(nav, aside, details, header a[href="/research"], #sources + section) {
+    display: none !important;
+  }
+  .research-publication .page-shell {
+    padding: 0;
+  }
+  .research-publication :is(h1, h2, h3) {
+    break-after: avoid;
+  }
+  .research-publication :is(figure, li, .surface-card) {
+    break-inside: avoid;
+  }
+  .research-publication header {
+    break-after: page;
+  }
+  .research-publication header figure {
+    margin-top: 20px;
+  }
+  .research-publication header h1 {
+    font-size: 34pt;
+  }
+  .research-publication section[id] {
+    padding: 1rem 0;
+  }
+  .research-publication section[id] p {
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+  .company-comparison .overflow-x-auto {
+    overflow: visible;
+  }
+  .company-comparison .overflow-x-auto > .grid {
+    min-width: 0;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr)) !important;
+  }
+  .company-comparison .overflow-x-auto .grid :is(div, strong) {
+    font-size: 9pt;
+    line-height: 1.35;
+    padding: 5px;
+    overflow-wrap: anywhere;
+  }
+}

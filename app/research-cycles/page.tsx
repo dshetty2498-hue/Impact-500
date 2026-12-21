@@ -1,4 +1,6 @@
+import { companyCount } from "@/lib/counts";
 import Link from "next/link";
+import Image from "next/image";
 import { CheckCircle2, Clock3 } from "lucide-react";
 import { researchCycles, currentResearchCycle } from "@/data/research-cycles";
 import { companies } from "@/lib/data";
@@ -6,7 +8,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
   "Research cycles",
-  "Version history and publication status for Impact Horizon company research.",
+  "Version history and publication status for Impact500 company research.",
   "/research-cycles",
 );
 
@@ -16,7 +18,7 @@ export default function ResearchCyclesPage() {
       <p className="editorial-kicker">Versioned research</p>
       <h1 className="display mt-5 max-w-4xl text-5xl">Research-cycle status and history</h1>
       <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-400">
-        Impact Horizon preserves completed publications and opens a new version before source review
+        Impact500 preserves completed publications and opens a new version before source review
         begins. An updating cycle never overwrites the last published score.
       </p>
 
@@ -45,13 +47,8 @@ export default function ResearchCyclesPage() {
           </span>
         </div>
         <dl className="mt-8 grid gap-5 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4">
-          <CycleMetric
-            label="Cycle began"
-            value={new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" }).format(
-              new Date(`${currentResearchCycle.beganAt}T00:00:00Z`),
-            )}
-          />
-          <CycleMetric label="Universe" value={`${companies.length} companies`} />
+          <CycleMetric label="Review period" value={currentResearchCycle.dateLabel} />
+          <CycleMetric label="Universe" value={`${companyCount(companies.length)}`} />
           <CycleMetric
             label="Evidence reviews completed"
             value={`${currentResearchCycle.companiesReviewed}`}
@@ -61,6 +58,141 @@ export default function ResearchCyclesPage() {
             value={`${currentResearchCycle.companiesWithUpdatedScores}`}
           />
         </dl>
+      </section>
+
+      <section className="mt-16 border-t pt-8" aria-labelledby="cycle-reports">
+        <h2 id="cycle-reports" className="display text-3xl">
+          September–October disclosures
+        </h2>
+        <p className="mt-3 text-sm text-slate-400">
+          Analysis published <time dateTime="2026-12-19">December 19, 2026</time> in the
+          November–December review.
+        </p>
+        <div className="mt-6 grid gap-8 lg:grid-cols-2">
+          <article id="packaging-design-and-recycling" className="space-y-4 border-t pt-5">
+            <Image
+              src="/images/research/photo-17.jpg"
+              alt=""
+              width={1200}
+              height={800}
+              className="aspect-video w-full object-cover"
+            />
+            <h3 className="text-xl font-semibold">Packaging design and actual recycling</h3>
+            <p className="text-sm text-slate-400">Disclosure · October 28, 2026</p>
+            <p className="leading-7 text-slate-400">
+              Estée Lauder reported that 67% of its packaging was designed to be recyclable. Amcor
+              reported that recyclable and recycle-ready packaging accounted for 78% of its
+              production by weight in FY2026. These figures describe different product populations
+              and definitions, so they cannot be used to rank the companies.
+            </p>
+            <p className="leading-7 text-slate-400">
+              To assess actual recovery, look for collection and processing data in the markets
+              where the packaging is sold. Track recycled content separately as a measure of what
+              goes into the packaging.
+            </p>
+            <p className="text-sm text-cyan">
+              <a
+                className="underline"
+                href="https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/10-28-2026"
+              >
+                Estée Lauder FY2026 disclosure
+              </a>
+              {" · "}
+              <a
+                className="underline"
+                href="https://www.amcor.com/sustainability/sustainability-report"
+              >
+                Amcor FY2026 report
+              </a>
+            </p>
+          </article>
+          <article id="apparel-sourcing-evidence" className="space-y-4 border-t pt-5">
+            <Image
+              src="/images/research/photo-18.jpg"
+              alt=""
+              width={1200}
+              height={800}
+              className="aspect-video w-full object-cover"
+            />
+            <h3 className="text-xl font-semibold">Tracking apparel sourcing outcomes</h3>
+            <p className="text-sm text-slate-400">Disclosure · September 15, 2026</p>
+            <p className="leading-7 text-slate-400">
+              Ralph Lauren’s September progress update describes support for cotton growers adopting
+              regenerative practices. Its March strategy announcement identified cotton stewardship
+              as a priority and described plans to expand regenerative and recycled cotton.
+            </p>
+            <p className="leading-7 text-slate-400">
+              Later disclosures can establish whether the program is expanding by reporting grower
+              participation and the share of cotton purchased through the program. Soil and water
+              outcomes call for measurements against a documented baseline over multiple seasons.
+            </p>
+            <p className="text-sm text-cyan">
+              <a className="underline" href="https://investor.ralphlauren.com/node/22646/pdf">
+                September progress release
+              </a>
+              {" · "}
+              <a
+                className="underline"
+                href="https://investor.ralphlauren.com/news-releases/news-release-details/ralph-lauren-announces-next-phase-its-global-citizenship"
+              >
+                March strategy announcement
+              </a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section className="mt-16 border-t pt-8" aria-labelledby="september-october-findings">
+        <h2 id="september-october-findings" className="display text-3xl">
+          September–October 2026 findings
+        </h2>
+        <p className="mt-4 max-w-3xl leading-7 text-slate-400">
+          These company disclosures provide evidence for individual topics. The September–October
+          cycle has no published scores or rankings.
+        </p>
+        <ul className="mt-6 list-disc space-y-4 pl-5 text-slate-300">
+          <li>
+            Estée Lauder reported a 55% reduction in water withdrawals at direct manufacturing sites
+            from FY2019. The reported boundary is direct manufacturing.{" "}
+            <a
+              className="text-cyan underline"
+              href="https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/10-28-2026"
+            >
+              Company disclosure
+            </a>
+          </li>
+          <li>
+            Amcor reported FY2026 Scope 1, 2 and 3 emissions of about 20 million metric tons of
+            CO₂e, down 3% from the previous fiscal year.{" "}
+            <a
+              className="text-cyan underline"
+              href="https://www.amcor.com/sustainability/sustainability-report"
+            >
+              Company report
+            </a>
+          </li>
+          <li>
+            Estée Lauder released its fiscal 2026 social impact and sustainability report on October
+            28. It covers July 2025 through June 2026 and discusses progress on its 2030 goals
+            across operations and the value chain.{" "}
+            <a
+              className="text-cyan underline"
+              href="https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/10-28-2026"
+            >
+              Company announcement
+            </a>
+          </li>
+          <li>
+            Ralph Lauren reported its first year of progress against its Timeless by Design 2030
+            citizenship and sustainability strategy on September 15.{" "}
+            <a
+              className="text-cyan underline"
+              href="https://investor.ralphlauren.com/node/22646/pdf"
+            >
+              Investor relations release
+            </a>
+          </li>
+        </ul>
       </section>
 
       <section className="mt-16">
@@ -86,7 +218,11 @@ export default function ResearchCyclesPage() {
                 <div>
                   <dt className="text-slate-500">Status</dt>
                   <dd className="mt-1 text-white">
-                    {cycle.status === "complete" ? "Complete" : "Updating"}
+                    {cycle.status === "complete"
+                      ? "Complete"
+                      : cycle.status === "archived"
+                        ? "Archived"
+                        : "Updating"}
                   </dd>
                 </div>
                 <div>

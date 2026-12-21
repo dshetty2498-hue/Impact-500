@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://impact-horizon.org";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://impact500-rouge.vercel.app";
 
 type ArticleMetadataOptions = {
   authors: string[];

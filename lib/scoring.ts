@@ -3,6 +3,7 @@ import { gradeForScore } from "@/lib/grading";
 import {
   calculateOverallScore as sharedCalculateOverallScore,
   PILLAR_WEIGHTS,
+  compareCompanyScores,
 } from "@/lib/scoring-engine.mjs";
 
 export { PILLAR_WEIGHTS };
@@ -18,17 +19,15 @@ export type RankedCompany = {
 };
 
 /**
- * Scores determine order. Exact ties are resolved by company name so every
+ * Scores determine order. Exact ties are resolved by Fortune rank, then name so every
  * company has a stable, reproducible ordinal position from 1 through 500.
  */
 export function rankCompanies(companies: readonly Company[]): RankedCompany[] {
-  return [...companies]
-    .sort((left, right) => right.score - left.score || left.name.localeCompare(right.name))
-    .map((company, index) => ({
-      company,
-      rank: index + 1,
-      grade: gradeForScore(company.score),
-    }));
+  return [...companies].sort(compareCompanyScores).map((company, index) => ({
+    company,
+    rank: index + 1,
+    grade: gradeForScore(company.score),
+  }));
 }
 
 export function validateScoringEngine(

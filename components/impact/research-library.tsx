@@ -1,4 +1,5 @@
 "use client";
+import { publicationPath } from "@/lib/publication-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
@@ -67,7 +68,7 @@ export function ResearchLibrary() {
           <Link
             className="group grid gap-6 py-7 md:grid-cols-[3rem_13rem_1fr] md:items-start"
             key={article.slug}
-            href={`/research/${article.slug}`}
+            href={publicationPath(article.slug)}
           >
             <span className="text-xs tabular-nums text-slate-600">
               {String(index + 1).padStart(2, "0")}

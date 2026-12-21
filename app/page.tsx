@@ -1,3 +1,6 @@
+import { publicationPath } from "@/lib/publication-metadata";
+import { ExecutiveAvatar } from "@/components/impact/executive";
+import { companyCount } from "@/lib/counts";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Download, Search } from "lucide-react";
@@ -6,11 +9,12 @@ import { GradeBadge } from "@/components/ui/primitives";
 import { companies, reports, research, team } from "@/lib/data";
 import { pageMetadata } from "@/lib/metadata";
 import { calculateAllIndustryStats, formatIndustryNumber } from "@/lib/industry-data";
-import { currentResearchCycle } from "@/data/research-cycles";
+import { currentResearchCycle, researchCycles } from "@/data/research-cycles";
+import { PILLARS } from "@/lib/scoring-engine.mjs";
 import { rankCompanies } from "@/lib/scoring";
 
 export const metadata = pageMetadata(
-  "Impact Horizon | Corporate responsibility research",
+  "Corporate responsibility research",
   "Transparent corporate responsibility research across America's largest companies and industries.",
   "/",
 );
@@ -19,7 +23,7 @@ const primaryResearch = [
   [
     "Full company directory",
     "/leaderboard#company-directory",
-    "Search and filter 500+ company research profiles",
+    `Search and filter ${companies.length} company research profiles`,
   ],
   ["Impact500 ranking", "/leaderboard", "Compare scores, grades, and change"],
   ["Industry research", "/industries", "Understand sector performance and risk"],
@@ -74,6 +78,17 @@ export default function HomePage() {
                 sizes="(max-width: 1023px) 95vw, 600px"
                 className="object-cover"
               />
+              <aside
+                aria-label="All-time page views"
+                className="absolute right-3 top-3 max-w-[calc(100%-1.5rem)] border border-white/15 bg-[#0d151e]/95 px-4 py-3 shadow-xl backdrop-blur-sm sm:right-5 sm:top-5 sm:px-5 sm:py-4"
+              >
+                <p className="text-[.62rem] font-semibold uppercase tracking-[.16em] text-slate-300 sm:text-xs">
+                  All-time page views
+                </p>
+                <p className="display mt-1 text-3xl tabular-nums leading-none text-white sm:text-4xl">
+                  56,326
+                </p>
+              </aside>
             </div>
             <figcaption className="mt-3 text-xs text-slate-400">
               Photo via{" "}
@@ -88,8 +103,8 @@ export default function HomePage() {
               value={String(new Set(companies.map((company) => company.industry)).size)}
               label="Industries"
             />
-            <Stat value="2" label="Versioned research cycles" />
-            <Stat value="4" label="Responsibility pillars" />
+            <Stat value={String(researchCycles.length)} label="Research cycles" />
+            <Stat value={String(PILLARS.length)} label="Responsibility pillars" />
           </dl>
         </div>
       </section>
@@ -204,7 +219,12 @@ export default function HomePage() {
                         {company.name}
                       </Link>
                     </td>
-                    <td className="py-4 pr-4 text-sm text-slate-300">{company.executive?.name}</td>
+                    <td className="py-4 pr-4 text-sm text-slate-300">
+                      <span className="flex items-center gap-2">
+                        <ExecutiveAvatar company={company} />
+                        {company.executive?.name}
+                      </span>
+                    </td>
                     <td className="py-4 pr-4 text-sm text-slate-400">
                       <Link
                         href={`/industries/${company.industrySlug}`}
@@ -245,7 +265,7 @@ export default function HomePage() {
               className="grid gap-3 py-5 hover:bg-white/[.02] sm:grid-cols-[1.5fr_.55fr_.55fr_1fr] sm:items-center"
             >
               <strong className="text-lg">{group.name}</strong>
-              <span className="text-sm text-slate-500">{group.companyCount} companies</span>
+              <span className="text-sm text-slate-500">{companyCount(group.companyCount)}</span>
               <span className="text-sm tabular-nums text-slate-300">
                 {formatIndustryNumber(group.averageScore)} average
               </span>
@@ -271,7 +291,7 @@ export default function HomePage() {
           <div className="mt-12 grid gap-8 lg:grid-cols-[1.35fr_.65fr]">
             {research[0] && (
               <Link
-                href={`/research/${research[0].slug}`}
+                href={publicationPath(research[0].slug)}
                 className="group border-b pb-8 lg:border-b-0"
               >
                 <div className="relative aspect-[16/8] overflow-hidden bg-panel">
@@ -296,7 +316,7 @@ export default function HomePage() {
             <div className="divide-y border-y lg:border-t-0">
               {research.slice(1, 4).map((article) => (
                 <Link
-                  href={`/research/${article.slug}`}
+                  href={publicationPath(article.slug)}
                   key={article.slug}
                   className="group block py-6 first:pt-0"
                 >
@@ -354,8 +374,8 @@ export default function HomePage() {
               The score is only the beginning.
             </h2>
             <p className="mt-5 max-w-xl leading-8 text-slate-400">
-              Impact Horizon documents scope, evidence standards, weighting, validation, and
-              limitations. Readers can see where the model is strong—and where judgment remains.
+              Impact500 documents scope, evidence standards, weighting, validation, and limitations.
+              Readers can see where the model is strong—and where judgment remains.
             </p>
             <Link href="/methodology" className="link-arrow mt-7">
               Review the methodology <ArrowRight className="size-4" />

@@ -1,3 +1,5 @@
+import { companyCount } from "@/lib/counts";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import type { Company, PillarScores } from "@/lib/domain/types";
 
 export type RiskLevel = "Low" | "Moderate" | "Elevated" | "High";
@@ -24,7 +26,6 @@ export type CompanyRisk = {
 };
 
 type RiskTemplate = Omit<CompanyRisk, "level" | "evidence" | "analysis"> & {
-  baseLevel: Exclude<RiskLevel, "High">;
   context: string;
 };
 
@@ -79,7 +80,6 @@ const sources = {
 const templates: Record<RiskCategory, RiskTemplate> = {
   "Environmental Risk": {
     category: "Environmental Risk",
-    baseLevel: "Elevated",
     frameworkPillar: "Environmental",
     context:
       "The sector can have material energy, emissions, water, waste, or physical-climate exposure.",
@@ -91,7 +91,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Supply Chain Risk": {
     category: "Supply Chain Risk",
-    baseLevel: "Elevated",
     frameworkPillar: "Ethics",
     context: "The sector relies on extended supplier, contractor, logistics, or sourcing networks.",
     whyItMatters:
@@ -102,7 +101,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Regulatory Risk": {
     category: "Regulatory Risk",
-    baseLevel: "Elevated",
     frameworkPillar: "Ethics",
     context:
       "The sector operates under material licensing, safety, market-conduct, reporting, or product requirements.",
@@ -114,7 +112,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Governance Risk": {
     category: "Governance Risk",
-    baseLevel: "Moderate",
     frameworkPillar: "Ethics",
     context:
       "Large, complex organizations depend on clear oversight, incentives, controls, and escalation channels.",
@@ -126,7 +123,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Workforce Risk": {
     category: "Workforce Risk",
-    baseLevel: "Moderate",
     frameworkPillar: "Ethics",
     context:
       "The operating model depends on a substantial, distributed, specialized, or frontline workforce.",
@@ -138,7 +134,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Reputational Risk": {
     category: "Reputational Risk",
-    baseLevel: "Moderate",
     frameworkPillar: "Ethics",
     context:
       "The business has direct consumer visibility or makes public product and responsibility claims.",
@@ -150,7 +145,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Financial Responsibility Risk": {
     category: "Financial Responsibility Risk",
-    baseLevel: "Elevated",
     frameworkPillar: "Financial responsibility",
     context:
       "The business influences access to credit, insurance, investment, payment, or other essential financial products.",
@@ -162,7 +156,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Technology / Cyber Risk": {
     category: "Technology / Cyber Risk",
-    baseLevel: "Elevated",
     frameworkPillar: "Ethics",
     context:
       "The company depends on digital systems, sensitive data, connected products, or critical technology infrastructure.",
@@ -174,7 +167,6 @@ const templates: Record<RiskCategory, RiskTemplate> = {
   },
   "Geopolitical Risk": {
     category: "Geopolitical Risk",
-    baseLevel: "Moderate",
     frameworkPillar: "Financial responsibility",
     context:
       "The sector often depends on cross-border markets, specialized inputs, trade routes, or international regulation.",
@@ -213,11 +205,11 @@ const categorySet = (industry: string): RiskCategory[] => {
 const average = (values: number[]) =>
   values.length ? values.reduce((total, value) => total + value, 0) / values.length : null;
 
-const adjustedLevel = (base: RiskTemplate["baseLevel"], delta: number | null): RiskLevel => {
+const adjustedLevel = (delta: number | null): RiskLevel => {
   if (delta !== null && delta <= -10) return "High";
   if (delta !== null && delta <= -4) return "Elevated";
-  if (delta !== null && delta >= 10 && base === "Moderate") return "Low";
-  return base;
+  if (delta !== null && delta >= 10) return "Low";
+  return "Moderate";
 };
 
 export function companyRiskAnalysis(company: Company, allCompanies: readonly Company[]) {
@@ -237,9 +229,9 @@ export function companyRiskAnalysis(company: Company, allCompanies: readonly Com
         : `${template.frameworkPillar} is ${companyValue.toFixed(1)}, ${Math.abs(delta!).toFixed(1)} points ${delta! >= 0 ? "above" : "below"} the ${company.industry} average of ${peerValue.toFixed(1)}.`;
     return {
       ...template,
-      level: adjustedLevel(template.baseLevel, delta),
-      evidence: `${template.context} Impact Horizon company data: ${comparison}`,
-      analysis: `Impact Horizon treats this as an exposure to monitor, not evidence that an adverse event has occurred. The level combines sector relevance with the company’s related pillar position against current peers and does not alter the CSR score.`,
+      level: adjustedLevel(delta),
+      evidence: `${template.context} Impact500 company data: ${comparison}`,
+      analysis: `Impact500 treats this as an exposure to monitor, not evidence that an adverse event has occurred. The level combines sector relevance with the company’s related pillar position against current peers and does not alter the CSR score.`,
     };
   });
   const order: Record<RiskLevel, number> = { Low: 0, Moderate: 1, Elevated: 2, High: 3 };
@@ -253,7 +245,7 @@ export function companyRiskAnalysis(company: Company, allCompanies: readonly Com
 export function analystObservations(company: Company, allCompanies: readonly Company[]) {
   const peers = allCompanies
     .filter((item) => item.industrySlug === company.industrySlug)
-    .sort((a, b) => b.score - a.score);
+    .sort(compareCompanyScores);
   const peerAverage = average(peers.map((item) => item.score));
   const pillars = Object.entries(company.pillars).sort((a, b) => b[1] - a[1]) as [
     keyof PillarScores,
@@ -270,7 +262,7 @@ export function analystObservations(company: Company, allCompanies: readonly Com
   return [
     {
       label: "Major strength",
-      text: `${pillars[0][0]} is the strongest current pillar at ${pillars[0][1].toFixed(1)}. This is a comparative signal from the Impact Horizon dataset, not an external assurance opinion.`,
+      text: `${pillars[0][0]} is the strongest current pillar at ${pillars[0][1].toFixed(1)}. This is a comparative signal from the Impact500 dataset, not an external assurance opinion.`,
     },
     {
       label: "Important gap",
@@ -288,7 +280,7 @@ export function analystObservations(company: Company, allCompanies: readonly Com
       text:
         peerAverage === null
           ? "A reliable industry comparison is unavailable."
-          : `${company.name} ranks ${rank || "outside the ranked set"} of ${peers.length} ${company.industry} companies and scores ${Math.abs(company.score - peerAverage).toFixed(1)} points ${company.score >= peerAverage ? "above" : "below"} the peer average.`,
+          : `${company.name} ranks ${rank || "outside the ranked set"} of ${companyCount(peers.length)} in ${company.industry} and scores ${Math.abs(company.score - peerAverage).toFixed(1)} points ${company.score >= peerAverage ? "above" : "below"} the peer average.`,
     },
     {
       label: "Area to monitor",
@@ -296,7 +288,9 @@ export function analystObservations(company: Company, allCompanies: readonly Com
     },
     {
       label: "Potential opportunity",
-      text: company.opportunities?.[0] ?? "Insufficient public information available.",
+      text:
+        company.opportunities?.[0] ??
+        "Compare the weakest pillar with the next company disclosure.",
     },
   ];
 }

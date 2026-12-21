@@ -4,34 +4,13 @@ import { InstituteNav } from "@/components/institute/institute-nav";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "Founder & Executive Director",
+  "Founder & Research Lead",
   "Meet Daksh Shetty, founder of Impact500.",
   "/founder",
 );
 
-const timeline = [
-  [
-    "2023",
-    "The question",
-    "Began exploring why corporate responsibility disclosures remained difficult for students and the public to compare.",
-  ],
-  [
-    "2024",
-    "The framework",
-    "Developed a four-pillar model connecting environmental, financial, philanthropic, and ethical performance.",
-  ],
-  [
-    "2025",
-    "Impact500 launches",
-    "Published the first company research, methodology, and annual assessment.",
-  ],
-  [
-    "2026",
-    "A national platform",
-    "Expanded coverage to the complete Fortune 500 research universe and introduced interactive intelligence tools.",
-  ],
-];
-
+import { milestones } from "@/data/milestones";
+import { industries } from "@/lib/data";
 export default function FounderPage() {
   return (
     <main>
@@ -42,7 +21,7 @@ export default function FounderPage() {
             <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2rem] border border-sky-400/20 bg-panel shadow-2xl shadow-sky-950/40">
               <Image
                 src="/images/team/daksh-shetty.jpeg"
-                alt="Daksh Shetty, Founder and Executive Director of Impact500"
+                alt="Daksh Shetty, Founder & Research Lead of Impact500"
                 fill
                 priority
                 sizes="(max-width: 1024px) 90vw, 420px"
@@ -50,7 +29,7 @@ export default function FounderPage() {
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink via-ink/70 to-transparent p-7 pt-24">
                 <p className="text-xs uppercase tracking-[.22em] text-cyan">
-                  Founder & Executive Director
+                  Founder & Research Lead
                 </p>
                 <h1 className="display mt-2 text-3xl">Daksh Shetty</h1>
               </div>
@@ -71,6 +50,12 @@ export default function FounderPage() {
                 sustainability, and financial literacy. He directs the institute’s research
                 strategy, evaluation framework, publication program, and long-term platform
                 development.
+              </p>
+              <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-400">
+                As an IRS-certified VITA tax volunteer and founder of the Professional Pathways
+                Program, Daksh saw how difficult it was for ordinary people to interpret financial
+                and corporate information. He started Impact500 to make company disclosures easier
+                to understand and compare.
               </p>
               <a href="mailto:dshetty2498@gmail.com" className="button-primary mt-8">
                 Contact the institute <ArrowRight className="size-4" />
@@ -95,7 +80,7 @@ export default function FounderPage() {
             [
               GraduationCap,
               "Education",
-              "An interdisciplinary student researcher pursuing business and public-policy leadership.",
+              "Student at Coppell High School pursuing an Associate of Science through Dallas College dual credit.",
             ],
             [
               Target,
@@ -109,6 +94,21 @@ export default function FounderPage() {
               <p className="mt-4 text-sm leading-7 text-slate-400">{text as string}</p>
             </article>
           ))}
+        </section>
+        <section>
+          <h2 className="display text-4xl">What I built</h2>
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
+            {[
+              "I designed the four-pillar scoring framework.",
+              "I built the Impact500 platform.",
+              `I recruited and led a team of student researchers across ${industries.length} industries.`,
+              "I wrote and edited our research publications.",
+            ].map((item) => (
+              <article className="premium-card" key={item}>
+                <p className="leading-7 text-slate-300">{item}</p>
+              </article>
+            ))}
+          </div>
         </section>
         <section className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
           <div>
@@ -132,8 +132,8 @@ export default function FounderPage() {
           <p className="text-xs uppercase tracking-[.2em] text-cyan">Development timeline</p>
           <h2 className="display mt-4 text-4xl">Building the institution.</h2>
           <ol className="mt-10 grid gap-4 md:grid-cols-2">
-            {timeline.map(([year, title, text]) => (
-              <li key={year} className="surface-card">
+            {milestones.map(([year, title, text]) => (
+              <li key={title} className="surface-card">
                 <span className="text-sm font-semibold text-cyan">{year}</span>
                 <h3 className="mt-4 text-xl font-semibold">{title}</h3>
                 <p className="mt-3 leading-7 text-slate-400">{text}</p>

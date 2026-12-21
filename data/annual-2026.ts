@@ -2,7 +2,7 @@ import type { Edition } from "@/lib/annual-reports";
 
 export const annual2026 = {
   year: 2026,
-  slug: "impact-horizon-2026",
+  slug: "impact500-2026",
   headline: "Beyond the",
   emphasis: "rankings",
   tagline:
@@ -18,13 +18,13 @@ export const annual2026 = {
     paragraphs: [
       "Two companies publish a percentage for recyclable packaging. One describes how it designs a package. The other weighs what comes off a production line. Put the numbers side by side and it looks obvious who is ahead.",
       "Then ask how much packaging households actually recycled. Neither percentage answers the question.",
-      "In 2026, Impact Horizon expanded its research to cover the Fortune 500. That gave us a much wider choice of companies to compare. It also made the choice of peers more consequential. A useful comparison starts with the companies’ operations, the people they serve and what their disclosures actually count.",
+      "In 2026, Impact500 expanded its research to cover the Fortune 500. That gave us a much wider choice of companies to compare. It also made the choice of peers more consequential. A useful comparison starts with the companies’ operations, the people they serve and what their disclosures actually count.",
     ],
   },
   quote: {
     text: "Transparency is not a courtesy — it is a corporate obligation.",
     attribution: "From the 2026 founder’s letter, page 2",
-    href: "/reports/impact-horizon-annual-report-2026.pdf#page=2",
+    href: "/reports/impact500-annual-report-2026.pdf#page=2",
   },
   analysis: {
     label: "Industry coverage",
@@ -105,9 +105,9 @@ export const annual2026 = {
       },
       {
         date: "2026-12-19",
-        title: "A new review opens",
+        title: "Review update published",
         detail:
-          "The November–December cycle opened. The September–October review produced field notes without a new set of rankings.",
+          "The November–December update presented findings from September–October disclosures. The last published rankings remained in effect.",
         href: "/research-cycles",
       },
     ],
@@ -123,23 +123,23 @@ export const annual2026 = {
   sources: [
     {
       title: "Fortune 500 company index",
-      note: "Impact Horizon · 2026 company and industry membership",
+      note: "Impact500 · 2026 company and industry membership",
       href: "/leaderboard",
     },
     {
       title: "Research library",
-      note: "Impact Horizon · Publication dates for both years",
+      note: "Impact500 · Publication dates for both years",
       href: "/research",
     },
     {
       title: "Research cycles and field notes",
-      note: "Impact Horizon · Review dates and packaging analysis",
+      note: "Impact500 · Review dates and packaging analysis",
       href: "/research-cycles",
     },
     {
       title: "Original 2026 annual report",
       note: "Impact500 · Founder’s letter, page 2. The archived scoring weights differ from the current methodology.",
-      href: "/reports/impact-horizon-annual-report-2026.pdf",
+      href: "/reports/impact500-annual-report-2026.pdf",
     },
     {
       title: "Fiscal 2026 social impact and sustainability results",

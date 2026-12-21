@@ -1,3 +1,4 @@
+import { publicationPath } from "@/lib/publication-metadata";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -65,7 +66,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const article = publications.find((item) => item.slug === slug);
   return article
-    ? articleMetadata(article.title, article.excerpt, `/research/${article.slug}`, {
+    ? articleMetadata(article.title, article.excerpt, publicationPath(article.slug), {
         authors: [article.author],
         image: article.cover,
         publishedTime: article.publishedAt,
@@ -76,7 +77,7 @@ export async function generateMetadata({
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (slug === "annual-outlook-2025") permanentRedirect("/annual-reports/2025");
-  if (slug === "impact-horizon-2026") permanentRedirect("/annual-reports/2026");
+  if (slug === "impact500-2026") permanentRedirect("/annual-reports/2026");
   const article = publications.find((item) => item.slug === slug);
   if (!article) notFound();
   const articleIndex = publications.findIndex((item) => item.slug === slug);
@@ -104,7 +105,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     }),
   );
   const sourceCategories = [...new Set(article.sources.map((source) => source.category))];
-  const citation = `${article.author}. (${article.publishedAt.slice(0, 4)}). ${article.title}. Impact Horizon.`;
+  const citation = `${article.author}. (${article.publishedAt.slice(0, 4)}). ${article.title}. Impact500.`;
   const structuredData = {
     "@context": "https://schema.org",
     "@type": article.isReport ? "Report" : "Article",
@@ -112,13 +113,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     description: article.excerpt,
     image: `${siteUrl}${article.cover}`,
     datePublished: article.publishedAt,
-    author: { "@type": article.isReport ? "Organization" : "Person", name: article.author },
+    author: { "@type": author ? "Person" : "Organization", name: article.author },
     publisher: { "@id": `${siteUrl}/#organization` },
     mainEntityOfPage: `${siteUrl}/research/${article.slug}`,
   };
 
   return (
-    <article className="overflow-hidden">
+    <article className="research-publication overflow-hidden">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
@@ -209,7 +210,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                     <blockquote className="my-12 border-l-4 border-cyan pl-7 text-2xl font-medium leading-10 text-white md:text-3xl">
                       {article.thesis}
                       <footer className="mt-4 text-sm font-normal uppercase tracking-wider text-cyan">
-                        Impact Horizon research thesis
+                        Impact500 research thesis
                       </footer>
                     </blockquote>
                   )}
@@ -227,7 +228,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                           series={[{ key: "score", label: "CSR score" }]}
                         />
                         <figcaption className="mt-3 text-xs text-slate-500">
-                          Impact Horizon Analysis · current research cycle
+                          Impact500 Analysis · current research cycle
                         </figcaption>
                       </figure>
                       <figure className="min-w-0 border-y py-6">
@@ -247,23 +248,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               ))}
             </div>
 
-            <section className="border-b py-8" aria-label="About the author">
-              <h2 className="display text-2xl">About the author</h2>
-              <p className="mt-3 font-semibold">{article.author}</p>
-              <p className="mt-2 leading-7 text-slate-400">
-                {author?.bio ??
-                  (article.author === "Impact Horizon Research Team"
-                    ? "The Impact Horizon Research Team researches corporate responsibility and publishes the methodology used to evaluate company disclosures."
-                    : "Contributor to Impact Horizon’s research library.")}
-              </p>
-            </section>
+            {author && (
+              <section className="border-b py-8" aria-label="About the author">
+                <h2 className="display text-2xl">About the author</h2>
+                <p className="mt-3 font-semibold">{author.name}</p>
+                <p className="mt-2 leading-7 text-slate-400">{author.bio}</p>
+              </section>
+            )}
             <section id="sources" className="scroll-mt-28 border-b py-14">
               <p className="text-xs uppercase tracking-[.2em] text-cyan">Sources and references</p>
               <h2 className="display mt-4 text-4xl md:text-5xl">Follow the evidence.</h2>
               <p className="mt-5 max-w-3xl leading-7 text-slate-400">
                 External sources provide standards and context. Corporate sources show what
-                organizations disclosed; Impact Horizon calculations and interpretations are
-                identified separately.
+                organizations disclosed; Impact500 calculations and interpretations are identified
+                separately.
               </p>
               <code className="mt-7 block overflow-x-auto border-y bg-ink py-5 text-xs text-slate-300">
                 {citation}
@@ -306,7 +304,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <h2 className="display mt-4 text-4xl">Related research</h2>
               <div className="mt-7 grid gap-5 md:grid-cols-2">
                 {related.map((item) => (
-                  <Link href={`/research/${item.slug}`} key={item.slug} className="premium-card">
+                  <Link href={publicationPath(item.slug)} key={item.slug} className="premium-card">
                     <div className="relative mb-4 aspect-video overflow-hidden rounded-sm">
                       <Image
                         src={item.cover}
@@ -341,7 +339,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                     {relatedReports.map((item) => (
                       <Link
                         key={item.slug}
-                        href={`/research/${item.slug}`}
+                        href={publicationPath(item.slug)}
                         className="block border-t pt-3 text-sm text-slate-300 hover:text-cyan"
                       >
                         {item.title} →
@@ -368,14 +366,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               className="grid gap-4 border-y py-8 sm:grid-cols-2"
               aria-label="Article navigation"
             >
-              <Link href={`/research/${previous.slug}`} className="group p-4 hover:bg-white/[.03]">
+              <Link
+                href={publicationPath(previous.slug)}
+                className="group p-4 hover:bg-white/[.03]"
+              >
                 <span className="text-xs uppercase tracking-wider text-slate-500">
                   ← Previous article
                 </span>
                 <strong className="mt-2 block group-hover:text-cyan">{previous.title}</strong>
               </Link>
               <Link
-                href={`/research/${next.slug}`}
+                href={publicationPath(next.slug)}
                 className="group p-4 text-left hover:bg-white/[.03] sm:text-right"
               >
                 <span className="text-xs uppercase tracking-wider text-slate-500">
@@ -474,7 +475,7 @@ function FindingPanels({ findings }: { findings: (typeof publications)[number]["
               <dd className="mt-2 text-slate-400">{finding.evidence}</dd>
             </div>
             <div>
-              <dt className="font-semibold text-white">Impact Horizon Analysis</dt>
+              <dt className="font-semibold text-white">Impact500 Analysis</dt>
               <dd className="mt-2 text-slate-400">{finding.analysis}</dd>
             </div>
             <div>
@@ -508,9 +509,9 @@ function CaseStudies({ companies: rows }: { companies: typeof companies }) {
               {company.industry} · Fortune #{company.fortuneRank ?? "Data unavailable"}
             </p>
             <p className="mt-4 text-sm leading-6 text-slate-300">
-              Evidence: {company.sources[0]?.title ?? "Company source record unavailable"}. Impact
-              Horizon Analysis: this case is included for its position in the mechanically selected
-              cohort; review the full profile before drawing conclusions.
+              Evidence: {company.sources[0]?.title ?? "Company source record unavailable"}.
+              Impact500 Analysis: this case is included for its position in the mechanically
+              selected cohort; review the full profile before drawing conclusions.
             </p>
             <p className="mt-3 text-sm text-slate-400">
               Pillars: Environmental {company.pillars.Environmental.toFixed(1)} · Financial{" "}

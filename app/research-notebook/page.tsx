@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
   "Research Notebook",
-  "Keep research questions, evidence notes, analysis, and bookmarked Impact Horizon sources together.",
+  "Keep research questions, evidence notes, analysis, and bookmarked Impact500 sources together.",
   "/research-notebook",
 );
 
@@ -18,11 +18,11 @@ export default function ResearchNotebookPage() {
       <SectionTitle
         eyebrow="Research Notebook"
         title="Keep the evidence close."
-        text="Collect questions, source notes, and analysis as you explore the public company index and research library."
+        text="Collect questions, source notes, and analysis as you explore the company leaderboard and research library."
       />
       <p className="mt-6 max-w-3xl border-l-2 border-cyan pl-4 text-sm leading-6 text-slate-400">
         Your notes and saved items stay in this browser on this device. They are not submitted to
-        Impact Horizon or shared with other visitors.
+        Impact500 or shared with other visitors.
       </p>
       <ResearchNotebook />
     </section>

@@ -270,14 +270,14 @@ async function checkSource(source) {
       method: "HEAD",
       redirect: "follow",
       signal: controller.signal,
-      headers: { "user-agent": "ImpactHorizonSourceAudit/1.0" },
+      headers: { "user-agent": "Impact500SourceAudit/1.0" },
     });
     if (response.status === 405) {
       response = await fetch(source.url, {
         method: "GET",
         redirect: "follow",
         signal: controller.signal,
-        headers: { range: "bytes=0-0", "user-agent": "ImpactHorizonSourceAudit/1.0" },
+        headers: { range: "bytes=0-0", "user-agent": "Impact500SourceAudit/1.0" },
       });
     }
     if (response.status >= 200 && response.status < 400) {

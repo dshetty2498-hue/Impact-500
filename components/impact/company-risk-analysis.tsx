@@ -26,7 +26,7 @@ export function CompanyRiskAnalysis({
       <div className="flex flex-col gap-5 border-y py-8 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="flex items-center gap-2 text-xs uppercase tracking-[.18em] text-amber-300">
-            <ShieldAlert className="size-4" /> Impact Horizon analysis
+            <ShieldAlert className="size-4" /> Impact500 analysis
           </p>
           <h2 id="risk-analysis-title" className="display mt-3 text-4xl">
             Risk Analysis
@@ -78,7 +78,7 @@ export function CompanyRiskAnalysis({
                   <dd className="mt-1 text-slate-400">{risk.evidence}</dd>
                 </div>
                 <div>
-                  <dt className="font-semibold text-cyan">Impact Horizon Analysis</dt>
+                  <dt className="font-semibold text-cyan">Impact500 Analysis</dt>
                   <dd className="mt-1 text-slate-300">{risk.analysis}</dd>
                 </div>
                 <div>

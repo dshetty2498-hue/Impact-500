@@ -112,18 +112,17 @@ function prepare(edition: Edition) {
           { value: coverage.profiles, label: "Company profiles" },
           { value: coverage.industries, label: "Industries covered" },
         ]),
-    { value: count, label: `Publications in ${edition.year}` },
+    ...(count ? [{ value: count, label: `Library entries in ${edition.year}` }] : []),
   ];
-  const comparison =
-    editions.some((item) => item.year === edition.year - 1) && prior > 0
-      ? {
-          rows: [
-            { label: String(edition.year - 1), value: prior },
-            { label: String(edition.year), value: count },
-          ],
-          percent: Math.round(((count - prior) / prior) * 100),
-        }
-      : null;
+  const comparison = editions.some((item) => item.year === edition.year - 1)
+    ? {
+        rows: [
+          { label: String(edition.year - 1), value: prior },
+          { label: String(edition.year), value: count },
+        ],
+        percent: prior ? Math.round(((count - prior) / prior) * 100) : null,
+      }
+    : null;
 
   return {
     ...edition,

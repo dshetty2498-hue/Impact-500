@@ -3,12 +3,21 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { industries, team } from "@/lib/data";
 import { resolveIndustryCoverage } from "@/lib/industry-data";
 
 export function TeamGrid() {
   const [open, setOpen] = useState<string>("");
+  useEffect(() => {
+    const showMember = () => {
+      const slug = location.hash.slice(1);
+      if (team.some((member) => member.slug === slug)) setOpen(slug);
+    };
+    showMember();
+    window.addEventListener("hashchange", showMember);
+    return () => window.removeEventListener("hashchange", showMember);
+  }, []);
 
   return (
     <div className="divide-y border-y">
@@ -68,7 +77,9 @@ export function TeamGrid() {
                     {member.industryCoverage && (
                       <section className="mt-7 border-t pt-5">
                         <h3 className="text-[.68rem] font-semibold uppercase tracking-wider text-slate-500">
-                          Industry coverage
+                          {member.slug === "sid-harish" || member.slug === "daksh-shetty"
+                            ? "Focus areas"
+                            : "Industry coverage"}
                         </h3>
                         <div className="mt-3 flex flex-wrap gap-2">
                           {member.industryCoverage.map((industry) => {
@@ -100,13 +111,9 @@ export function TeamGrid() {
                         </h3>
                         <p className="mt-3 font-semibold text-slate-200">{member.focus}</p>
                         {member.focusAreas && (
-                          <ul className="mt-4 grid gap-2 text-sm text-slate-400 sm:grid-cols-2">
-                            {member.focusAreas.map((area) => (
-                              <li key={area} className="border-l border-cyan/40 pl-3">
-                                {area}
-                              </li>
-                            ))}
-                          </ul>
+                          <p className="mt-3 text-sm leading-7 text-slate-400">
+                            {member.focusAreas.join(", ")}.
+                          </p>
                         )}
                       </section>
                       <section>

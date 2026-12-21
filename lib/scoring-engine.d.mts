@@ -67,6 +67,8 @@ export function calculateAssessmentScore(assessment: ResearchAssessment): {
   grade: LetterGrade;
 };
 export function validateAssessment(assessment: ResearchAssessment, cycleId: string): string[];
+type Rankable = { name: string; score: number; fortuneRank?: number | null };
+export function compareCompanyScores(left: Rankable, right: Rankable): number;
 export function rankScoredCompanies<T extends { name: string; score: number }>(
   companies: readonly T[],
 ): (T & { rank: number })[];

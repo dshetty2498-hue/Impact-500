@@ -17,7 +17,7 @@ export const annual2025 = {
     title: "After the training ends",
     paragraphs: [
       "A retailer can tell you how many people finished a training course. Can it tell you how many of them earned a raise, moved into a better job or stayed with the company a year later?",
-      "That second question guided Impact500 in its first year. In January, our annual outlook asked what separates a public promise from a change in how a business operates. In March, our research on retail workers put the question to a practical test.",
+      "That second question guided Impact500 in its first year. Our annual outlook asked what separates a public promise from a change in how a business operates. Our research on retail workers put the question to a practical test.",
       "Training hours tell us something useful about the time a company puts into a program. To learn what employees gained, we need to follow the same group of people after the course ends. Even then, a promotion may reflect a new store opening or a change in hiring. A good report gives readers enough context to weigh those possibilities.",
     ],
   },
@@ -76,22 +76,22 @@ export const annual2025 = {
   },
   review: {
     label: "Publications",
-    title: "The year in print",
+    title: "Research in this edition",
     intro:
-      "The first two publications of 2025 approached the same problem at different scales. The outlook set out a test for corporate accountability. The retail study took that test into the workplace.",
+      "The two studies in this edition approached the same problem at different scales. The outlook set out a test for corporate accountability. The retail study took that test into the workplace.",
     milestones: [
       {
-        date: "2025-01-16",
+        date: "2026-07-22",
         title: "The first annual outlook",
         detail:
-          "Maya Chen examined how a commitment moves from a public announcement to a decision that someone inside the business owns.",
+          "Impact500 Research Team examined how a commitment moves from a public announcement to a decision that someone inside the business owns.",
         href: "#opening",
       },
       {
-        date: "2025-03-21",
+        date: "2026-07-22",
         title: "A closer look at retail work",
         detail:
-          "Elena Ruiz asked what retention, pay and internal mobility can tell us about the value of workforce programs.",
+          "Impact500 Research Team asked what retention, pay and internal mobility can tell us about the value of workforce programs.",
         href: "/research/retail-workforce-signal",
       },
     ],
@@ -107,22 +107,22 @@ export const annual2025 = {
   sources: [
     {
       title: "Founder’s profile and project timeline",
-      note: "Impact Horizon · Launch, mission and founder’s words",
+      note: "Impact500 · Launch, mission and founder’s words",
       href: "/founder",
     },
     {
       title: "Research library",
-      note: "Impact Horizon · Dated publications and bylines",
+      note: "Impact500 · Dated publications and bylines",
       href: "/research",
     },
     {
       title: "The workforce signals missing from retail ESG reports",
-      note: "Elena Ruiz · March 21, 2025",
+      note: "Impact500 Research Team · July 22, 2026",
       href: "/research/retail-workforce-signal",
     },
     {
       title: "Research methodology",
-      note: "Impact Horizon · Current pillar definitions and weighting",
+      note: "Impact500 · Current pillar definitions and weighting",
       href: "/methodology",
     },
     {

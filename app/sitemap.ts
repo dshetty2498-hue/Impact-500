@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
 import { companies, industries, news, publications } from "@/lib/data";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://impact-horizon.org";
+  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://impact500-rouge.vercel.app";
   const paths = [
     "",
     "/leaderboard",
-    "/public-index",
+    "/founder",
     "/companies",
     "/compare",
     "/explorer",
@@ -21,7 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/trends",
     "/statistics",
     "/news",
-    "/annual-report",
     "/annual-reports",
     "/annual-reports/2025",
     "/annual-reports/2026",
@@ -29,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/research-cycles",
     "/why-csr",
     "/about",
-    "/building-impact-horizon",
+    "/building-impact500",
     "/team",
     "/impact",
     "/architecture",
@@ -53,12 +52,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
-    ...publications.map((a) => ({
-      url: `${base}/research/${a.slug}`,
-      lastModified: new Date(a.publishedAt),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
+    ...publications
+      .filter((a) => a.category !== "Annual report")
+      .map((a) => ({
+        url: `${base}/research/${a.slug}`,
+        lastModified: new Date(a.publishedAt),
+        changeFrequency: "monthly" as const,
+        priority: 0.7,
+      })),
     ...industries.map((industry) => ({
       url: `${base}/industries/${industry.slug}`,
       changeFrequency: "monthly" as const,

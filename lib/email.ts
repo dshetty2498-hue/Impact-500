@@ -10,7 +10,7 @@ type Mail = {
   replyTo?: string;
 };
 
-export async function sendImpactHorizonEmail(mail: Mail) {
+export async function sendImpact500Email(mail: Mail) {
   const user = process.env.GMAIL_USER?.trim();
   const password = process.env.GMAIL_APP_PASSWORD?.replaceAll(" ", "").trim();
   if (!user || !password) {
@@ -23,7 +23,7 @@ export async function sendImpactHorizonEmail(mail: Mail) {
   });
 
   await transporter.sendMail({
-    from: `Impact Horizon Website <${user}>`,
+    from: `Impact500 Website <${user}>`,
     to: INQUIRY_DESTINATION,
     replyTo: mail.replyTo,
     subject: mail.subject,

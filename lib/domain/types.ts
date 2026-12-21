@@ -7,7 +7,7 @@ export type PillarScores = {
 
 export type LetterGrade = "A" | "B" | "C" | "D" | "F";
 
-export type ResearchCycleStatus = "updating" | "complete";
+export type ResearchCycleStatus = "updating" | "complete" | "archived";
 
 export type ResearchCycle = {
   id: string;
@@ -53,6 +53,8 @@ export type Company = {
   slug: string;
   name: string;
   ticker: string;
+  exchange?: string;
+  evidenceCoverage?: "In-depth review" | "Standard review";
   industry: string;
   industrySlug: string;
   headquarters: string;
@@ -67,6 +69,7 @@ export type Company = {
     title: string;
     appointedYear: number | null;
     headshot: string | null;
+    photo?: { url: string; credit: string; license: string; licenseUrl?: string };
     biography: string;
     sourceUrl: string;
     verifiedAt: string;
@@ -148,7 +151,7 @@ export type PublicationSource = {
   date: string;
   url: string;
   category:
-    | "Impact Horizon Data"
+    | "Impact500 Data"
     | "Corporate Sources"
     | "Government Sources"
     | "Standards and Nonprofit Sources";

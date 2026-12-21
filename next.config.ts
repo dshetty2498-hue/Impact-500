@@ -17,10 +17,22 @@ const contentSecurityPolicy = [
 
 const nextConfig: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
-  experimental: { optimizePackageImports: ["lucide-react", "recharts"] },
+  experimental: { cpus: 3, optimizePackageImports: ["lucide-react", "recharts"] },
   poweredByHeader: false,
   async redirects() {
     return [
+      { source: "/public-index", destination: "/leaderboard", permanent: true },
+      { source: "/building-impact-horizon", destination: "/building-impact500", permanent: true },
+      {
+        source: "/research/impact-horizon-2026",
+        destination: "/annual-reports/2026",
+        permanent: true,
+      },
+      ...["2025-digital-edition", "2026-digital-edition", "annual-report-2026"].map((name) => ({
+        source: "/reports/impact-horizon-" + name + ".pdf",
+        destination: "/reports/impact500-" + name + ".pdf",
+        permanent: true,
+      })),
       { source: "/annual-report", destination: "/annual-reports/2026", permanent: true },
       {
         source: "/research/annual-outlook-2025",
@@ -28,7 +40,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/research/impact-horizon-2026",
+        source: "/research/impact500-2026",
         destination: "/annual-reports/2026",
         permanent: true,
       },

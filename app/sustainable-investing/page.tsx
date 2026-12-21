@@ -202,7 +202,7 @@ export default function SustainableInvestingPage() {
             ["Industry Intelligence", "/industry-intelligence"],
             ["Company Profiles", "/leaderboard"],
             ["Research Reports", "/publications"],
-            ["Annual Report", "/research/impact-horizon-2026"],
+            ["Annual Report", "/research/impact500-2026"],
           ].map(([label, href]) => (
             <Link className="button-secondary" href={href} key={href}>
               {label}

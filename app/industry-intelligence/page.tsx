@@ -1,3 +1,4 @@
+import { companyCount } from "@/lib/counts";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { companies, industries } from "@/lib/data";
@@ -35,7 +36,7 @@ export default function IndustryIntelligencePage() {
       <section className="surface-card mt-8">
         <InteractiveBarChart
           title="Average CSR score by industry"
-          description="Comparable sector averages based on companies currently covered by Impact Horizon."
+          description="Comparable sector averages based on companies currently covered by Impact500."
           data={sectors.map((sector) => ({
             label: sector.name,
             score: sector.averageScore!,
@@ -48,7 +49,11 @@ export default function IndustryIntelligencePage() {
           slug: sector.slug,
           name: sector.name,
           score: sector.averageScore!,
-          change: average(sector.companies.map((company) => company.change))!,
+          change: average(
+            sector.companies
+              .filter((c) => (c.cycleHistory?.length ?? 0) > 1)
+              .map((company) => company.change),
+          ),
           pillars: {
             Environmental: sector.pillarAverages.Environmental!,
             Ethics: sector.pillarAverages.Ethics!,
@@ -70,7 +75,7 @@ export default function IndustryIntelligencePage() {
             >
               <div>
                 <p className="text-xs uppercase tracking-wider text-cyan">
-                  {sector.companyCount} companies
+                  {companyCount(sector.companyCount)}
                 </p>
                 <h3 className="display mt-3 text-2xl">{sector.name}</h3>
               </div>

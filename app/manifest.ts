@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Impact Horizon",
-    short_name: "Impact Horizon",
+    name: "Impact500",
+    short_name: "Impact500",
     description: "Independent corporate responsibility research.",
     start_url: "/",
     display: "standalone",

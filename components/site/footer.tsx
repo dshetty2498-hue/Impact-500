@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-[88rem] gap-12 px-5 py-16 sm:grid-cols-2 sm:px-8 lg:grid-cols-[1.15fr_.7fr_.7fr_1.25fr] xl:px-10">
         <div>
           <Link href="/" className="focus-ring display text-2xl">
-            Impact Horizon
+            Impact500
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-6 text-zinc-400">
             Independent research making corporate responsibility evidence comparable, transparent,
@@ -31,7 +31,7 @@ export function Footer() {
               Annual Reports
             </Link>
             {[
-              ["Public Index", "/public-index"],
+              ["Leaderboard", "/leaderboard"],
               ["Research Notebook", "/research-notebook"],
               ["Research Library", "/research"],
               ["Research Institute", "/about"],
@@ -71,7 +71,7 @@ export function Footer() {
       <div className="border-t border-white/10 px-5 py-6">
         <div className="mx-auto flex max-w-[88rem] flex-col justify-between gap-3 text-xs text-zinc-500 sm:flex-row">
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <span>© {new Date().getFullYear()} Impact Horizon Research Institute</span>
+            <span>© 2026 Impact500</span>
             <Link href="/research-cycles" className="hover:text-white">
               Research Cycle: {currentResearchCycle.dateLabel} · Status:{" "}
               {currentResearchCycle.status === "complete" ? "Complete" : "Updating"}

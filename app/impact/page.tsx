@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { companies, industries, publications, team } from "@/lib/data";
 
 export const metadata = pageMetadata(
-  "Project Impact",
+  "Impact500",
   "Impact500 research and platform activity at a glance.",
   "/impact",
 );
@@ -21,7 +21,7 @@ export default function ImpactPage() {
     <main className="page-shell">
       <InstituteNav />
       <SectionTitle
-        eyebrow="Project impact"
+        eyebrow="Impact500"
         title={
           <>
             Research infrastructure, <em className="text-cyan">measured.</em>
@@ -38,9 +38,9 @@ export default function ImpactPage() {
         <p className="text-xs uppercase tracking-wider text-cyan">How to read these figures</p>
         <h2 className="mt-5 text-3xl font-semibold">What the numbers cover</h2>
         <p className="mt-5 max-w-4xl leading-8 text-zinc-400">
-          These totals come from the company index, industry directory, research library and team
-          directory. Each publication counts once, including annual reports. The figures describe
-          the scope of our research and do not measure changes in corporate behavior.
+          These totals come from the company leaderboard, industry directory, research library and
+          team directory. Each publication counts once, including annual reports. The figures
+          describe the scope of our research and do not measure changes in corporate behavior.
         </p>
       </section>
     </main>

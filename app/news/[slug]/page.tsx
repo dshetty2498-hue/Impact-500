@@ -1,3 +1,4 @@
+import { publicationPath } from "@/lib/publication-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -20,7 +21,7 @@ export async function generateMetadata({
   const item = news.find((entry) => entry.slug === slug);
   return item
     ? articleMetadata(item.headline, item.summary, `/news/${item.slug}`, {
-        authors: [item.author ?? "Impact500 Research Desk"],
+        authors: [item.author ?? "Impact500 Research Team"],
         publishedTime: item.publishedAt,
       })
     : {};
@@ -39,7 +40,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
     headline: item.headline,
     description: item.summary,
     datePublished: item.publishedAt,
-    author: { "@type": "Organization", name: item.author ?? "Impact500 Research Desk" },
+    author: { "@type": "Organization", name: item.author ?? "Impact500 Research Team" },
     publisher: { "@id": `${siteUrl}/#organization` },
     mainEntityOfPage: `${siteUrl}/news/${item.slug}`,
   };
@@ -103,7 +104,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
         <p className="text-xs uppercase tracking-wider text-cyan">Recommended reading</p>
         <div className="mt-5 grid gap-4 md:grid-cols-3">
           {research.slice(0, 3).map((article) => (
-            <Link key={article.slug} href={`/research/${article.slug}`} className="premium-card">
+            <Link key={article.slug} href={publicationPath(article.slug)} className="premium-card">
               <strong>{article.title}</strong>
               <p className="mt-3 text-sm text-zinc-500">{article.excerpt}</p>
             </Link>

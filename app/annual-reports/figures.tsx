@@ -57,8 +57,8 @@ export function FrameworkChart() {
         </table>
       </div>
       <figcaption>
-        Current Impact Horizon <Link href="/methodology">scoring methodology</Link>. These weights
-        show how we calculate a score. They do not measure company performance in 2025.
+        Current Impact500 <Link href="/methodology">scoring methodology</Link>. These weights show
+        how we calculate a score. They do not measure company performance in 2025.
       </figcaption>
     </figure>
   );
@@ -103,8 +103,8 @@ export function IndustryChart() {
         {largest.companyCount}.
       </p>
       <figcaption>
-        Impact Horizon <Link href="/industries">industry directory</Link> · {coverage.profiles}{" "}
-        company profiles in the 2026 index. Each company belongs to one industry.
+        Impact500 <Link href="/industries">industry directory</Link> · {coverage.profiles} company
+        profiles in the 2026 index. Each company belongs to one industry.
       </figcaption>
     </figure>
   );
@@ -116,11 +116,11 @@ export function OutputChart({
   comparison: NonNullable<AnnualEdition["comparison"]>;
 }) {
   const { rows, percent } = comparison;
-  const max = Math.max(...rows.map((r) => r.value));
+  const max = Math.max(1, ...rows.map((r) => r.value));
   return (
     <figure className={styles.exhibit}>
       <p className={styles.kicker}>Figure 02</p>
-      <h3>Research published by year</h3>
+      <h3>Research library entries by year</h3>
       <div className={styles.bars}>
         {rows.map(({ label, value }) => (
           <div key={label}>
@@ -132,21 +132,25 @@ export function OutputChart({
           </div>
         ))}
       </div>
-      <p className={styles.growth}>
-        <strong>
-          {percent > 0 ? (
-            <ArrowUpRight aria-hidden />
-          ) : percent < 0 ? (
-            <ArrowDownRight aria-hidden />
-          ) : null}
-          {Math.abs(percent)}%
-        </strong>
-        {percent > 0 ? "increase" : percent < 0 ? "decrease" : "change"} in publications compared
-        with {rows[0].label}
-      </p>
+      {percent !== null && (
+        <p className={styles.growth}>
+          <strong>
+            {percent > 0 ? (
+              <ArrowUpRight aria-hidden />
+            ) : percent < 0 ? (
+              <ArrowDownRight aria-hidden />
+            ) : null}
+            {Math.abs(percent)}%
+          </strong>
+          {percent > 0 ? "increase" : percent < 0 ? "decrease" : "change"} in publications compared
+          with {rows[0].label}
+        </p>
+      )}
       <figcaption>
-        Impact Horizon <Link href="/research">research library</Link>. Each article or report counts
-        once by its original publication date. News items and cycle notes are excluded.
+        Impact500 <Link href="/research">research library</Link>. Each article or report counts once
+        by its recorded publication date. For the earliest entries, this is the first date in the
+        repository. The report year refers to the period covered. News items and cycle notes are
+        excluded.
       </figcaption>
     </figure>
   );

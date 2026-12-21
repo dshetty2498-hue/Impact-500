@@ -8,7 +8,6 @@ import {
   methodologyRecords,
   newsRecords,
   reportRecords,
-  researchRecords,
   researcherRecords,
 } from "@/data/platform";
 import type { Company } from "@/lib/domain/types";
@@ -17,7 +16,7 @@ import { publicationRecords } from "@/lib/publications";
 export type { Company } from "@/lib/domain/types";
 export const companies = companyRecords;
 export const industries = industryRecords;
-export const research = researchRecords;
+export const research = publicationRecords.filter((article) => !article.isReport);
 export const publications = publicationRecords;
 export const reports = reportRecords;
 export const news = newsRecords;

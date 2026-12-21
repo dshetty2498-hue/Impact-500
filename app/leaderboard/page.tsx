@@ -1,4 +1,4 @@
-import { PublicIndex } from "@/components/impact/public-index";
+import { Leaderboard } from "@/components/impact/leaderboard";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
@@ -8,5 +8,5 @@ export const metadata = pageMetadata(
 );
 
 export default function LeaderboardPage() {
-  return <PublicIndex />;
+  return <Leaderboard />;
 }

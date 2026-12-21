@@ -1,6 +1,6 @@
 # Research-cycle workspace
 
-This directory is the evidence input boundary for Impact Horizon publication cycles. Public pages never read partial files from here. A completed cycle is published only after all 500 company assessments pass the shared validation and scoring engine.
+This directory is the evidence input boundary for Impact500 publication cycles. Public pages never read partial files from here. A completed cycle is published only after all 500 company assessments pass the shared validation and scoring engine.
 
 ## Start a cycle
 
@@ -19,7 +19,7 @@ Each company assessment must contain:
 - current structural facts with source IDs;
 - source metadata with HTTPS URLs and access dates;
 - Commitment, Governance, Implementation, Outcome, and Verification observations for all four pillars;
-- a 0–100 normalized score, evidence summary, Impact Horizon analysis, and citations for every observation;
+- a 0–100 normalized score, evidence summary, Impact500 analysis, and citations for every observation;
 - reviewer and review date;
 - current strengths, concerns, changes, trends, monitoring priorities, and opportunities.
 

@@ -1,3 +1,4 @@
+import { companyCount } from "@/lib/counts";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { industries, companies } from "@/lib/data";
@@ -31,7 +32,7 @@ export default function IndustriesPage() {
               className="premium-card group"
             >
               <p className="text-xs uppercase tracking-wider text-cyan">
-                {stats.companyCount} companies evaluated
+                {companyCount(stats.companyCount)} evaluated
               </p>
               <h2 className="display mt-6 text-3xl">{industry.name}</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">{industry.description}</p>

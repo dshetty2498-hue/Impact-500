@@ -1,3 +1,5 @@
+import { median } from "@/lib/industry-data";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { companies, industries } from "@/lib/data";
@@ -12,8 +14,7 @@ export const metadata = pageMetadata(
 
 export default function StatisticsPage() {
   const avg = companies.reduce((s, c) => s + c.score, 0) / companies.length;
-  const improved = companies.filter((c) => c.change > 0).length;
-  const leaders = [...companies].sort((a, b) => b.score - a.score).slice(0, 10);
+  const leaders = [...companies].sort(compareCompanyScores).slice(0, 10);
   return (
     <main className="page-shell">
       <SectionTitle
@@ -30,7 +31,7 @@ export default function StatisticsPage() {
           [companies.length, "Company profiles"],
           [industries.length, "Covered industries"],
           [avg.toFixed(1), "Average score"],
-          [`${Math.round((improved / companies.length) * 100)}%`, "Positive momentum"],
+          [median(companies.map((c) => c.score))?.toFixed(1) ?? "Data unavailable", "Median score"],
         ].map(([v, l]) => (
           <article key={l} className="metric-card">
             <strong className="display text-4xl text-cyan md:text-5xl">{v}</strong>
@@ -39,7 +40,7 @@ export default function StatisticsPage() {
         ))}
       </section>
       <section className="surface-card mt-12">
-        <div className="flex items-end justify-between gap-4">
+        <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-xs uppercase tracking-wider text-cyan">Current leaders</p>
             <h2 className="display mt-4 text-4xl">Top ten companies</h2>

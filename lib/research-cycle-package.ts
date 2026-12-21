@@ -103,7 +103,12 @@ function applyCompletedPackage(
         appointedYear: assessment.facts.ceoAppointedYear
           ? fact<number>(assessment, "ceoAppointedYear")
           : null,
-        headshot: company.executive?.headshot ?? null,
+        headshot:
+          company.ceo === fact<string>(assessment, "ceo")
+            ? (company.executive?.headshot ?? null)
+            : null,
+        photo:
+          company.ceo === fact<string>(assessment, "ceo") ? company.executive?.photo : undefined,
         biography: assessment.analysis.changes,
         sourceUrl: ceoSource.url,
         verifiedAt: assessment.reviewedOn,

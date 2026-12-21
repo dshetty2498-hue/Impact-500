@@ -24,7 +24,7 @@ TARGET = Path("data/company-foundings.generated.ts")
 API = "https://www.wikidata.org/w/api.php"
 WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
 SPARQL_API = "https://query.wikidata.org/sparql"
-USER_AGENT = "ImpactHorizonResearch/1.0 (company-history-verification)"
+USER_AGENT = "Impact500Research/1.0 (company-history-verification)"
 WIKIPEDIA_TITLE_ALIASES = {
     "UPS": "United Parcel Service",
     "Nationwide": "Nationwide Mutual Insurance Company",
@@ -73,7 +73,7 @@ OFFICIAL_OVERRIDES: dict[str, dict[str, object]] = {
     },
     "GuideWell Mutual Holding": {
         "founded": 1944,
-        "modernEstablished": 2013,
+        "modernEstablished": 2_013,
         "sourceTitle": "GuideWell company history",
         "sourceUrl": "https://www.guidewell.com/who-we-are/our-story",
     },

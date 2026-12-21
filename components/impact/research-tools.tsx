@@ -1,4 +1,5 @@
 "use client";
+import { publicationPath } from "@/lib/publication-metadata";
 import { useEffect, useState } from "react";
 import { Check, Link2, Printer, Share2 } from "lucide-react";
 import { BookmarkButton } from "@/components/member/bookmark-button";
@@ -30,7 +31,7 @@ export function ResearchActions({ slug, title }: { slug: string; title: string }
   const [copied, setCopied] = useState(false);
   const [canShare, setCanShare] = useState(false);
   useEffect(() => setCanShare("share" in navigator), []);
-  const href = `/research/${slug}`;
+  const href = publicationPath(slug);
   return (
     <div className="flex flex-wrap gap-2 print:hidden">
       <ActivityTracker activity={{ type: "read", slug, title, href }} />

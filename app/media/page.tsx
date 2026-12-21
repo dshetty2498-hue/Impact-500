@@ -73,8 +73,8 @@ export default function MediaPage() {
         <p className="text-xs uppercase tracking-wider text-cyan">Brand use</p>
         <p className="mt-4 max-w-4xl leading-7 text-zinc-400">
           Use the Impact500 name accurately, do not imply endorsement, preserve the logo’s
-          proportions, and attribute published research to the Impact500 Institute with a direct
-          link to the cited page.
+          proportions, and attribute published research to Impact500 with a direct link to the cited
+          page.
         </p>
       </section>
     </main>

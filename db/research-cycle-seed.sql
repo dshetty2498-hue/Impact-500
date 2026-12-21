@@ -1,4 +1,4 @@
--- Impact Horizon methodology v4.2 scoring catalog.
+-- Impact500 methodology v4.2 scoring catalog.
 -- Run after db/schema.sql. Weights are percentages within their parent level.
 
 insert into public.pillars (slug, name, default_weight, display_order)

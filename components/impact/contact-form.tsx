@@ -25,7 +25,7 @@ export function ContactForm() {
       });
       const result = (await response.json()) as { error?: string };
       if (!response.ok && response.status === 503) {
-        const subject = String(data.subject ?? "Impact Horizon inquiry");
+        const subject = String(data.subject ?? "Impact500 inquiry");
         const body = [
           `Name: ${String(data.name ?? "")}`,
           `Email: ${String(data.email ?? "")}`,

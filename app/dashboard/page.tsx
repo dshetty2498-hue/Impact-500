@@ -1,3 +1,4 @@
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
 import { companies, industries } from "@/lib/data";
 import {
@@ -21,7 +22,7 @@ export const metadata = pageMetadata(
   "/dashboard",
 );
 export default function DashboardPage() {
-  const ranked = [...companies].sort((a, b) => b.score - a.score);
+  const ranked = [...companies].sort(compareCompanyScores);
   const industryStats = calculateAllIndustryStats(companies);
   const industryData = industryStats.flatMap((industry) =>
     industry.averageScore === null ? [] : [{ label: industry.name, score: industry.averageScore }],
@@ -131,7 +132,7 @@ export default function DashboardPage() {
         />
         <Metric label="Industries" value={industries.length.toString()} detail="Active coverage" />
       </div>
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <Chart>
           <InteractiveBubbleChart
             title="Performance and company scale"

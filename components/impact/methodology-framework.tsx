@@ -21,7 +21,7 @@ const workflow = [
 const faqs = [
   [
     "How often are scores updated?",
-    "Impact Horizon opens a bi-monthly research cycle, but publishes score changes only after source review and integrity validation are complete. Material corrections may be issued between publications.",
+    "Impact500 opens a bi-monthly research cycle, but publishes score changes only after source review and integrity validation are complete. Material corrections may be issued between publications.",
   ],
   [
     "Can companies influence their score?",

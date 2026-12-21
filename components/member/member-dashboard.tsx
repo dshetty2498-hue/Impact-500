@@ -1,4 +1,5 @@
 "use client";
+import { companyCount } from "@/lib/counts";
 import Link from "next/link";
 import { useState } from "react";
 import { Bell, Bookmark, Clock3, Download, Eye, FolderPlus, Settings, Trash2 } from "lucide-react";
@@ -111,7 +112,7 @@ export function MemberDashboard() {
                 <div>
                   <h3 className="font-semibold">{watchlist.name}</h3>
                   <p className="mt-1 text-xs text-zinc-500">
-                    {watchlist.companies.length} companies
+                    {companyCount(watchlist.companies.length)}
                   </p>
                 </div>
                 <button

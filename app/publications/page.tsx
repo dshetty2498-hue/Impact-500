@@ -1,3 +1,4 @@
+import { publicationPath } from "@/lib/publication-metadata";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, BookOpen, Calendar, Clock, Download, FileText, Quote } from "lucide-react";
@@ -167,7 +168,7 @@ export default function PublicationsPage() {
         <p className="text-xs uppercase tracking-[.2em] text-cyan">Latest releases</p>
         <div className="mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           {newestFirst(publications.filter((item) => !item.isReport)).map((item) => (
-            <Link key={item.slug} href={`/research/${item.slug}`} className="premium-card group">
+            <Link key={item.slug} href={publicationPath(item.slug)} className="premium-card group">
               <div className="relative mb-5 aspect-video overflow-hidden">
                 <Image
                   src={item.cover}

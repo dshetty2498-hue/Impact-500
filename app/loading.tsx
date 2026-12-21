@@ -1,7 +1,9 @@
 export default function Loading() {
   return (
     <section className="page-shell animate-pulse">
-      <span className="sr-only">Loading Impact500 content</span>
+      <span role="status" className="sr-only">
+        Loading Impact500 content
+      </span>
       <div className="h-4 w-36 rounded-full bg-white/10" />
       <div className="mt-6 h-16 max-w-2xl rounded-xl bg-white/10" />
       <div className="mt-5 h-6 max-w-xl rounded-lg bg-white/[.07]" />

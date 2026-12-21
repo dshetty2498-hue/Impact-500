@@ -1,17 +1,29 @@
-export const editionPdf = (year: number) => `/reports/impact-horizon-${year}-digital-edition.pdf`;
+export const editionPdf = (year: number) => `/reports/impact500-${year}-digital-edition.pdf`;
 
-// Estimated from the edited text of the digital editions.
-export const annualReadingMinutes: Record<string, number> = {
-  "annual-outlook-2025": 5,
-  "impact-horizon-2026": 5,
-};
+import { annual2025 } from "@/data/annual-2025";
+import { annual2026 } from "@/data/annual-2026";
 
+export function readingMinutes(...content: unknown[]): number {
+  function words(node: unknown): number {
+    if (typeof node === "string")
+      return /^https?:|^\//.test(node)
+        ? 0
+        : (node.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0);
+    return node && typeof node === "object"
+      ? Object.values(node).reduce<number>((total, v) => total + words(v), 0)
+      : 0;
+  }
+  return Math.max(1, Math.ceil(words(content) / 230));
+}
+export const annualReadingMinutes: Record<string, number> = Object.fromEntries(
+  [annual2025, annual2026].map((edition) => [edition.slug, readingMinutes(edition)]),
+);
 export const reportPhotographs: Record<string, string> = {
   "annual-outlook-2025": "/images/annual/2025.jpg",
   "ai-accountability": "/images/research/photo-2.jpg",
   "credible-climate": "/images/research/photo-3.jpg",
   "retail-workforce-signal": "/images/research/photo-4.jpg",
-  "impact-horizon-2026": "/images/annual/2026.jpg",
+  "impact500-2026": "/images/annual/2026.jpg",
   "technology-outlook": "/images/research/photo-6.jpg",
   "healthcare-benchmark": "/images/research/photo-7.jpg",
   "energy-sustainability": "/images/research/photo-8.jpg",
@@ -40,7 +52,7 @@ export const coverDescriptions: Record<string, string> = {
   "ai-accountability": "Rows of equipment in a data center",
   "credible-climate": "Wind turbines in an open landscape",
   "retail-workforce-signal": "Clothing racks and displays inside a shop",
-  "impact-horizon-2026": "Late sunlight reflects off the glass office towers of Manhattan",
+  "impact500-2026": "Late sunlight reflects off the glass office towers of Manhattan",
   "technology-outlook": "Close-up of electronic circuitry",
   "healthcare-benchmark": "Hospital building",
   "energy-sustainability": "Electricity infrastructure and power lines",
@@ -53,3 +65,9 @@ export const coverDescriptions: Record<string, string> = {
   "environmental-leadership": "Solar panels in sunlight",
   "ethics-governance": "Colleagues collaborating in a shared workspace",
 };
+
+export function publicationPath(slug: string) {
+  if (slug === "annual-outlook-2025") return "/annual-reports/2025";
+  if (slug === "impact500-2026") return "/annual-reports/2026";
+  return "/research/" + slug;
+}

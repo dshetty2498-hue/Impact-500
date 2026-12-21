@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { sendImpactHorizonEmail } from "@/lib/email";
+import { sendImpact500Email } from "@/lib/email";
 import {
   clean,
   cleanLine,
@@ -32,13 +32,13 @@ export async function POST(request: Request) {
   }
 
   try {
-    await sendImpactHorizonEmail({
+    await sendImpact500Email({
       replyTo: email,
-      subject: `[Impact Horizon Inquiry] ${subject}`,
+      subject: `[Impact500 Inquiry] ${subject}`,
       text: [
         "Submission type: INQUIRY",
         "",
-        "New inquiry received through Impact Horizon.",
+        "New inquiry received through Impact500.",
         "",
         `Name: ${name}`,
         `Email: ${email}`,

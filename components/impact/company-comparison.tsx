@@ -1,4 +1,5 @@
 "use client";
+import { ExecutiveAvatar } from "@/components/impact/executive";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Check, Download, Plus, Search, X } from "lucide-react";
@@ -48,7 +49,7 @@ export function CompanyComparison() {
     window.print();
   };
   return (
-    <section className="page-shell">
+    <section className="page-shell company-comparison">
       <SectionTitle
         eyebrow="Comparative analysis"
         title="Compare up to six companies."
@@ -56,7 +57,10 @@ export function CompanyComparison() {
       />
       <div className="mt-10 flex flex-wrap gap-3">
         {selected.map((value, index) => (
-          <div key={`${value}-${index}`} className="relative flex items-center gap-1">
+          <div
+            key={`${value}-${index}`}
+            className="relative flex min-w-0 max-w-full items-center gap-1"
+          >
             <CompanyPicker
               value={value}
               selected={selected}
@@ -88,7 +92,12 @@ export function CompanyComparison() {
       <div className="mt-7 overflow-x-auto rounded-2xl border">
         <div
           className="grid min-w-[720px]"
-          style={{ gridTemplateColumns: `12rem repeat(${compared.length}, minmax(9rem, 1fr))` }}
+          style={
+            {
+              "--columns": compared.length + 1,
+              gridTemplateColumns: `12rem repeat(${compared.length}, minmax(9rem, 1fr))`,
+            } as React.CSSProperties
+          }
         >
           <div className="border-b bg-panel p-5" />
           {compared.map((company) => (
@@ -120,14 +129,26 @@ export function CompanyComparison() {
                 currentResearchCycle.status === "complete" ? "Complete" : "Pending validation",
               ),
             ],
-            ["CEO", ...compared.map((company) => company.executive?.name ?? "")],
+            [
+              "CEO",
+              ...compared.map((company) => (
+                <span key={company.slug} className="flex items-center justify-center gap-2">
+                  <ExecutiveAvatar company={company} />
+                  {company.ceo}
+                </span>
+              )),
+            ],
             ["CEO title", ...compared.map((company) => company.executive?.title ?? "")],
             ["Founded", ...compared.map((company) => company.founded ?? "Data unavailable")],
             ["Published overall score", ...compared.map((company) => company.score)],
             ["Published index rank", ...compared.map((company) => `#${ranks.get(company.slug)}`)],
             [
               "Score change (last publication)",
-              ...compared.map((company) => `${company.change > 0 ? "+" : ""}${company.change}`),
+              ...compared.map((company) =>
+                (company.cycleHistory?.length ?? 0) < 2
+                  ? "Single cycle"
+                  : `${company.change > 0 ? "+" : ""}${company.change}`,
+              ),
             ],
             [
               "Risk profile",
@@ -137,7 +158,7 @@ export function CompanyComparison() {
               "Index percentile",
               ...compared.map(
                 (company) =>
-                  `${Math.round((1 - ((ranks.get(company.slug) ?? 1) - 1) / companies.length) * 100)}th`,
+                  `${Number(((100 * (companies.length - (ranks.get(company.slug) ?? 1))) / Math.max(1, companies.length - 1)).toFixed(1))}th`,
               ),
             ],
             ["Revenue", ...compared.map((company) => `$${company.revenueBillions}B`)],
@@ -160,7 +181,7 @@ export function CompanyComparison() {
           ))}
         </div>
       </div>
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="rounded-2xl border bg-panel p-6">
           <MultiRadarChart
             title="Responsibility profile"
@@ -224,7 +245,10 @@ export function CompanyComparison() {
             </p>
             <h2 className="mt-3 text-xl font-semibold">{company.name}</h2>
             <p className="mt-2 text-sm text-zinc-400">
-              <span className="text-zinc-500">CEO:</span> {company.executive?.name}
+              <span className="inline-flex items-center gap-2">
+                <ExecutiveAvatar company={company} />
+                CEO · {company.executive?.name}
+              </span>
             </p>
             <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-emerald-400">
               Strengths
@@ -287,13 +311,13 @@ function CompanyPicker({
       .slice(0, 12);
   }, [query, selected, value]);
   return (
-    <div className="relative">
+    <div className="relative min-w-0">
       <button
         type="button"
         aria-label={label}
         aria-expanded={open}
         onClick={() => setOpen((state) => !state)}
-        className="focus-ring min-w-56 rounded-xl border bg-panel px-4 py-3 text-left hover:border-cyan/40"
+        className="focus-ring w-full rounded-xl border bg-panel px-4 py-3 text-left hover:border-cyan/40 sm:min-w-56"
       >
         <strong className="block text-sm">{current?.name}</strong>
         <small className="text-zinc-500">
@@ -301,7 +325,7 @@ function CompanyPicker({
         </small>
       </button>
       {open && (
-        <div className="absolute left-0 top-[calc(100%+.5rem)] z-40 w-80 overflow-hidden rounded-2xl border bg-ink p-2 shadow-2xl shadow-black/40">
+        <div className="absolute left-0 top-[calc(100%+.5rem)] z-40 w-80 max-w-[calc(100vw-3rem)] overflow-hidden rounded-2xl border bg-ink p-2 shadow-2xl shadow-black/40">
           <label className="relative block">
             <span className="sr-only">Search companies</span>
             <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
@@ -310,7 +334,7 @@ function CompanyPicker({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               onKeyDown={(event) => event.key === "Escape" && setOpen(false)}
-              placeholder="Search 500+ companies…"
+              placeholder={`Search ${companies.length} companies…`}
               className="focus-ring w-full rounded-xl border bg-panel py-3 pl-9 pr-3 text-sm"
             />
           </label>

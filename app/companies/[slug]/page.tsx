@@ -1,20 +1,16 @@
+import { companyCount } from "@/lib/counts";
+import { publicationPath } from "@/lib/publication-metadata";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
+import { ExecutiveAvatar, EvidenceBadge } from "@/components/impact/executive";
 import { companies, companyDetails, research } from "@/lib/data";
 import { Badge, Score } from "@/components/ui/primitives";
 import { InteractiveLineChart, InteractiveRadarChart } from "@/components/impact/charts";
 import { pageMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
 import { ProfileActions } from "@/components/impact/profile-actions";
-import {
-  ArrowUpRight,
-  CheckCircle2,
-  CircleAlert,
-  ExternalLink,
-  FileText,
-  UserRound,
-} from "lucide-react";
+import { ArrowUpRight, CheckCircle2, CircleAlert, ExternalLink, FileText } from "lucide-react";
 import { ActivityTracker } from "@/components/member/activity-tracker";
 import { ReadingProgress } from "@/components/impact/research-tools";
 import { CompanyLogo } from "@/components/impact/company-logo";
@@ -62,7 +58,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   const industryRank =
     [...companies]
       .filter((item) => item.industry === company.industry)
-      .sort((a, b) => b.score - a.score)
+      .sort(compareCompanyScores)
       .findIndex((item) => item.slug === company.slug) + 1;
   const impactRank = rankCompanies(companies).find(
     (item) => item.company.slug === company.slug,
@@ -113,7 +109,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
     about: {
       "@type": "Organization",
       name: company.name,
-      tickerSymbol: company.ticker,
+      tickerSymbol: company.exchange ? company.ticker : undefined,
       url: company.website,
     },
     variableMeasured: [
@@ -149,22 +145,22 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </strong>
         <span className="mt-1 block text-xs leading-5 text-slate-500">
           {currentResearchCycle.status === "complete"
-            ? `Updated for Impact Horizon Research Cycle — ${publishedCycle.dateLabel}.`
+            ? `Updated for Impact500 Research Cycle — ${publishedCycle.dateLabel}.`
             : `Current score published in ${publishedCycle.dateLabel}. This profile remains under evidence review and will not receive a new score until validation is complete.`}
         </span>
       </div>
       <div className="mt-8 border-y py-8 md:py-10">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
-          <div className="flex items-start gap-6">
+          <div className="flex min-w-0 items-start gap-4 md:gap-6">
             <CompanyLogo
               name={company.name}
               website={company.website}
               logo={company.logo}
               size="xl"
               priority
-              className="shadow-xl shadow-black/20"
+              className="shadow-xl shadow-black/20 max-sm:!size-16 max-sm:!p-2"
             />
-            <div>
+            <div className="min-w-0 [overflow-wrap:anywhere]">
               <Link
                 href={`/industries/${company.industrySlug}`}
                 className="focus-ring inline-flex"
@@ -174,18 +170,23 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
               </Link>
               <h1 className="display mt-4 text-4xl md:text-5xl">{company.name}</h1>
               <p className="mt-3 text-zinc-400">
-                Fortune #{company.fortuneRank ?? "—"} · {company.ticker} · {company.headquarters}
+                Fortune #{company.fortuneRank ?? "—"} · {company.exchange} {company.ticker} ·{" "}
+                {company.headquarters}
               </p>
+              <Link href="/methodology#coverage">
+                <EvidenceBadge company={company} />
+              </Link>
               <dl className="mt-5 grid gap-x-8 gap-y-3 text-sm sm:grid-cols-2">
                 <div>
                   <dt className="text-xs uppercase tracking-wider text-zinc-500">CEO</dt>
-                  <dd className="mt-1 font-medium text-white">{company.executive?.name}</dd>
+                  <dd className="mt-1 flex items-center gap-2 font-medium text-white">
+                    <ExecutiveAvatar company={company} />
+                    {company.executive?.name}
+                  </dd>
                 </div>
                 <div>
                   <dt className="text-xs uppercase tracking-wider text-zinc-500">Founded</dt>
-                  <dd className="mt-1 font-medium text-white">
-                    {company.founded ?? "Insufficient public information available."}
-                  </dd>
+                  <dd className="mt-1 font-medium text-white">{company.founded}</dd>
                   {company.founding?.modernEstablished && (
                     <dd className="mt-1 text-xs text-zinc-500">
                       Modern company established: {company.founding.modernEstablished}
@@ -237,30 +238,36 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         <article id="leadership" className="surface-card scroll-mt-40">
           <p className="text-xs uppercase tracking-[.18em] text-cyan">Executive leadership</p>
           <div className="mt-6 flex items-start gap-4">
-            <div className="relative grid size-20 shrink-0 place-items-center overflow-hidden rounded-xl border bg-white/[.04] text-zinc-500">
-              {company.executive?.headshot ? (
-                <Image
-                  src={company.executive.headshot}
-                  alt={`Portrait of ${company.executive.name}`}
-                  fill
-                  sizes="80px"
-                  className="object-cover"
-                />
-              ) : (
-                <UserRound className="size-8" aria-hidden="true" />
-              )}
-            </div>
+            <ExecutiveAvatar company={company} large />
             <div>
               <h2 className="text-xl font-semibold">{company.executive?.name}</h2>
               <p className="mt-1 text-sm text-cyan">{company.executive?.title}</p>
-              <p className="mt-1 text-xs text-zinc-500">
-                {company.executive?.appointedYear
-                  ? `Appointed ${company.executive.appointedYear}`
-                  : "Appointment year pending verification"}
-              </p>
+              {company.executive?.appointedYear && (
+                <p className="mt-1 text-xs text-zinc-400">
+                  Appointed {company.executive.appointedYear}
+                </p>
+              )}
             </div>
           </div>
-          <p className="mt-5 text-sm leading-7 text-zinc-400">{company.executive?.biography}</p>
+          {company.executive?.photo && (
+            <p className="mt-3 text-xs leading-relaxed text-zinc-400">
+              <a className="underline" href={company.executive.photo.url}>
+                Photo · {company.executive.photo.credit}
+              </a>{" "}
+              ·{" "}
+              {company.executive.photo.licenseUrl ? (
+                <a className="underline" href={company.executive.photo.licenseUrl}>
+                  {company.executive.photo.license}
+                </a>
+              ) : (
+                company.executive.photo.license
+              )}{" "}
+              · Square crop
+            </p>
+          )}
+          {company.executive?.biography && (
+            <p className="mt-5 text-sm leading-7 text-zinc-400">{company.executive.biography}</p>
+          )}
           <div className="mt-5 flex items-center justify-between gap-3 border-t pt-4 text-xs">
             <span
               className={
@@ -282,7 +289,10 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           </div>
         </article>
       </section>
-      <div id="performance" className="mt-14 grid scroll-mt-40 gap-5 lg:grid-cols-[1.2fr_.8fr]">
+      <div
+        id="performance"
+        className="mt-14 grid scroll-mt-40 grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,.8fr)]"
+      >
         <div className="surface-card">
           <InteractiveLineChart
             area
@@ -323,25 +333,30 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
       <dl className="mt-5 grid gap-4 rounded-2xl border bg-panel p-6 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
-        <Stat label="Ticker" value={company.ticker} />
+        <Stat
+          label={company.exchange ? "Ticker" : "Ownership"}
+          value={[company.exchange, company.ticker].filter(Boolean).join(" · ")}
+        />
         <Stat label="CEO" value={company.executive!.name} />
-        <Stat
-          label="Founded"
-          value={
-            company.founded !== null
-              ? String(company.founded)
-              : "Insufficient public information available."
-          }
-          href={company.founding?.sourceUrl}
-        />
-        <Stat label="Employees" value={company.employees.toLocaleString()} />
+        {company.founded && (
+          <Stat
+            label="Founded"
+            value={String(company.founded)}
+            href={company.founding?.sourceUrl}
+          />
+        )}
+        {company.employees > 0 && (
+          <Stat label="Employees" value={company.employees.toLocaleString()} />
+        )}
         <Stat label="Revenue" value={`$${company.revenueBillions}B`} />
-        <Stat
-          label="Market cap"
-          value={company.marketCapBillions ? `$${company.marketCapBillions}B` : "Research pending"}
-        />
+        {!!company.marketCapBillions && (
+          <Stat
+            label="Market cap · Fortune snapshot"
+            value={"$" + company.marketCapBillions + "B"}
+          />
+        )}
         <Stat label="Industry rank" value={`#${industryRank}`} />
-        <Stat label="Impact Horizon rank" value={`#${impactRank}`} />
+        <Stat label="Impact500 rank" value={`#${impactRank}`} />
         <Stat
           label={`Fortune ${company.fortuneRankYear}`}
           value={company.fortuneRank ? `#${company.fortuneRank}` : "Not ranked"}
@@ -357,11 +372,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         />
       </dl>
       <p className="mt-3 text-xs text-zinc-500">
-        Fortune rank and leadership are displayed with their source year and latest review date.
-        Expanded profiles may retain historical structural facts and modeled Impact Horizon
-        responsibility values pending analyst review.
+        Workforce, revenue and market data reflect the Fortune {company.fortuneRankYear} snapshot.
+        Leadership and listing information was checked on {company.executive?.verifiedAt}. Scores
+        include modeled baseline values.
       </p>
-      <section className="mt-5 grid gap-5 lg:grid-cols-2">
+      <section className="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-2">
         <article className="surface-card">
           <p className="text-xs uppercase tracking-wider text-cyan">Industry overview</p>
           <h2 className="mt-5 text-2xl font-semibold">
@@ -370,9 +385,10 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             </Link>
           </h2>
           <p className="mt-4 leading-7 text-zinc-400">
-            The published {company.industry.toLowerCase()} cohort contains {industryMembers.length}{" "}
-            companies with an average CSR score of {industryAverage.toFixed(1)}. Comparisons
-            emphasize disclosure quality, verified outcomes, and sector-specific operating risks.
+            The published {company.industry.toLowerCase()} cohort contains{" "}
+            {companyCount(industryMembers.length)} with an average CSR score of{" "}
+            {industryAverage.toFixed(1)}. Comparisons emphasize disclosure quality, verified
+            outcomes, and sector-specific operating risks.
           </p>
         </article>
         <article className="surface-card">
@@ -534,7 +550,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           ))}
           {!details.initiatives.length && (
             <p className="rounded-2xl border bg-panel p-6 text-zinc-400">
-              Insufficient public information available.
+              Review the{" "}
+              <a className="text-cyan underline" href="#sources">
+                source documents
+              </a>{" "}
+              for company-reported programs and commitments.
             </p>
           )}
         </div>
@@ -550,8 +570,8 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           Analyst Observations
         </h2>
         <p className="mt-4 max-w-3xl leading-7 text-zinc-400">
-          Research-based interpretation of the current Impact Horizon dataset. These observations
-          are analytical judgments, not company-reported facts.
+          Research-based interpretation of the current Impact500 dataset. These observations are
+          analytical judgments, not company-reported facts.
         </p>
         <div className="mt-7 grid gap-4 md:grid-cols-2">
           {observations.map((observation, index) => (
@@ -591,7 +611,11 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           ))}
           {!company.recentNews.length && (
             <p className="rounded-2xl border bg-panel p-6 text-zinc-400">
-              Insufficient public information available.
+              See the{" "}
+              <a className="text-cyan underline" href="#sources">
+                company disclosures
+              </a>{" "}
+              and relevant research below.
             </p>
           )}
         </div>
@@ -601,7 +625,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             {relatedArticles.map((article) => (
               <Link
                 key={article.slug}
-                href={`/research/${article.slug}`}
+                href={publicationPath(article.slug)}
                 className="premium-card group"
               >
                 <span className="text-xs uppercase tracking-wider text-cyan">

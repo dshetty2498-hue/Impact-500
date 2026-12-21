@@ -770,7 +770,7 @@ export const fortune5002026 = [
     106,
     "Thermo Fisher Scientific",
     44556.0,
-    "Scientific,Photographic and Control Equipment",
+    "Scientific, Photographic and Control Equipment",
     "Massachusetts",
     "Marc N. Casper",
     "sec-cross-check",
@@ -1585,7 +1585,7 @@ export const fortune5002026 = [
     "Ernie Garcia, III",
     "sec-cross-check",
   ],
-  [221, "Altria Group", 20139.0, "Tobacco", "Virginia", "Salvatore Mancuso", "sec-cross-check"],
+  [221, "Altria Group", 20_139.0, "Tobacco", "Virginia", "Salvatore Mancuso", "sec-cross-check"],
   [
     222,
     "Boston Scientific",

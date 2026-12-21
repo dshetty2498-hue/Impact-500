@@ -1,3 +1,4 @@
+import { publicationPath } from "@/lib/publication-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -92,6 +93,7 @@ function Cover({ report }: { report: AnnualEdition }) {
           </div>
           <div className={styles.byline}>
             <p>{report.author}</p>
+            {report.year === 2026 && <p>Updated December 20, 2026</p>}
             <div className={styles.meta}>
               <time dateTime={report.publishedAt}>{report.date}</time>
               <span>{report.read} read</span>
@@ -236,7 +238,7 @@ function FurtherReading({ report }: { report: AnnualEdition }) {
           {report.related.map((slug) => {
             const related = publicationFor(slug);
             return (
-              <Link key={slug} href={`/research/${slug}`}>
+              <Link key={slug} href={publicationPath(slug)}>
                 <Image
                   alt={coverDescriptions[slug]}
                   src={related.cover}
@@ -268,7 +270,7 @@ export default async function AnnualReport({ params }: Props) {
     headline: `${report.headline} ${report.emphasis}`,
     datePublished: report.publishedAt,
     dateModified: "2026-12-20",
-    author: { "@type": report.year === 2025 ? "Person" : "Organization", name: report.author },
+    author: { "@type": "Organization", name: report.author },
     publisher: { "@id": `${siteUrl}/#organization` },
     description: report.tagline,
     mainEntityOfPage: `${siteUrl}${report.href}`,
@@ -339,7 +341,7 @@ export default async function AnnualReport({ params }: Props) {
             <h3>Milestones</h3>
             <ol className={styles.timeline}>
               {review.milestones.map(({ date, title, detail, href }) => (
-                <li key={date}>
+                <li key={title}>
                   <time dateTime={date}>
                     {new Intl.DateTimeFormat("en-US", {
                       month: "short",
@@ -374,9 +376,9 @@ export default async function AnnualReport({ params }: Props) {
           <Chapter id="sources" number={6} label="Sources" title="Notes and references">
             <p className={styles.note}>
               This digital edition revisits the {report.year} report, originally published on{" "}
-              {report.date}. Impact Horizon updated the analysis on December 20, 2026.
+              {report.date}. Impact500 updated the analysis on December 20, 2026.
               {report.year === 2025
-                ? " The original outlook is credited to Maya Chen. The workforce study followed in March. Current company profiles provide context for the examples."
+                ? " The original outlook is credited to Impact500 Research Team. The outlook and workforce study entered the research library on the same day. Current company profiles provide context for the examples."
                 : " Coverage figures describe the 2026 index. The company examples use self-reported figures with different definitions. Neither example establishes a change in rank."}
             </p>
             <ol className={styles.sources}>

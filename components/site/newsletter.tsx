@@ -32,7 +32,7 @@ export function Newsletter() {
       setMessage(
         result.duplicate
           ? "You’re already subscribed with this email address."
-          : "You’re subscribed. Thank you for joining Impact Horizon.",
+          : "You’re subscribed. Thank you for joining Impact500.",
       );
       form.reset();
     } catch (caught) {
@@ -87,7 +87,7 @@ export function Newsletter() {
         </button>
       </div>
       <p className="mt-3 text-xs leading-5 text-slate-400">
-        We use your email only for Impact Horizon updates. You can request removal at any time.
+        We use your email only for Impact500 updates. You can request removal at any time.
       </p>
       <div
         className={`mt-2 flex min-h-5 items-start gap-2 text-xs ${error ? "text-rose-300" : "text-emerald-300"}`}

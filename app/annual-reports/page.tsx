@@ -7,7 +7,7 @@ import styles from "./annual.module.css";
 
 export const metadata = pageMetadata(
   "Annual Reports",
-  "Read Impact Horizon’s annual research on corporate responsibility, explore the evidence and download each edition.",
+  "Read Impact500’s annual research on corporate responsibility, explore the evidence and download each edition.",
   "/annual-reports",
 );
 
@@ -16,7 +16,7 @@ export default function AnnualReports() {
     <section className={styles.archive}>
       <div className={styles.container}>
         <header className={styles.archiveIntro}>
-          <p className={styles.kicker}>Impact Horizon</p>
+          <p className={styles.kicker}>Impact500</p>
           <h1>
             Annual <em>reports</em>
           </h1>

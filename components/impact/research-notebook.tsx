@@ -258,10 +258,10 @@ export function ResearchNotebook() {
             Browse research library <ArrowUpRight aria-hidden className="size-4" />
           </Link>
           <Link
-            href="/public-index"
+            href="/leaderboard"
             className="inline-flex items-center justify-between rounded-xl border p-4 text-sm hover:border-cyan/40 hover:text-cyan"
           >
-            Open the Public Index <ArrowUpRight aria-hidden className="size-4" />
+            Open the Leaderboard <ArrowUpRight aria-hidden className="size-4" />
           </Link>
         </div>
       </aside>

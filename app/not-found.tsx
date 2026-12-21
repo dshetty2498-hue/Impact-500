@@ -9,7 +9,7 @@ export default function NotFound() {
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Link className="button-primary" href="/search">
-          Search Impact Horizon
+          Search Impact500
         </Link>
         <Link className="button-secondary" href="/">
           Return home

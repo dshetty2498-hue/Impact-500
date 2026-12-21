@@ -13,15 +13,15 @@ import { currentResearchCycle, previousResearchCycle } from "@/data/research-cyc
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Impact Horizon | Corporate responsibility research",
-    template: "%s | Impact Horizon",
+    default: "Impact500 | Corporate responsibility research",
+    template: "%s | Impact500",
   },
   description:
     "Independent intelligence on corporate social responsibility across America's most influential companies.",
-  applicationName: "Impact Horizon",
-  authors: [{ name: "Impact Horizon Research Institute" }],
-  creator: "Impact Horizon Research Institute",
-  publisher: "Impact Horizon Research Institute",
+  applicationName: "Impact500",
+  authors: [{ name: "Impact500" }],
+  creator: "Impact500",
+  publisher: "Impact500",
   category: "Corporate responsibility research",
   verification: {
     google: "aK7LOkY3Vb2a2icJ8ObnEm_fQwj6rzhHrmfc9OcucHQ",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.webmanifest",
   openGraph: {
     type: "website",
-    siteName: "Impact Horizon",
+    siteName: "Impact500",
     images: [{ url: "/opengraph-image" }],
   },
   twitter: { card: "summary_large_image" },
@@ -49,15 +49,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       {
         "@type": "Organization",
         "@id": `${siteUrl}/#organization`,
-        name: "Impact Horizon Research Institute",
-        alternateName: "Impact Horizon",
+        name: "Impact500",
         url: siteUrl,
         description: "Independent intelligence on corporate responsibility.",
       },
       {
         "@type": "WebSite",
         "@id": `${siteUrl}/#website`,
-        name: "Impact Horizon",
+        name: "Impact500",
         url: siteUrl,
         publisher: { "@id": `${siteUrl}/#organization` },
         inLanguage: "en-US",

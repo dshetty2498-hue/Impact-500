@@ -37,7 +37,11 @@ export function AccessibilityControls() {
       preferences.simplifiedAnimation,
     );
     document.documentElement.style.fontSize = `${preferences.scale}%`;
-    localStorage.setItem("impact-horizon-accessibility", JSON.stringify(preferences));
+    try {
+      localStorage.setItem("impact-horizon-accessibility", JSON.stringify(preferences));
+    } catch {
+      /* Preferences still apply on this page. */
+    }
   }, [preferences]);
   useEffect(() => {
     if (!open) return;

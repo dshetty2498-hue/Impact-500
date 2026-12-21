@@ -12,11 +12,15 @@ export function ResearchCycleNotice({
   cycle: ResearchCycle;
   previousCycle: ResearchCycle;
 }) {
-  const storageKey = `impact-horizon-cycle-notice:${cycle.id}`;
+  const storageKey = `impact500-cycle-notice:${cycle.id}`;
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    setVisible(sessionStorage.getItem(storageKey) !== "dismissed");
+    try {
+      setVisible(localStorage.getItem(storageKey) !== "dismissed");
+    } catch {
+      setVisible(true);
+    }
   }, [storageKey]);
 
   if (!visible || cycle.status !== "updating") return null;
@@ -33,7 +37,7 @@ export function ResearchCycleNotice({
             Official research update
           </p>
           <h2 id="research-cycle-notice-title" className="display mt-2 text-2xl">
-            Impact Horizon is conducting its latest bi-monthly research cycle.
+            Impact500 is conducting its latest bi-monthly research cycle.
           </h2>
           <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-300">
             Our research team is reviewing company evidence across the Fortune 500. Scores,
@@ -66,7 +70,11 @@ export function ResearchCycleNotice({
           className="focus-ring absolute right-4 mt-0 rounded border border-white/15 p-2 text-slate-300 hover:border-cyan/50 hover:text-white lg:static"
           aria-label="Dismiss research-cycle update"
           onClick={() => {
-            sessionStorage.setItem(storageKey, "dismissed");
+            try {
+              localStorage.setItem(storageKey, "dismissed");
+            } catch {
+              /* Dismiss for this visit when storage is unavailable. */
+            }
             setVisible(false);
           }}
         >

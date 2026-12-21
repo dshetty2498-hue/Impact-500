@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 const links = [
   ["Home", "/"],
-  ["Public Index", "/public-index"],
+  ["Leaderboard", "/leaderboard"],
   ["Industries", "/industries"],
   ["Compare", "/compare"],
   ["Map", "/map"],
@@ -46,7 +46,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b bg-[#0b1118]">
       <div className="mx-auto flex h-[4.4rem] max-w-[92rem] items-center gap-2 px-4 sm:gap-6 sm:px-8 xl:px-10">
         <Link href="/" prefetch={false} className="focus-ring min-w-0">
-          <span className="display block text-[1.28rem] leading-none">Impact Horizon</span>
+          <span className="display block text-[1.28rem] leading-none">Impact500</span>
           <span className="mt-1.5 hidden truncate text-[.57rem] font-semibold uppercase tracking-[.22em] text-slate-500 sm:block">
             Corporate responsibility research
           </span>
@@ -72,7 +72,7 @@ export function Navbar() {
             href="/search"
             prefetch={false}
             className="focus-ring flex min-h-10 items-center gap-2 border-l border-white/15 px-4 text-sm text-slate-400 hover:text-white"
-            aria-label="Search Impact Horizon"
+            aria-label="Search Impact500"
           >
             <Search className="size-4 text-cyan" />
             <span className="hidden sm:inline">Search</span>

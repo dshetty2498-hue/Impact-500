@@ -7,6 +7,54 @@ export const metadata = pageMetadata(
   "How Impact500 evaluates corporate responsibility.",
   "/methodology",
 );
+import { companies, publications, team } from "@/lib/data";
+import { PILLARS } from "@/lib/scoring-engine.mjs";
+const pillarDetails = [
+  [
+    "Environmental",
+    "How effectively does a company limit pollution and conserve resources across operations and supply chains?",
+    [
+      "Scope 1 and 2 emissions intensity",
+      "Renewable electricity share",
+      "Water use in stressed basins",
+      "Hazardous waste recovered",
+      "Progress against emissions targets",
+    ],
+  ],
+  [
+    "Financial Responsibility",
+    "How does management fund long-term commitments while meeting obligations to customers, workers and suppliers?",
+    [
+      "Debt service coverage",
+      "Capital allocated to stated priorities",
+      "Supplier payment periods",
+      "Tax transparency",
+      "Customer fee disclosure",
+    ],
+  ],
+  [
+    "Philanthropy & Community",
+    "Which needs do community programs address, who participates and what results persist beyond a grant?",
+    [
+      "Local investment relative to earnings",
+      "Multi-year grants",
+      "Employee volunteer participation",
+      "Beneficiary reach",
+      "Outcomes evaluated by partners",
+    ],
+  ],
+  [
+    "Ethics & Corporate Conduct",
+    "How do governance structures protect people, prevent misconduct and provide remedies when controls fail?",
+    [
+      "Board independence",
+      "Worker safety incidents",
+      "Whistleblower protections",
+      "Supplier remediation rates",
+      "Privacy breach response",
+    ],
+  ],
+] as const;
 const steps = [
   [
     "01",
@@ -18,7 +66,7 @@ const steps = [
     "02",
     "evidence",
     "Evidence",
-    "More than 2,000 articles and 2,000 Fortune 500 CSR data points are reviewed against documented research standards.",
+    "Researchers compare company reports, regulatory filings and independent sources against documented research standards.",
   ],
   [
     "03",
@@ -30,7 +78,7 @@ const steps = [
     "04",
     "validation",
     "Validation",
-    "A five-person research team reviews material findings, sources, and limitations.",
+    `Our ${team.length}-member team reviews material findings, sources and limitations.`,
   ],
 ];
 export default function Methodology() {
@@ -52,10 +100,10 @@ export default function Methodology() {
         aria-label="Research scope"
       >
         {[
-          ["2,000+", "Articles reviewed"],
-          ["2,000+", "Fortune 500 CSR data points audited"],
-          ["5", "People in the core validation team"],
-          ["4", "Scored responsibility pillars"],
+          [publications.length, "Research publications"],
+          [companies.length, "Company profiles"],
+          [team.length, "Team members"],
+          [PILLARS.length, "Scored responsibility pillars"],
         ].map(([value, label]) => (
           <div key={label} className="border-b p-5 lg:border-b-0 lg:border-r lg:last:border-r-0">
             <strong className="display block text-3xl text-cyan">{value}</strong>
@@ -79,19 +127,40 @@ export default function Methodology() {
       <div className="mt-16 border-t pt-7">
         <h2 className="display text-3xl">The four pillars</h2>
         <div className="mt-6 grid border-y md:grid-cols-4">
-          {["Environmental", "Financial responsibility", "Philanthropy", "Ethics"].map((pillar) => (
+          {pillarDetails.map(([pillar, description, indicators]) => (
             <div className="border-b p-5 md:border-b-0 md:border-r md:last:border-r-0" key={pillar}>
               <h3 className="font-medium text-cyan">{pillar}</h3>
-              <p className="mt-2 text-sm leading-6 text-zinc-400">
-                Comparable indicators, outcome quality, disclosure, and external validation.
-              </p>
+              <p className="mt-2 text-sm leading-6 text-zinc-400">{description}</p>
+              <ul className="mt-4 list-disc space-y-2 pl-4 text-sm leading-6 text-zinc-300">
+                {indicators.map((indicator) => (
+                  <li key={indicator}>{indicator}</li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>
-        <p className="mt-8 text-sm leading-6 text-zinc-500">
-          Scores are research tools, not investment advice. Every model has limitations; our
-          methodology documents them plainly.
-        </p>
+        <section
+          id="coverage"
+          className="mt-10 scroll-mt-28 space-y-4 text-sm leading-7 text-zinc-300"
+        >
+          <h2 className="display text-3xl">Evidence coverage</h2>
+          <p>
+            <strong>In-depth review</strong> identifies profiles with a linked company
+            sustainability or impact report. <strong>Standard review</strong> uses the baseline
+            dataset and available filings or corporate disclosures. These badges describe document
+            coverage. They do not change a score or certify reported results.
+          </p>
+          <p>
+            The published baseline includes modeled pillar values. A document added since that
+            publication does not establish that a specific indicator was measured or used in that
+            score. The lists above illustrate what researchers examine during evidence review.
+          </p>
+          <p>
+            We order scores from highest to lowest, breaking ties by the lower Fortune rank number
+            and then company name. Positions are sequential. Percentile measures the share of other
+            ranked companies below that position.
+          </p>
+        </section>
       </div>
       <section className="mt-16 grid gap-10 border-t pt-7 lg:grid-cols-[.65fr_1.35fr]">
         <div>
@@ -155,8 +224,9 @@ export default function Methodology() {
             <h3 className="font-semibold">2. Peer-position signal</h3>
             <p className="mt-3 text-sm leading-6 text-zinc-400">
               The related CSR pillar is compared with the live industry average. Ten or more points
-              below peers is labeled High; four to under ten below is Elevated. A Moderate category
-              may be Low when it is ten or more points above peers.
+              below the average is High. Four to under ten points below is Elevated. Moderate covers
+              smaller shortfalls through gains of less than ten points, or an unavailable benchmark.
+              Ten or more points above the average is Low.
             </p>
           </article>
           <article className="surface-card">

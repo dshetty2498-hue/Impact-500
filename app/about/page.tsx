@@ -13,7 +13,10 @@ import {
 } from "lucide-react";
 import { InstituteNav } from "@/components/institute/institute-nav";
 import { Newsletter } from "@/components/site/newsletter";
-import { TeamGrid } from "@/components/impact/team-grid";
+import Image from "next/image";
+import Link from "next/link";
+import { companies, industries, publications, team } from "@/lib/data";
+import { PILLARS } from "@/lib/scoring-engine.mjs";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
@@ -31,7 +34,7 @@ const pillars = [
   [
     BarChart3,
     "Financial Responsibility",
-    "Evaluation of governance practices, financial transparency, accountability, long-term value creation, and responsible corporate management.",
+    "Evaluation of capital allocation, financial transparency, accountability, long-term value creation, and responsible corporate management.",
   ],
   [
     Users,
@@ -79,7 +82,7 @@ const sources = [
   "Industry Publications",
 ];
 const outlook = [
-  "Expanding evaluations to all Fortune 500 companies",
+  "Maintaining coverage of the full Fortune 500",
   "Publishing annual corporate responsibility reports",
   "Enhancing data visualization and benchmarking tools",
   "Developing additional educational resources",
@@ -231,11 +234,11 @@ export default function About() {
           />
           <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border bg-white/10 lg:grid-cols-3">
             {[
-              ["500", "Fortune company profiles"],
-              ["2,000+", "Responsibility indicators"],
-              ["15+", "Industries covered"],
-              ["25 years", "Historical trend analysis"],
-              ["4", "Core CSR pillars"],
+              [companies.length, "Company profiles"],
+              [industries.length, "Industries covered"],
+              [PILLARS.length, "Core CSR pillars"],
+              [publications.length, "Publications"],
+              [team.length, "Team members"],
               ["Open", "Research methodology"],
             ].map(([value, label]) => (
               <div key={label} className="bg-panel/95 p-6 md:p-8">
@@ -249,10 +252,16 @@ export default function About() {
         <section className="grid gap-8 lg:grid-cols-[.65fr_1.35fr]">
           <div className="grid-bg flex min-h-80 items-end rounded-[2rem] border bg-gradient-to-br from-sky-500/20 to-panel p-8">
             <div>
-              <span className="grid size-16 place-items-center rounded-2xl bg-sky-500 text-2xl font-bold">
-                DS
-              </span>
-              <p className="mt-6 text-xs uppercase tracking-[.2em] text-cyan">Founder</p>
+              <Image
+                alt="Daksh Shetty"
+                width={128}
+                height={128}
+                className="size-32 rounded-2xl object-cover"
+                src="/images/team/daksh-shetty.jpeg"
+              />
+              <p className="mt-6 text-xs uppercase tracking-[.2em] text-cyan">
+                Founder &amp; Research Lead
+              </p>
               <h2 className="display mt-3 text-4xl">Daksh Shetty</h2>
             </div>
           </div>
@@ -282,14 +291,22 @@ export default function About() {
         </section>
 
         <section>
-          <SectionHeading
-            eyebrow="Meet the Team"
-            title="The students behind Impact500."
-            text="Impact500 is the result of a collaborative effort by students with interests spanning business, technology, research, design, and community impact. Together, our team contributed thousands of hours researching corporate responsibility, organizing data, and helping build a platform dedicated to making CSR information more transparent and accessible."
-          />
-          <div className="mt-12">
-            <TeamGrid />
+          <SectionHeading eyebrow="Meet the team" title="The people behind Impact500." />
+          <div className="mt-10 grid gap-5 sm:grid-cols-3">
+            {team.slice(0, 3).map((member) => (
+              <Link
+                key={member.slug}
+                href={`/team#${member.slug}`}
+                className="border-t pt-4 hover:text-cyan"
+              >
+                <strong>{member.name}</strong>
+                <span className="block text-sm text-slate-400">{member.role}</span>
+              </Link>
+            ))}
           </div>
+          <Link className="link-arrow mt-8" href="/team">
+            Meet all {team.length} team members →
+          </Link>
         </section>
 
         <section className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">

@@ -10,7 +10,7 @@ const labels: Record<string, string> = {
   publications: "Reports",
   annual: "Annual report",
   leaderboard: "Leaderboard",
-  "public-index": "Public Index",
+  "public-index": "Leaderboard",
   "research-notebook": "Research Notebook",
   research: "Research",
   explorer: "Data explorer",

@@ -1,5 +1,7 @@
 "use client";
 
+import { companyCount } from "@/lib/counts";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Company } from "@/lib/domain/types";
@@ -11,7 +13,7 @@ type IndustrySummary = {
   slug: string;
   name: string;
   score: number;
-  change: number;
+  change: number | null;
   pillars: Company["pillars"];
 };
 
@@ -65,8 +67,9 @@ export function IndustryTrendExplorer({ companies }: { companies: Company[] }) {
           className="mt-5 rounded-xl border border-amber-300/30 bg-amber-300/5 p-4 text-sm text-amber-100"
           role="status"
         >
-          A {range}-year series is unavailable. The chart shows all {years.length} published annual
-          observations without estimating missing years.
+          A {range}-year series is unavailable. Only {years.length} published annual{" "}
+          {years.length === 1 ? "observation is" : "observations are"} available. Missing years are
+          excluded.
         </p>
       )}
       <div className="surface-card mt-6">
@@ -109,14 +112,14 @@ export function IndustryCompanyDirectory({ companies }: { companies: Company[] }
         if (sort === "trend-desc") return b.change - a.change;
         if (sort === "founded-asc") return (a.founded ?? Infinity) - (b.founded ?? Infinity);
         if (sort === "founded-desc") return (b.founded ?? 0) - (a.founded ?? 0);
-        return b.score - a.score;
+        return compareCompanyScores(a, b);
       });
   }, [companies, query, sort]);
   const industryRanks = useMemo(
     () =>
       new Map(
         [...companies]
-          .sort((a, b) => b.score - a.score)
+          .sort(compareCompanyScores)
           .map((company, index) => [company.slug, index + 1]),
       ),
     [companies],
@@ -129,22 +132,22 @@ export function IndustryCompanyDirectory({ companies }: { companies: Company[] }
         Companies in this industry
       </h2>
       <div className="mt-6 grid gap-3 sm:grid-cols-[1fr_auto]">
-        <label className="grid gap-2 text-sm text-slate-300">
+        <label className="grid min-w-0 gap-2 text-sm text-slate-300">
           Search companies
           <input
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            className="form-control"
+            className="form-control w-full min-w-0"
             placeholder="Company, headquarters, or CEO"
           />
         </label>
-        <label className="grid gap-2 text-sm text-slate-300">
+        <label className="grid min-w-0 gap-2 text-sm text-slate-300">
           Sort by
           <select
             value={sort}
             onChange={(event) => setSort(event.target.value)}
-            className="form-control"
+            className="form-control w-full min-w-0"
           >
             <option value="score-desc">CSR score</option>
             <option value="rank-asc">Fortune rank</option>
@@ -156,9 +159,9 @@ export function IndustryCompanyDirectory({ companies }: { companies: Company[] }
         </label>
       </div>
       <p className="mt-4 text-sm text-slate-400" role="status">
-        Showing {visible.length} of {companies.length} companies.
+        Showing {visible.length} of {companyCount(companies.length)}.
       </p>
-      <div className="mt-5 overflow-x-auto rounded-xl border border-white/10">
+      <div className="relative mt-5 overflow-x-auto rounded-xl border border-white/10">
         <table className="w-full min-w-[94rem] text-left text-sm">
           <thead className="bg-white/[.04] text-xs uppercase tracking-wider text-slate-400">
             <tr>
@@ -252,12 +255,12 @@ export function IndustryComparison({ industries }: { industries: IndustrySummary
       <p className="mt-3 text-sm text-slate-400">
         Select up to three industries for a comparable current-score view.
       </p>
-      <div className="mt-5 grid gap-3 sm:grid-cols-3">
+      <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
         {[0, 1, 2].map((index) => (
-          <label key={index} className="grid gap-2 text-sm text-slate-300">
+          <label key={index} className="grid min-w-0 gap-2 text-sm text-slate-300">
             Industry {index + 1}
             <select
-              className="form-control"
+              className="form-control w-full min-w-0"
               value={selected[index] ?? ""}
               onChange={(event) => {
                 const next = [...selected];
@@ -266,7 +269,11 @@ export function IndustryComparison({ industries }: { industries: IndustrySummary
               }}
             >
               {industries.map((industry) => (
-                <option key={industry.slug} value={industry.slug}>
+                <option
+                  key={industry.slug}
+                  disabled={selected.includes(industry.slug) && selected[index] !== industry.slug}
+                  value={industry.slug}
+                >
                   {industry.name}
                 </option>
               ))}
@@ -283,9 +290,12 @@ export function IndustryComparison({ industries }: { industries: IndustrySummary
         />
       </div>
       <p className="mt-3 text-xs text-slate-500">
-        Historical growth:{" "}
+        Historical growth ·{" "}
         {compared
-          .map((item) => `${item.name} ${item.change >= 0 ? "+" : ""}${item.change.toFixed(1)}`)
+          .map(
+            (item) =>
+              `${item.name} ${item.change === null ? "Historical data unavailable" : (item.change >= 0 ? "+" : "") + item.change.toFixed(1)}`,
+          )
           .join(" · ")}
       </p>
     </section>

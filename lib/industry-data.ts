@@ -1,3 +1,4 @@
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import type { Company, Industry } from "@/lib/domain/types";
 
 const exactAliases: Record<string, string> = {
@@ -19,7 +20,7 @@ const comparisonKey = (value: string) =>
     .replace(/\s+/g, " ");
 
 export function normalizeIndustryName(value: string): string {
-  const cleaned = value.trim().replace(/\s+/g, " ");
+  const cleaned = value.trim().replace(/,\s*/g, ", ").replace(/\s+/g, " ");
   return exactAliases[cleaned.toLowerCase()] ?? cleaned;
 }
 
@@ -82,7 +83,7 @@ export function calculateIndustryStats(
     .sort((a, b) => {
       if (!validNumber(a.score)) return 1;
       if (!validNumber(b.score)) return -1;
-      return b.score - a.score || a.name.localeCompare(b.name);
+      return compareCompanyScores(a, b);
     });
   const scored = companies.filter((company) => validNumber(company.score));
   const leader = scored[0] ?? null;
@@ -91,6 +92,7 @@ export function calculateIndustryStats(
     .filter(
       (company) =>
         validNumber(company.change) &&
+        company.change > 0 &&
         company.historicalScores.filter((point) => validNumber(point.score)).length >= 2,
     )
     .sort((a, b) => b.change - a.change);
@@ -185,6 +187,12 @@ export function resolveIndustryCoverage(
   availableIndustries: readonly { name: string; slug: string }[],
 ) {
   const aliases: Record<string, string[]> = {
+    transportation: ["Transportation and Logistics"],
+    media: ["Entertainment"],
+    semiconductors: ["Semiconductors and Other Electronic Components"],
+    materials: ["Building Materials, Glass"],
+    "consumer goods": ["Household and Personal Products"],
+    industrials: ["Industrial Machinery"],
     aerospace: ["Aerospace & Defense"],
     automotive: ["Motor Vehicles & Parts"],
     "financial services": ["Diversified Financials", "Commercial Banks"],
@@ -197,10 +205,11 @@ export function resolveIndustryCoverage(
     "food & beverage": ["Food Consumer Products", "Beverages"],
   };
   const wanted = [coverage, ...(aliases[coverage.toLowerCase()] ?? [])];
-  return availableIndustries.find((industry) =>
-    wanted.some(
-      (candidate) =>
+  for (const candidate of wanted) {
+    const page = availableIndustries.find(
+      (industry) =>
         industriesMatch(industry.name, candidate) || industry.slug === industrySlug(candidate),
-    ),
-  );
+    );
+    if (page) return page;
+  }
 }

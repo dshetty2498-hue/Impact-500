@@ -1,5 +1,7 @@
 "use client";
 
+import { companyCount } from "@/lib/counts";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ComposableMap, Geographies, Geography, Marker, ZoomableGroup } from "react-simple-maps";
@@ -89,22 +91,7 @@ const fipsToCode = Object.fromEntries(
   Object.entries(stateMeta).map(([code, value]) => [String(Number(value.fips)), code]),
 );
 const stateCode = (company: Company) => company.location.split(", ").at(-1)?.trim() ?? "";
-const cityName = (company: Company) =>
-  company.location.split(",")[0]?.trim() ?? company.headquarters;
-const hash = (value: string) =>
-  [...value].reduce((total, character) => total * 31 + character.charCodeAt(0), 7);
-const coordinateFor = (company: Company): [number, number] => {
-  if (headquartersCoordinates[company.slug]) return headquartersCoordinates[company.slug];
-  const state = stateMeta[stateCode(company)] ?? stateMeta.DC;
-  const seed = hash(cityName(company));
-  const spread = ["CT", "DE", "DC", "MA", "MD", "NJ", "RI"].includes(stateCode(company))
-    ? 0.35
-    : 1.15;
-  return [
-    state.center[0] + (((seed % 19) - 9) * spread) / 10,
-    state.center[1] + ((((seed >> 3) % 15) - 7) * spread) / 10,
-  ];
-};
+const coordinateFor = (company: Company) => headquartersCoordinates[company.headquarters];
 const industryColors = [
   "#38bdf8",
   "#818cf8",
@@ -121,7 +108,7 @@ export function CompanyMap() {
   const [industry, setIndustry] = useState("All");
   const [state, setState] = useState("All");
   const [grade, setGrade] = useState("All");
-  const [rank, setRank] = useState("500");
+  const [rank, setRank] = useState(String(companies.length));
   const [score, setScore] = useState("0");
   const [revenue, setRevenue] = useState("0");
   const [employees, setEmployees] = useState("0");
@@ -198,14 +185,15 @@ export function CompanyMap() {
       coordinate: coordinateFor(list[0]),
     }));
   }, [rows]);
-  const selected = companies.find((c) => c.slug === active);
-  const insight = selectedState ? stateStats[selectedState] : null;
+  const selected = rows.find((c) => c.slug === active);
+  const insight =
+    selectedState && stateStats[selectedState]?.count ? stateStats[selectedState] : null;
   const reset = () => {
     setQuery("");
     setIndustry("All");
     setState("All");
     setGrade("All");
-    setRank("500");
+    setRank(String(companies.length));
     setScore("0");
     setRevenue("0");
     setEmployees("0");
@@ -232,20 +220,23 @@ export function CompanyMap() {
   return (
     <div className="relative">
       <div className="sticky top-24 z-30 mb-4 flex gap-3 rounded-2xl border bg-ink/90 p-3 shadow-2xl backdrop-blur-xl">
-        <label className="relative flex-1">
+        <label className="relative min-w-0 flex-1">
           <Search className="absolute left-4 top-1/2 size-4 -translate-y-1/2 text-cyan" />
           <input
+            aria-label="Search company headquarters"
             list="map-company-search"
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
+              setActive(null);
+              setSelectedState(null);
               const match = companies.find(
                 (company) => company.name.toLowerCase() === e.target.value.toLowerCase(),
               );
               if (match) chooseCompany(match);
             }}
             placeholder="Search company, city, state, CEO, or industry"
-            className="form-control w-full pl-11"
+            className="form-control w-full !pl-11"
           />
           <datalist id="map-company-search">
             {companies.map((company) => (
@@ -255,10 +246,10 @@ export function CompanyMap() {
             ))}
           </datalist>
         </label>
-        <button className="button-secondary lg:hidden" onClick={() => setFiltersOpen(!filtersOpen)}>
+        <button className="button-secondary xl:hidden" onClick={() => setFiltersOpen(!filtersOpen)}>
           <FilterIcon className="size-4" /> Filters
         </button>
-        <button className="button-secondary hidden lg:inline-flex" onClick={reset}>
+        <button className="button-secondary hidden xl:inline-flex" onClick={reset}>
           <RotateCcw className="size-4" /> Reset
         </button>
       </div>
@@ -313,7 +304,9 @@ export function CompanyMap() {
               label="Fortune rank ≤"
               value={rank}
               set={setRank}
-              values={["100", "200", "300", "400", "500"]}
+              values={Array.from({ length: Math.ceil(companies.length / 100) }, (_, i) =>
+                String(Math.min(companies.length, (i + 1) * 100)),
+              )}
               all={false}
             />
             <Filter
@@ -356,8 +349,10 @@ export function CompanyMap() {
         </aside>
         <div className="relative min-h-[38rem] overflow-hidden rounded-2xl border bg-[#07101f] shadow-2xl md:min-h-[48rem]">
           <div className="absolute left-4 top-4 z-20 rounded-xl border bg-ink/80 px-4 py-3 text-xs text-zinc-400 backdrop-blur">
-            <strong className="text-white">{rows.length}</strong> companies ·{" "}
-            <strong className="text-white">{clusters.length}</strong> locations
+            <strong className="text-white">{rows.length}</strong>{" "}
+            {rows.length === 1 ? "company" : "companies"} ·{" "}
+            <strong className="text-white">{clusters.length}</strong>{" "}
+            {clusters.length === 1 ? "location" : "locations"}
           </div>
           <div className="absolute right-4 top-4 z-20 flex flex-col overflow-hidden rounded-xl border bg-ink/85 shadow-xl">
             <button
@@ -484,7 +479,7 @@ export function CompanyMap() {
                     <g
                       role="button"
                       tabIndex={0}
-                      aria-label={`${cluster.list.length} companies in ${cluster.key}`}
+                      aria-label={`${companyCount(cluster.list.length)} in ${cluster.key}`}
                       onClick={() =>
                         expanded
                           ? chooseCompany(primary)
@@ -613,7 +608,7 @@ function StatePanel({
       {},
     ),
   ).sort((a, b) => b[1] - a[1]);
-  const top = [...stat.list].sort((a, b) => b.score - a.score)[0];
+  const top = [...stat.list].sort(compareCompanyScores)[0];
   return (
     <aside className="absolute inset-y-3 right-3 z-40 w-[calc(100%-1.5rem)] overflow-y-auto rounded-2xl border bg-ink/95 p-6 shadow-2xl backdrop-blur-xl sm:w-96">
       <button onClick={close} className="absolute right-4 top-4">
@@ -643,7 +638,7 @@ function StatePanel({
         <p className="text-xs uppercase tracking-wider text-zinc-500">Industry concentration</p>
         <div className="mt-4 space-y-3">
           {industries.slice(0, 5).map(([name, count]) => (
-            <button key={name} className="block w-full text-left" title={`${count} companies`}>
+            <button key={name} className="block w-full text-left" title={`${companyCount(count)}`}>
               <span className="flex justify-between text-xs">
                 <span className="truncate text-zinc-300">{name}</span>
                 <span className="text-cyan">{count}</span>
@@ -659,29 +654,27 @@ function StatePanel({
         </div>
       </div>
       <div className="mt-6 space-y-2">
-        {[...stat.list]
-          .sort((a, b) => b.score - a.score)
-          .map((company) => (
-            <button
-              key={company.slug}
-              onClick={() => select(company)}
-              className="flex w-full items-center gap-3 rounded-xl border p-3 text-left hover:bg-white/5"
-            >
-              <CompanyLogo
-                name={company.name}
-                website={company.website}
-                logo={company.logo}
-                size="sm"
-              />
-              <span className="min-w-0 flex-1">
-                <span className="block truncate text-sm font-semibold">{company.name}</span>
-                <span className="block truncate text-xs text-zinc-500">
-                  CEO {company.executive?.name}
-                </span>
+        {[...stat.list].sort(compareCompanyScores).map((company) => (
+          <button
+            key={company.slug}
+            onClick={() => select(company)}
+            className="flex w-full items-center gap-3 rounded-xl border p-3 text-left hover:bg-white/5"
+          >
+            <CompanyLogo
+              name={company.name}
+              website={company.website}
+              logo={company.logo}
+              size="sm"
+            />
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-sm font-semibold">{company.name}</span>
+              <span className="block truncate text-xs text-zinc-500">
+                CEO {company.executive?.name}
               </span>
-              <span className="text-sm text-cyan">{company.score.toFixed(1)}</span>
-            </button>
-          ))}
+            </span>
+            <span className="text-sm text-cyan">{company.score.toFixed(1)}</span>
+          </button>
+        ))}
       </div>
     </aside>
   );

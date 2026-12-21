@@ -2,7 +2,12 @@ import type { Company } from "@/lib/domain/types";
 
 const placeholderPattern =
   /^(?:unknown|n\/?a|not yet verified|ceo tbd|tbd|blank|executive record in verification)?$/i;
-const allowedSharedNames = new Set(["Kevin Murphy"]);
+// 2026 constituents retained after their acquisitions. Only these exact pairs share leadership.
+const sharedLeadership = new Map([
+  ["David Ellison", ["Paramount Skydance", "Warner Bros. Discovery"]],
+  ["Michael D. Hsu", ["Kimberly-Clark", "Kenvue"]],
+  ["Clay M. Gaspar", ["Devon Energy", "Coterra Energy"]],
+]);
 
 export type LeadershipValidationReport = {
   checked: number;
@@ -56,7 +61,10 @@ export function validateCompanyLeadership(
     .filter(([, companyNames]) => companyNames.length > 1)
     .map(([name, companyNames]) => ({ name, companies: companyNames }));
   for (const duplicate of reviewedSharedNames) {
-    if (!allowedSharedNames.has(duplicate.name)) {
+    if (
+      duplicate.companies.length !== 2 ||
+      !duplicate.companies.every((name) => sharedLeadership.get(duplicate.name)?.includes(name))
+    ) {
       issues.push(
         `Unreviewed duplicate CEO name ${duplicate.name}: ${duplicate.companies.join(", ")}.`,
       );

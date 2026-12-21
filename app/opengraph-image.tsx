@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
-export const runtime = "edge";
-export const alt = "Impact Horizon — Corporate responsibility research, made transparent.";
+
+export const dynamic = "force-dynamic";
+export const alt = "Impact500 — Corporate responsibility research, made transparent.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function OpenGraphImage() {
@@ -18,14 +19,14 @@ export default function OpenGraphImage() {
         borderTop: "16px solid #6FB6C4",
       }}
     >
-      <div style={{ color: "#6FB6C4", fontSize: 28, letterSpacing: 7 }}>IMPACT HORIZON</div>
+      <div style={{ color: "#6FB6C4", fontSize: 28, letterSpacing: 7 }}>Impact500</div>
       <div style={{ fontFamily: "serif", fontSize: 78, marginTop: 30, lineHeight: 1 }}>
         Corporate responsibility research,
         <br />
         made transparent.
       </div>
       <div style={{ fontSize: 25, color: "#A1A1AA", marginTop: 35 }}>
-        Independent research · Impact500 company index
+        Independent research · Impact500 leaderboard
       </div>
     </div>,
     size,

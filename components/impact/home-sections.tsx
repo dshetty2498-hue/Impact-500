@@ -142,39 +142,7 @@ export function CompanySpotlight() {
   );
 }
 
-const milestones = [
-  [
-    "2013",
-    "Project founded",
-    "A public-interest research effort begins with a simple question: can responsibility be compared?",
-  ],
-  [
-    "2016",
-    "Research begins",
-    "A cross-sector evidence library establishes the first consistent baseline.",
-  ],
-  [
-    "2019",
-    "Framework developed",
-    "Four pillars and a documented normalization system create comparable scores.",
-  ],
-  [
-    "2023",
-    "Database completed",
-    "Structured source, company, metric, and review records reach production scale.",
-  ],
-  [
-    "2026",
-    "Annual report published",
-    "The expanded index organizes more than 800 pillar values into accessible intelligence.",
-  ],
-  [
-    "Next",
-    "Future expansion",
-    "More sectors, deeper citations, and new tools for researchers and communities.",
-  ],
-] as const;
-
+import { milestones } from "@/data/milestones";
 export function ResearchTimeline() {
   return (
     <ol className="relative ml-3 border-l border-white/10 md:ml-0 md:grid md:grid-cols-3 md:border-l-0 md:border-t">

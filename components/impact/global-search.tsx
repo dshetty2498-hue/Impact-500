@@ -1,4 +1,5 @@
 "use client";
+import { publicationPath } from "@/lib/publication-metadata";
 import Link from "next/link";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { ArrowRight, Clock3, LoaderCircle, Search, TrendingUp, X } from "lucide-react";
@@ -10,10 +11,10 @@ const instituteIndex = [
   [
     "Building Impact500",
     "Project history design evolution development roadmap",
-    "/building-impact-horizon",
+    "/building-impact500",
   ],
   ["Research Team", "Founder researchers contributors team", "/team"],
-  ["Project Impact", "Research hours companies data points platform versions", "/impact"],
+  ["Impact500", "Company profiles industries publications team members", "/impact"],
   [
     "Technical Architecture",
     "Frontend backend database search hosting deployment",
@@ -28,17 +29,20 @@ const instituteIndex = [
   ["Partnerships", "Academic business research volunteer guest researchers", "/partnerships"],
 ].map(([title, search, href]) => ({ title, search, meta: "Institute", href }));
 
+import stateNames from "@/data/state-names.json";
+import { rankCompanies } from "@/lib/scoring";
+const ranks = new Map(rankCompanies(companies).map(({ company, rank }) => [company.slug, rank]));
 const index = [
   ...companies.map((c) => ({
     title: c.name,
-    search: `${c.name} ${c.ticker} ${c.industry} ${c.location} ${c.headquarters} ${c.ceo ?? c.executive?.name ?? ""} ${c.grade} ${c.score} ${Object.entries(
+    search: `${c.name} ${c.ticker} ${c.industry} ${c.location} ${stateNames[c.location.slice(-2) as keyof typeof stateNames]} rank ${ranks.get(c.slug)} grade ${c.grade} CSR ${c.score.toFixed(1)} ${c.ceo ?? c.executive?.name ?? ""} ${c.grade} ${c.score} ${Object.entries(
       c.pillars,
     )
       .map(([pillar, score]) => `${pillar} ${score}`)
       .join(
         " ",
       )} ${c.founded ? `founded established ${c.founded}` : "founding date unavailable"} ${c.fortuneRank ? `Fortune rank ${c.fortuneRank} Fortune ${c.fortuneRankYear}` : "private company not Fortune ranked"}`,
-    meta: `Company · ${c.industry} · Fortune #${c.fortuneRank} · Founded ${c.founded ?? "unavailable"} · CSR ${c.score.toFixed(1)}`,
+    meta: `Company · #${ranks.get(c.slug)} · ${c.industry} · ${c.headquarters} · Grade ${c.grade} · Fortune #${c.fortuneRank} · Founded ${c.founded ?? "unavailable"} · CSR ${c.score.toFixed(1)}`,
     href: `/companies/${c.slug}`,
     ceoName: c.executive?.name ?? "",
     companyName: c.name,
@@ -54,7 +58,7 @@ const index = [
     title: a.title,
     search: `${a.title} ${a.type} ${a.category} ${a.excerpt} ${a.tags.join(" ")}`,
     meta: `${a.category} · ${a.date}`,
-    href: `/research/${a.slug}`,
+    href: publicationPath(a.slug),
     description: a.excerpt,
     relatedIndustry: industries.find((industry) => a.industrySlugs.includes(industry.slug))?.name,
     action: "Read Article",
@@ -63,7 +67,7 @@ const index = [
     title: m.name,
     search: `${m.name} ${m.role} ${m.bio}`,
     meta: `Team · ${m.role}`,
-    href: `/about#${m.slug}`,
+    href: `/team#${m.slug}`,
   })),
   ...methodologySections.map((m) => ({
     title: m.title,
@@ -116,14 +120,25 @@ export function GlobalSearch() {
     () =>
       deferred.length < 2
         ? []
-        : index.filter((item) => item.search.toLowerCase().includes(deferred)).slice(0, 20),
+        : index
+            .filter((item) => item.search.toLowerCase().includes(deferred))
+            .sort(
+              (a, b) =>
+                Number(b.title.toLowerCase() === deferred) -
+                Number(a.title.toLowerCase() === deferred),
+            )
+            .slice(0, 20),
     [deferred],
   );
   useEffect(() => setActive(0), [deferred]);
   const remember = (value: string) => {
     const next = [value, ...recent.filter((item) => item !== value)].slice(0, 5);
     setRecent(next);
-    localStorage.setItem("impact-horizon-recent", JSON.stringify(next));
+    try {
+      localStorage.setItem("impact-horizon-recent", JSON.stringify(next));
+    } catch {
+      /* History stays in memory. */
+    }
     window.dispatchEvent(
       new CustomEvent("impact-horizon:search", {
         detail: { query: value, resultCount: results.length, timestamp: Date.now() },

@@ -1461,7 +1461,7 @@
   }
 }
 @media screen and (max-width: 639px) {
-  :global(body):has(.editions) > header a[aria-label="Search Impact Horizon"] {
+  :global(body):has(.editions) > header a[aria-label="Search Impact500"] {
     border-left: none;
     width: 2.75rem;
     padding-inline: 0.8rem;
@@ -1556,7 +1556,7 @@
     display: none;
   }
   .cover .kicker::after {
-    content: " / Impact Horizon";
+    content: " / Impact500";
   }
   .cover .kicker {
     gap: 1mm;

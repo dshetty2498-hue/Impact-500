@@ -5,7 +5,7 @@ import { SectionTitle } from "@/components/ui/primitives";
 
 export const metadata = pageMetadata(
   "Contact",
-  "Contact the Impact500 research institute.",
+  "Contact Impact500.",
   "/contact",
 );
 

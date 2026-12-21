@@ -1,3 +1,5 @@
+import { publicationPath } from "@/lib/publication-metadata";
+import { companyCount } from "@/lib/counts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -109,7 +111,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         ← All industries
       </Link>
       <p className="mt-10 text-xs uppercase tracking-[.18em] text-cyan">Industry research</p>
-      <h1 className="display mt-4 text-5xl md:text-6xl">{industry.name}</h1>
+      <h1 className="display mt-4 break-words text-4xl sm:text-5xl md:text-6xl">{industry.name}</h1>
       <p className="mt-6 max-w-3xl text-xl leading-8 text-zinc-300">{industry.description}</p>
       <IndustryActions slug={industry.slug} name={industry.name} />
       <div className="mt-4 flex flex-wrap gap-4 text-sm">
@@ -160,7 +162,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
       </div>
       <p className="mt-4 text-xs leading-5 text-slate-500">
         Governance is discussed in qualitative research but is not a separately scored pillar in the
-        current Impact Horizon dataset, so no governance average is reported.
+        current Impact500 dataset, so no governance average is reported.
       </p>
       {stats.leader && (
         <Link
@@ -190,7 +192,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
           </span>
         </Link>
       )}
-      <div className="mt-6 grid gap-6 lg:grid-cols-2">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="surface-card">
           <InteractiveBarChart
             title="Company ranking"
@@ -214,7 +216,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
       <div className="mt-16">
         <IndustryTrendExplorer companies={members} />
       </div>
-      <div className="mt-6 grid gap-6 lg:grid-cols-3">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-3">
         <div className="surface-card">
           {hasPillarData ? (
             <InteractiveRadarChart
@@ -255,7 +257,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
             </p>
             <p>
               <strong>Economic importance.</strong> The published Fortune 500 cohort includes{" "}
-              {members.length} companies, led by{" "}
+              {companyCount(members.length)}, led by{" "}
               {members
                 .slice(0, 3)
                 .map((company) => company.name)
@@ -272,7 +274,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
             </p>
             <p>
               <strong>Regulation and emerging technology.</strong> Requirements vary by market and
-              company. Impact Horizon evaluates public evidence rather than providing a universal
+              company. Impact500 evaluates public evidence rather than providing a universal
               regulatory conclusion; company filings and current regulator guidance should be
               reviewed for specific obligations.
             </p>
@@ -288,7 +290,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
               <dt className="font-semibold text-cyan">Data</dt>
               <dd className="mt-2 leading-7 text-slate-300">
                 The cohort average is {formatIndustryNumber(stats.averageScore)} across{" "}
-                {members.length} scored companies. The strongest available average pillar is{" "}
+                {companyCount(members.length, "scored")}. The strongest available average pillar is{" "}
                 {strongestPillar?.[0] ?? "data unavailable"}.
               </dd>
             </div>
@@ -311,7 +313,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         </article>
       </section>
       <section className="mt-16" aria-labelledby="industry-risk-title">
-        <p className="text-xs uppercase tracking-wider text-amber-300">Impact Horizon analysis</p>
+        <p className="text-xs uppercase tracking-wider text-amber-300">Impact500 analysis</p>
         <h2 id="industry-risk-title" className="display mt-3 text-4xl">
           Industry Risk Landscape
         </h2>
@@ -329,7 +331,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
                   <div className="flex justify-between gap-4 text-sm">
                     <span>{risk.category}</span>
                     <span className="text-cyan">
-                      {risk.count} companies · {risk.share}%
+                      {companyCount(risk.count)} · {risk.share}%
                     </span>
                   </div>
                   <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/10">
@@ -407,19 +409,23 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
         <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           <Observation
             title="Why the average looks this way"
-            text={`The ${formatIndustryNumber(stats.averageScore)} average reflects ${members.length} company records. ${strongestPillar ? `${strongestPillar[0]} is the strongest aggregate pillar at ${formatIndustryNumber(strongestPillar[1])}.` : "Pillar data is unavailable."}`}
+            text={`The ${formatIndustryNumber(stats.averageScore)} average reflects ${companyCount(members.length)}. ${strongestPillar ? `${strongestPillar[0]} is the strongest aggregate pillar at ${formatIndustryNumber(strongestPillar[1])}.` : "Pillar data is unavailable."}`}
           />
           <Observation
             title="Major strength"
             text={
               stats.leader
                 ? `${stats.leader.name} sets the current peer benchmark at ${formatIndustryNumber(stats.leader.score)}, showing the upper end of disclosed performance in this cohort.`
-                : "Insufficient public information available."
+                : "Data unavailable"
             }
           />
           <Observation
             title="Major weakness"
-            text={`The ${formatIndustryNumber(stats.highestScore)}–${formatIndustryNumber(stats.lowestScore)} score range signals uneven evidence and implementation across companies.`}
+            text={
+              members.length === 1
+                ? "A single profile cannot establish a peer performance range."
+                : `The ${formatIndustryNumber(stats.highestScore)}–${formatIndustryNumber(stats.lowestScore)} score range signals uneven evidence and implementation across companies.`
+            }
           />
           <Observation
             title="Notable company differences"
@@ -481,7 +487,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
               articles.map((article) => (
                 <Link
                   key={article.slug}
-                  href={`/research/${article.slug}`}
+                  href={publicationPath(article.slug)}
                   className="focus-ring block rounded-xl border bg-panel p-5 transition hover:-translate-y-0.5 hover:border-cyan/30"
                 >
                   <strong>{article.title}</strong>

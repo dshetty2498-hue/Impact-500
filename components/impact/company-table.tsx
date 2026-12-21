@@ -1,5 +1,8 @@
 "use client";
 
+import { ExecutiveAvatar, EvidenceBadge } from "@/components/impact/executive";
+import { companyCount } from "@/lib/counts";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import {
@@ -90,7 +93,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
         (state === "All" || company.location.split(", ").at(-1) === state) &&
         (!headquarters ||
           company.headquarters.toLowerCase().includes(headquarters.toLowerCase())) &&
-        (!researchOnly || company.sources.length > 0) &&
+        (!researchOnly || company.evidenceCoverage === "In-depth review") &&
         company.pillars.Environmental >= pillarMinimums.environmental &&
         company.pillars.Philanthropy >= pillarMinimums.philanthropy &&
         company.pillars.Ethics >= pillarMinimums.ethics &&
@@ -99,7 +102,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
       );
     });
     return filtered.sort((a, b) => {
-      if (sort === "score-asc") return a.score - b.score;
+      if (sort === "score-asc") return a.score - b.score || compareCompanyScores(a, b);
       if (sort === "alphabetical") return a.name.localeCompare(b.name);
       if (sort === "newest") return b.lastReviewed.localeCompare(a.lastReviewed);
       if (sort === "founded-oldest") return (a.founded ?? 9999) - (b.founded ?? 9999);
@@ -111,7 +114,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
         return b.pillars["Financial responsibility"] - a.pillars["Financial responsibility"];
       if (sort === "ethics") return b.pillars.Ethics - a.pillars.Ethics;
       if (sort === "philanthropy") return b.pillars.Philanthropy - a.pillars.Philanthropy;
-      return b.score - a.score;
+      return compareCompanyScores(a, b);
     });
   }, [
     grade,
@@ -141,7 +144,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
   const exportCsv = () => {
     const escape = (value: string | number) => `"${String(value).replaceAll('"', '""')}"`;
     const content = [
-      "Rank,Company,Ticker,CEO,CEO Title,Founded,Industry,Headquarters,Fortune Rank,Fortune Year,Revenue ($B),Employees,Previous Score,Current Score,Score Change,Previous Rank,Current Rank,Rank Change,Previous Grade,Current Grade",
+      "Rank,Company,Ticker,Exchange,Evidence Coverage,CEO,CEO Title,Founded,Industry,Headquarters,Fortune Rank,Fortune Year,Revenue ($B),Employees,Previous Score,Current Score,Score Change,Previous Rank,Current Rank,Rank Change,Previous Grade,Current Grade",
       ...rows.map((company, index) => {
         const previous = company.cycleHistory?.at(-2);
         const current = company.cycleHistory?.at(-1);
@@ -150,22 +153,24 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
           currentRank,
           company.name,
           company.ticker,
+          company.exchange ?? "",
+          company.evidenceCoverage ?? "",
           company.executive?.name ?? "",
           company.executive?.title ?? "",
-          company.founded ?? "Insufficient public information available",
+          company.founded ?? "",
           company.industry,
           company.headquarters,
           company.fortuneRank ?? "Not ranked",
           company.fortuneRankYear,
           company.revenueBillions,
           company.employees,
-          previous?.score ?? company.score,
+          previous?.score ?? "",
           current?.score ?? company.score,
-          company.change,
-          previous?.rank ?? currentRank,
+          previous ? company.change : "",
+          previous?.rank ?? "",
           current?.rank ?? currentRank,
-          previous && current ? previous.rank - current.rank : 0,
-          previous?.grade ?? company.grade,
+          previous && current ? previous.rank - current.rank : "",
+          previous?.grade ?? "",
           current?.grade ?? company.grade,
         ]
           .map(escape)
@@ -175,7 +180,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
     const url = URL.createObjectURL(new Blob([content], { type: "text/csv;charset=utf-8" }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = "impact-horizon-company-research.csv";
+    link.download = "impact500-company-research.csv";
     link.click();
     URL.revokeObjectURL(url);
   };
@@ -214,7 +219,13 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
       <div className="border-b p-5 md:p-6">
         {!compact && (
           <div className="mb-5 flex gap-2 overflow-x-auto pb-1" aria-label="Fortune rank range">
-            {["All", "1-100", "101-200", "201-300", "301-400", "401-500"].map((band) => (
+            {[
+              "All",
+              ...Array.from(
+                { length: Math.ceil(companies.length / 100) },
+                (_, i) => i * 100 + 1 + "-" + Math.min((i + 1) * 100, companies.length),
+              ),
+            ].map((band) => (
               <button
                 key={band}
                 onClick={() => {
@@ -228,7 +239,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
             ))}
           </div>
         )}
-        <div className="flex flex-col gap-3 lg:flex-row">
+        <div className="grid gap-3 xl:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <label className="relative min-w-0 flex-1">
             <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
             <span className="sr-only">Search companies, industries, or tickers</span>
@@ -236,15 +247,15 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
               value={query}
               onChange={update(setQuery)}
               placeholder="Search company, ticker, industry, or location"
-              className="form-control w-full py-3.5 pl-12 pr-3"
+              className="form-control w-full py-3.5 !pl-11 pr-3"
             />
           </label>
-          <div className="flex flex-wrap gap-2">
+          <div className="grid min-w-0 grid-cols-2 gap-2 sm:grid-cols-[minmax(0,2fr)_5rem_minmax(0,1.5fr)_auto_auto]">
             <select
               value={industry}
               onChange={update(setIndustry)}
               aria-label="Filter by industry"
-              className="form-control min-w-36 flex-1"
+              className="form-control col-span-2 w-full min-w-0 sm:col-span-1"
             >
               <option>All</option>
               {industries.map((item) => (
@@ -266,7 +277,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
               value={sort}
               onChange={update((value) => setSort(value as SortMode))}
               aria-label="Sort companies"
-              className="form-control min-w-40 flex-1"
+              className="form-control w-full min-w-0"
             >
               <option value="score-desc">Highest score</option>
               <option value="score-asc">Lowest score</option>
@@ -376,7 +387,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
                 }}
                 className="accent-cyan"
               />{" "}
-              Research available
+              In-depth review
             </label>
             {(
               [
@@ -411,7 +422,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
         <div className="mt-4 flex flex-col gap-3 border-t border-white/[.07] pt-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-slate-400" aria-live="polite">
             <strong className="text-white">{rows.length.toLocaleString()}</strong> of{" "}
-            {companies.length.toLocaleString()} companies
+            {companyCount(companies.length)}
             {query && (
               <>
                 {" "}
@@ -420,22 +431,14 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
             )}
           </p>
           <div className="flex flex-wrap items-center gap-2">
-            {!query &&
-              industry === "All" &&
-              ["Technology", "Financials", "Energy", "Health Care"].map((item) =>
-                industries.includes(item) ? (
-                  <button
-                    key={item}
-                    onClick={() => {
-                      setIndustry(item);
-                      setPage(1);
-                    }}
-                    className="chip !px-3 !py-1.5 text-xs"
-                  >
-                    {item}
-                  </button>
-                ) : null,
-              )}
+            {industry !== "All" && (
+              <Link
+                href={"/industries/" + companies.find((c) => c.industry === industry)?.industrySlug}
+                className="chip !px-3 !py-1.5 text-xs"
+              >
+                {industry}
+              </Link>
+            )}
             {activeFilterCount > 0 && (
               <button
                 onClick={clearFilters}
@@ -447,7 +450,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
           </div>
         </div>
       </div>
-      <div className="sticky top-[4.4rem] z-10 hidden grid-cols-[3rem_1.5fr_1.1fr_.7fr_1fr_1.1fr_.8fr_.7fr] gap-5 border-b bg-[#111922] px-6 py-4 text-xs font-semibold uppercase tracking-[.14em] text-zinc-400 md:grid">
+      <div className="sticky top-[4.4rem] z-10 hidden grid-cols-[3rem_minmax(0,1.7fr)_minmax(0,1.35fr)_.7fr_minmax(0,1.3fr)_1fr_.7fr_.6fr] gap-5 border-b bg-[#111922] px-6 py-4 text-xs font-semibold uppercase tracking-[.14em] text-zinc-400 xl:grid">
         <span>Rank</span>
         <span>Company</span>
         <span>CEO</span>
@@ -465,7 +468,7 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
           return (
             <div
               key={company.slug}
-              className="group grid gap-5 px-6 py-5 transition hover:bg-white/[.025] md:grid-cols-[3rem_1.5fr_1.1fr_.7fr_1fr_1.1fr_.8fr_.7fr] md:items-center"
+              className="group grid gap-3 px-6 py-5 transition hover:bg-white/[.025] xl:grid-cols-[3rem_minmax(0,1.7fr)_minmax(0,1.35fr)_.7fr_minmax(0,1.3fr)_1fr_.7fr_.6fr] xl:items-center xl:gap-5"
             >
               <span className="text-sm text-zinc-600">
                 <span className="block">
@@ -492,31 +495,34 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
               >
                 <CompanyLogo name={company.name} website={company.website} logo={company.logo} />
                 <span className="min-w-0 flex-1">
-                  <strong className="block truncate text-base font-semibold tracking-tight transition group-hover:text-cyan md:text-lg">
+                  <strong className="block truncate text-base font-semibold tracking-tight transition group-hover:text-cyan xl:text-lg">
                     {company.name}
                   </strong>
-                  <small className="text-zinc-500">{company.ticker}</small>
-                  <small className="block truncate text-zinc-500 md:hidden">
-                    CEO: {company.executive?.name}
+                  <small className="block text-zinc-400">
+                    {company.exchange} {company.ticker}
                   </small>
-                  <small className="block text-zinc-500 md:hidden">
+                  <EvidenceBadge company={company} />
+                  <small className="mt-2 flex items-center gap-2 text-zinc-300 xl:hidden">
+                    <ExecutiveAvatar company={company} /> CEO · {company.executive?.name}
+                  </small>
+                  <small className="block text-zinc-500 xl:hidden">
                     Founded: {company.founded ?? "Data unavailable"}
                   </small>
                 </span>
               </Link>
-              <span className="hidden text-sm text-zinc-300 md:block">
-                {company.executive?.name}
+              <span className="hidden min-w-0 items-center gap-2 text-sm text-zinc-300 xl:flex">
+                <ExecutiveAvatar company={company} /> {company.executive?.name}
               </span>
-              <span className="hidden text-sm text-zinc-400 md:block">
+              <span className="hidden text-sm text-zinc-400 xl:block">
                 {company.founded ?? "Data unavailable"}
               </span>
               <Link
                 href={`/industries/${company.industrySlug}`}
-                className="focus-ring hidden text-sm text-zinc-400 hover:text-cyan hover:underline md:block"
+                className="focus-ring break-words text-sm text-zinc-400 hover:text-cyan hover:underline"
               >
                 {company.industry}
               </Link>
-              <span className="hidden text-sm text-zinc-400 md:block">{company.headquarters}</span>
+              <span className="hidden text-sm text-zinc-400 xl:block">{company.headquarters}</span>
               <span className="flex items-center gap-3">
                 <span className="hidden h-1 flex-1 overflow-hidden bg-white/10 lg:block">
                   <span className="block h-full bg-cyan" style={{ width: `${company.score}%` }} />

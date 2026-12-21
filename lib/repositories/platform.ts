@@ -1,10 +1,11 @@
+import { publicationRecords } from "@/lib/publications";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import {
   companyRecords,
   industryRecords,
   methodologyRecords,
   newsRecords,
   reportRecords,
-  researchRecords,
   researcherRecords,
 } from "@/data/platform";
 import type { Company } from "@/lib/domain/types";
@@ -61,13 +62,13 @@ export function queryCompanies(filters: CompanyQuery = {}): Company[] {
         (company.founded !== null && company.founded <= filters.maxFounded)) &&
       (!filters.headquarters ||
         normalize(company.headquarters).includes(normalize(filters.headquarters))) &&
-      (!filters.researchAvailable || company.sources.length > 0)
+      (!filters.researchAvailable || company.evidenceCoverage === "In-depth review")
     );
   });
   return rows.sort((a, b) => {
     switch (filters.sort) {
       case "score-asc":
-        return a.score - b.score;
+        return a.score - b.score || compareCompanyScores(a, b);
       case "alphabetical":
         return a.name.localeCompare(b.name);
       case "newest":
@@ -81,7 +82,7 @@ export function queryCompanies(filters: CompanyQuery = {}): Company[] {
       case "founded-newest":
         return (b.founded ?? 0) - (a.founded ?? 0);
       default:
-        return b.score - a.score;
+        return compareCompanyScores(a, b);
     }
   });
 }
@@ -91,8 +92,8 @@ export const platformRepository = {
   company: (slug: string) => companyRecords.find((item) => item.slug === slug),
   industries: () => industryRecords,
   industry: (slug: string) => industryRecords.find((item) => item.slug === slug),
-  research: () => researchRecords,
-  article: (slug: string) => researchRecords.find((item) => item.slug === slug),
+  research: () => publicationRecords,
+  article: (slug: string) => publicationRecords.find((item) => item.slug === slug),
   reports: () => reportRecords,
   report: (slug: string) => reportRecords.find((item) => item.slug === slug),
   news: () => newsRecords,

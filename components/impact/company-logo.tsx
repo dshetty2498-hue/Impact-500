@@ -18,21 +18,15 @@ const sizes = {
   xl: "size-24 rounded-2xl p-4 md:size-28",
 };
 
-export function companyLogoUrl(website?: string) {
-  if (!website || website.includes("fortune.com/ranking/fortune500")) return null;
-  return `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(website)}&sz=256`;
-}
-
 export function CompanyLogo({
   name,
-  website,
   logo,
   size = "md",
   className = "",
   priority = false,
 }: CompanyLogoProps) {
   const [failed, setFailed] = useState(false);
-  const source = logo || companyLogoUrl(website);
+  const source = logo;
   const initials = name
     .split(/\s+/)
     .filter(Boolean)
@@ -61,7 +55,7 @@ export function CompanyLogo({
           className="h-full w-full object-contain"
         />
       ) : (
-        <span>{initials || "IH"}</span>
+        <span>{initials || "I"}</span>
       )}
     </span>
   );
