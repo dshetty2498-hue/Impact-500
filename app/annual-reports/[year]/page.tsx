@@ -1,8 +1,9 @@
+import { ReportSection as Chapter, ReportHero, ThankYouBox } from "@/components/reports/editorial";
 import { publicationPath } from "@/lib/publication-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Download } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import {
   annualReports,
   founder,
@@ -14,7 +15,7 @@ import {
 import { team } from "@/lib/data";
 import { articleMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
 import { coverDescriptions } from "@/lib/publication-metadata";
-import { ReportContents, ReportNumber } from "@/components/impact/annual-print";
+import { ReportContents } from "@/components/impact/annual-print";
 import { FrameworkChart, IndustryChart, OutputChart } from "../figures";
 import styles from "../annual.module.css";
 
@@ -32,98 +33,6 @@ export async function generateMetadata({ params }: Props) {
     report.tagline,
     report.href,
     { authors: [report.author], image: report.cover, publishedTime: report.publishedAt },
-  );
-}
-
-function Chapter({
-  id,
-  number,
-  label,
-  title,
-  children,
-}: {
-  id: string;
-  number: number;
-  label: string;
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section className={styles.chapter} id={id} aria-labelledby={`${id}-heading`}>
-      <p className={styles.kicker}>
-        <span>{String(number).padStart(2, "0")}</span>
-        {label}
-      </p>
-      <h2 id={`${id}-heading`}>{title}</h2>
-      {children}
-    </section>
-  );
-}
-
-function Cover({ report }: { report: AnnualEdition }) {
-  return (
-    <>
-      <header className={styles.cover}>
-        <Image
-          className={styles.coverPhoto}
-          alt={report.alt}
-          src={report.cover}
-          fill
-          priority
-          fetchPriority="high"
-          quality={85}
-          sizes="100vw"
-        />
-        <div className={styles.container}>
-          <div className={styles.coverBar}>
-            <Link href="/annual-reports">
-              <ArrowLeft size={17} aria-hidden /> Annual reports
-            </Link>
-            <a className={styles.download} href={report.pdf} download>
-              <Download size={16} aria-hidden /> Download PDF
-            </a>
-          </div>
-          <div className={styles.coverText}>
-            <p className={styles.kicker}>{report.year} Annual Report</p>
-            <h1>
-              <span className="sr-only">{report.year} Annual Report · </span>
-              {report.headline} <em>{report.emphasis}</em>
-            </h1>
-            <p>{report.tagline}</p>
-          </div>
-          <div className={styles.byline}>
-            <p>{report.author}</p>
-            {report.year === 2026 && <p>Updated December 20, 2026</p>}
-            <div className={styles.meta}>
-              <time dateTime={report.publishedAt}>{report.date}</time>
-              <span>{report.read} read</span>
-            </div>
-          </div>
-          <p className={styles.credit}>
-            {report.credit.place}
-            <span aria-hidden> · </span>
-            <a href={report.credit.href}>{report.credit.name} / Unsplash</a>
-          </p>
-        </div>
-      </header>
-      <div className={styles.stats}>
-        <div className={styles.container}>
-          <h2>
-            {report.year} <em>at a glance</em>
-          </h2>
-          <dl>
-            {report.stats.map(({ value, label }) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd>
-                  <ReportNumber value={value} />
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </div>
-    </>
   );
 }
 
@@ -283,7 +192,7 @@ export default async function AnnualReport({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
-      <Cover report={report} />
+      <ReportHero report={report} />
       <div className={styles.spread}>
         <div className={styles.rail}>
           <ReportContents contents={report.contents} year={report.year} />
@@ -365,13 +274,7 @@ export default async function AnnualReport({ params }: Props) {
               <p key={text}>{text}</p>
             ))}
             {report.year === 2026 && <Contributors />}
-            <div className={styles.thanks}>
-              <h3>Thank you for reading.</h3>
-              <p>Have a source we should examine or a question about a finding? We welcome both.</p>
-              <Link className={styles.textLink} href="/contact">
-                Contact the team <ArrowRight size={17} aria-hidden />
-              </Link>
-            </div>
+            <ThankYouBox />
           </Chapter>
           <Chapter id="sources" number={6} label="Sources" title="Notes and references">
             <p className={styles.note}>

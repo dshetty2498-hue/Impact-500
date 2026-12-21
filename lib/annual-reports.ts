@@ -126,6 +126,16 @@ function prepare(edition: Edition) {
 
   return {
     ...edition,
+    type: `${edition.year} Annual Report`,
+    prefix: `${edition.year} Annual Report`,
+    titleAccent: edition.emphasis,
+    dek: edition.tagline,
+    heroImage: entry.cover,
+    topic: edition.year,
+    backLabel: "Annual reports",
+    backHref: "/annual-reports",
+    updated: edition.year === 2026 ? "December 20, 2026" : undefined,
+    credit: { ...edition.credit, name: edition.credit.name + " / Unsplash" },
     publishedAt: entry.publishedAt,
     date: entry.date,
     title: entry.title,

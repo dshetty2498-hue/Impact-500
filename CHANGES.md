@@ -650,3 +650,17 @@ Williams-Sonoma | Laura J. Alber | [World Economic Forum](https://commons.wikime
 Commercial Metals | Peter R. Matt | [Commercial Metals](https://www.cmc.com/leadership) | Official leadership photo · copyright retained
 Core & Main | Mark R. Witkowski | [Core & Main](https://coreandmain.com/who-we-are/leadership/mark-witkowski/) | Official leadership photo · copyright retained
 Masco | Jonathon J. Nudi | [Masco](https://masco.com/about-us/leadership-team/jonathon-j-nudi/) | Official leadership photo · copyright retained
+
+## December 21, 2026 · Research publication design
+
+All 14 non-annual research publications now use the annual editions’ Newsreader and DM Sans fonts, cream paper, green rules and statistics, gold headline accent, full-width photographic cover, print styles and responsive contents rail. Both annual research URLs retain their permanent redirects. Newsroom posts use an independent bulletin template and are outside the research publication collection.
+
+The annual and research templates share ReportHero, AtAGlance, ReportSection, ThankYouBox and ReportContents. Research editions use PullQuote, ReportFigure and ReadingCard, with one data-driven body for findings, case studies, recommendations, references and further reading. The library uses the same reading cards and retains search, category and year filters. Charts retain PNG export and accessible data tables. PNG export now selects the plotted SVG. The notebook Save control remains in the contents rail.
+
+The shared cover model takes type, titleAccent, headline, dek, heroImage, alt, credit, date, publishedAt, optional updated date, read time, statistics, navigation and download URL. Annual reports preserve their original emphasized phrase. Research titles default to their last word. Company count, represented industries, mean and median come from the cohort that produced the article. Section bodies, findings, recommendations and sources remain in the central publications data. Credits retain the supplied photograph descriptions and Unsplash attribution. The research images have no individual photographer names or location credits in the existing records.
+
+Content comparison covered the rendered article paragraphs, finding fields, source titles, publishers, dates and link destinations. Removed repeated Finding 1–3 prose, the repeated thesis in the conclusion, the repeat of the research question, and repeated type labels. Replaced old contents and navigation labels, the introductory action row, and repeated related-content blocks with the contents rail and further-reading band. Previous/next destinations remain linked. Read times use 230 words per minute and exclude duplicate findings. Annual edition text and links matched their baseline captures.
+
+The 14 downloadable research PDFs are generated from the production HTML using the same report print stylesheet. To regenerate, run a production build and serve it locally, then run `node scripts/render-research-pdfs.mjs` with `BROWSER_PATH` pointing to Chromium and `PUPPETEER_MODULE` pointing to puppeteer-core if installed outside the project. Set `REPORT_BASE_URL` for a server other than localhost:3000. PDFs are checked in so production readers can download them without running Chromium.
+
+Before/after screenshots for technology-outlook, ethics-governance and retail-workforce-signal are in `docs/redesign/`, at 390 and 1280 pixels. Responsive browser checks also covered 768 and 1600 pixels.

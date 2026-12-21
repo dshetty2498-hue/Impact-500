@@ -72,7 +72,9 @@ function Frame({
           <Download className="size-4" />
         </button>
       </figcaption>
-      <div className="h-72 w-full min-w-0 overflow-clip [contain:inline-size] [&_.recharts-legend-wrapper]:max-w-full md:h-80">{children}</div>
+      <div className="h-72 w-full min-w-0 overflow-clip [contain:inline-size] md:h-80 [&_.recharts-legend-wrapper]:max-w-full">
+        {children}
+      </div>
       {data && series && (
         <details className="mt-4 rounded-lg border border-white/10 p-3 text-sm">
           <summary className="focus-ring cursor-pointer font-medium text-slate-300">
@@ -80,6 +82,7 @@ function Frame({
           </summary>
           <div className="mt-3 overflow-x-auto">
             <table className="w-full border-collapse text-left text-xs">
+              <caption className="sr-only">{title}</caption>
               <thead>
                 <tr>
                   <th className="border-b p-2">Category</th>
@@ -113,7 +116,7 @@ function Frame({
 }
 
 function exportChartPng(figure: HTMLElement | null, title: string) {
-  const svg = figure?.querySelector("svg");
+  const svg = figure?.querySelector("svg.recharts-surface");
   if (!svg) return;
   const serialized = new XMLSerializer().serializeToString(svg);
   const source = URL.createObjectURL(

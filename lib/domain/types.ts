@@ -165,6 +165,12 @@ export type ResearchFinding = {
 };
 
 export type ResearchPublication = ResearchArticle & {
+  titleAccent: string;
+  dek: string;
+  heroImage: string;
+  updated?: string;
+  credit: { place: string; name: string; href: string };
+  stats: { value: string; label: string }[];
   researchQuestion: string;
   thesis: string;
   scope: string;

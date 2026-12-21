@@ -1,0 +1,169 @@
+.publication header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(5 17 22 / 42%);
+  pointer-events: none;
+  z-index: 0;
+}
+.publication header > div {
+  position: relative;
+  z-index: 1;
+}
+.publication header > div > p:last-child {
+  max-width: 36%;
+  text-align: right;
+}
+.publication header h1 {
+  overflow-wrap: break-word;
+}
+.publication header + div dl {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.design {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.3rem;
+  margin: 1.7rem 0;
+}
+.design div,
+.finding {
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+}
+.design dt {
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+.design dd,
+.chips,
+.caption {
+  font:
+    0.95rem/1.55 var(--report-sans),
+    sans-serif;
+}
+.finding,
+.figure {
+  margin: 2rem 0;
+}
+.finding h3 {
+  margin: 1rem 0;
+}
+.figure {
+  background: white;
+  border: 1px solid var(--rule);
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.figure figure {
+  margin-block: 1rem;
+}
+.figure :is(button, summary, figcaption p) {
+  color: var(--muted);
+}
+.figure svg text {
+  fill: var(--muted);
+}
+.figure :global(.recharts-polar-angle-axis-tick) text {
+  font-size: 10px;
+}
+.figure table th,
+.figure table td {
+  border-color: var(--rule);
+}
+.caption {
+  color: var(--muted);
+}
+.steps {
+  counter-reset: item;
+  margin: 1.25rem 0;
+  list-style: none;
+}
+.steps li {
+  counter-increment: item;
+  padding: 1rem 0 1rem 3rem;
+  position: relative;
+  border-top: 1px solid var(--rule);
+}
+.steps li::before {
+  content: counter(item, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+.chips {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+.chips a {
+  border: 1px solid var(--rule);
+  padding: 0.4rem 0.75rem;
+  border-radius: 2rem;
+}
+@media (max-width: 700px) {
+  .design {
+    grid-template-columns: 1fr;
+  }
+  .publication header + div dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .publication header > div > p:last-child {
+    max-width: 100%;
+    text-align: left;
+  }
+  .publication header h1 {
+    font-size: clamp(2.7rem, 11vw, 4.2rem);
+  }
+}
+@media print {
+  .publication header::after {
+    display: none;
+  }
+  .figure {
+    break-inside: avoid;
+  }
+  .figure button,
+  .figure details,
+  .chips {
+    display: none;
+  }
+}
+
+.library :is(input, select) {
+  color: var(--ink);
+  border-color: var(--rule);
+  background: white;
+}
+.library input {
+  padding-left: 2.8rem;
+}
+.libraryTitle {
+  font-size: clamp(1.5rem, 2vw, 1.95rem);
+}
+.figure :global(.recharts-polar-grid) :is(line, polygon),
+.figure :global(.recharts-cartesian-grid) line {
+  stroke: var(--rule);
+}
+.figure :global(.recharts-radar-polygon) {
+  stroke: var(--accent);
+  fill: var(--accent);
+}
+@media (min-width: 1000px) {
+  .publication nav[aria-label="Report contents"] ol {
+    max-height: calc(100dvh - 18rem);
+    overflow-y: auto;
+    padding-left: 1rem;
+    margin-left: -1rem;
+  }
+}
+
+.publication .figure figcaption {
+  color: var(--muted);
+}
+.publication .figure :global(.recharts-tooltip-wrapper) :is(span, p) {
+  color: white;
+}

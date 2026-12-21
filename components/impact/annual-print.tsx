@@ -5,7 +5,15 @@ import { useEffect, useRef, useState } from "react";
 
 type Entry = { id: string; label: string };
 
-export function ReportContents({ contents, year }: { contents: Entry[]; year: number }) {
+export function ReportContents({
+  contents,
+  year,
+  children,
+}: {
+  contents: Entry[];
+  year: number | string;
+  children?: React.ReactNode;
+}) {
   const [active, setActive] = useState(contents[0].id);
   const [open, setOpen] = useState(false);
   const [copy, setCopy] = useState("Copy link");
@@ -85,7 +93,10 @@ export function ReportContents({ contents, year }: { contents: Entry[]; year: nu
               <a
                 href={`#${id}`}
                 aria-current={active === id ? "location" : undefined}
-                onClick={() => setOpen(false)}
+                onClick={() => {
+                  setOpen(false);
+                  document.getElementById(id)?.focus({ preventScroll: true });
+                }}
               >
                 <span aria-hidden>{String(i + 1).padStart(2, "0")}</span>
                 {label}
@@ -114,6 +125,7 @@ export function ReportContents({ contents, year }: { contents: Entry[]; year: nu
             {copy === "Copied" ? <Check size={16} aria-hidden /> : <Copy size={16} aria-hidden />}
             <span aria-live="polite">{copy}</span>
           </button>
+          {children}
         </div>
       </div>
       <div ref={bar} aria-hidden />

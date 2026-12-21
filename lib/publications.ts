@@ -14,6 +14,7 @@ import {
   readingMinutes,
   formatPublicationDate,
   reportPhotographs,
+  coverDescriptions,
 } from "@/lib/publication-metadata";
 
 type TopicConfig = {
@@ -525,12 +526,37 @@ function createPublication(
         category: "Corporate Sources" as const,
       })),
   );
+  const heroImage = reportPhotographs[base.slug] ?? config.cover ?? base.cover;
   const readMinutes =
     annualReadingMinutes[base.slug] ??
-    readingMinutes(base.title, base.excerpt, sections, findings, config.recommendations);
+    readingMinutes(
+      base.title,
+      base.excerpt,
+      sections
+        .filter((section) => !/^Finding \d/.test(section.heading))
+        .map((section) =>
+          section.heading === "Conclusion" ? section.body.replace(config.thesis, "") : section.body,
+        ),
+      findings,
+      corporateSources,
+    );
   return {
     ...base,
-    cover: reportPhotographs[base.slug] ?? config.cover ?? base.cover,
+    titleAccent: base.title.split(" ").at(-1)!,
+    stats: [
+      { value: String(cohort.length), label: "Companies in scope" },
+      { value: String(industries.length), label: "Industries" },
+      { value: format(scoreAverage), label: "Cohort average" },
+      { value: format(scoreMedian), label: "Median" },
+    ],
+    heroImage,
+    cover: heroImage,
+    dek: base.excerpt,
+    credit: {
+      place: coverDescriptions[base.slug],
+      name: "Unsplash",
+      href: "https://unsplash.com/license",
+    },
     readMinutes,
     read: `${readMinutes} min`,
     sections,
