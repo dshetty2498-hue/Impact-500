@@ -118,11 +118,17 @@ export function CompanyTable({
       if (sort === "founded-newest") return (b.founded ?? 0) - (a.founded ?? 0);
       if (sort === "fortune") return (a.fortuneRank ?? 9999) - (b.fortuneRank ?? 9999);
       if (sort === "headquarters") return a.headquarters.localeCompare(b.headquarters);
-      if (sort === "environmental") return b.pillars.Environmental - a.pillars.Environmental;
+      if (sort === "environmental")
+        return b.pillars.Environmental - a.pillars.Environmental || compareCompanyScores(a, b);
       if (sort === "financial")
-        return b.pillars["Financial responsibility"] - a.pillars["Financial responsibility"];
-      if (sort === "ethics") return b.pillars.Ethics - a.pillars.Ethics;
-      if (sort === "philanthropy") return b.pillars.Philanthropy - a.pillars.Philanthropy;
+        return (
+          b.pillars["Financial responsibility"] - a.pillars["Financial responsibility"] ||
+          compareCompanyScores(a, b)
+        );
+      if (sort === "ethics")
+        return b.pillars.Ethics - a.pillars.Ethics || compareCompanyScores(a, b);
+      if (sort === "philanthropy")
+        return b.pillars.Philanthropy - a.pillars.Philanthropy || compareCompanyScores(a, b);
       return compareCompanyScores(a, b);
     });
   }, [
