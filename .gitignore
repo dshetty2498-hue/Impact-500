@@ -9,3 +9,7 @@ node_modules
 coverage
 research/cycles/*/validation-report.json
 research/cycles/*/source-audit.json
+
+# Local portrait research cache
+.cache/ceo-portraits/
+__pycache__/

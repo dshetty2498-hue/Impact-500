@@ -709,3 +709,7 @@ Corrected NVIDIA leadership to Jensen Huang following the official reinstatement
 | southwest-airlines | Robert E. Jordan | https://commons.wikimedia.org/?curid=146151189 | CC BY 2.0 · Maryland GovPics (cropped) |
 
 Validation: npm run lint and npm run build passed. Two subsequent portrait-only additions are included in the production rebuild.
+
+## Portrait search throttling
+
+Added a reusable candidate search script in scripts/portraits/find.py. Replaced five concurrent workers and short retries with one worker, a three-second minimum request interval, persistent response caching, Retry-After support, and exponential cooldowns. Candidates require review before publication. This improves request handling without changing Wikimedia's external quotas. Python syntax compilation passed.
