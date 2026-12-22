@@ -674,3 +674,38 @@ Computed values, rounded to one decimal, are Philanthropy & Community 75.1, Fina
 The prompt’s reference values were Philanthropy 78.2, Financial Responsibility 76.1, Environmental Responsibility 71.8, and Ethics 63.7. Their arithmetic mean is 72.45, not 75.4. The panel shows the current dataset-derived means above. This provides both sets for review without substituting values that do not match the company records.
 
 Pillar cards use the existing pillar icons, responsive leaderboard grid, named sort modes, accessible meters, profile links for each pillar leader, and reduced-motion-aware progress fills. The company comparison pillar chart uses the same teal, green, gold, and coral accents.
+
+## CEO portrait expansion — December 22, 2026
+
+Added 24 portraits from Wikimedia Commons and official leadership pages. Coverage is 196/500; remaining records are tracked in docs/ceo-photo-coverage.json. Official company images retain copyright and are not represented as freely licensed.
+
+Corrected NVIDIA leadership to Jensen Huang following the official reinstatement announcement; replaced the pending Colette Kress candidate with a sourced Jensen Huang portrait.
+
+| Company | Person | Source | License / credit |
+|---|---|---|---|
+| jpmorgan-chase | James Dimon | https://commons.wikimedia.org/wiki/File:Chancellor_Rachel_Reeves_meets_Jamie_Dimon_(54838700663)_(cropped)_(cropped).jpg | Open Government Licence v3.0 · Crown copyright · Lauren Hurley / No 10 Downing Street (cropped) |
+| nvidia | Jensen Huang | https://commons.wikimedia.org/?curid=202334708 | CC BY-SA 4.0 · Anderseidesvik (cropped) |
+| ford-motor | James D. Farley Jr. | https://commons.wikimedia.org/?curid=203501212 | CC BY-SA 4.0 · FordPhotographer (cropped) |
+| citigroup | Jane Fraser | https://commons.wikimedia.org/?curid=135656718 | CC BY-SA 4.0 · LowneyJen (cropped) |
+| verizon-communications | Daniel H. Schulman | https://commons.wikimedia.org/?curid=45181094 | CC BY-SA 2.0 · PopTech, Kris Klug (cropped) |
+| walt-disney | Josh D’Amaro | https://thewaltdisneycompany.com/leadership/josh-damaro/ | Official leadership photo · copyright retained · Walt Disney (cropped) |
+| conocophillips | Ryan M. Lance | https://commons.wikimedia.org/?curid=120241736 | CC BY 2.0 · Bartolomej Tomic (cropped) |
+| united-airlines-holdings | J. Scott Kirby | https://commons.wikimedia.org/wiki/File:Scott_Kirby,_United_Airlines.jpg | CC BY 4.0 · Provided by United Airlines (cropped) |
+| travelers | Alan D. Schnitzer | https://commons.wikimedia.org/?curid=126555548 | CC BY-SA 4.0 · The Travelers Companies, Inc. (cropped) |
+| dow | Karen S. Carter | https://corporate.dow.com/en-us/about-dow/leadership/karen-carter.html | Official leadership photo · copyright retained · Dow (cropped) |
+| mondelez-international | Dirk Van de Put | https://www.mondelezinternational.com/about-us/leadership/ | Official leadership photo · copyright retained · Mondelez International (cropped) |
+| starbucks | Brian R. Niccol | https://commons.wikimedia.org/?curid=151561198 | CC BY 2.0 · Phi Delta Theta (cropped) |
+| hewlett-packard-enterprise | Antonio F. Neri | https://commons.wikimedia.org/?curid=91291273 | CC BY-SA 4.0 · HPEupdate (cropped) |
+| oneok | Pierce H. Norton II | https://www.oneok.com/about-us/governance/management | Official leadership photo · copyright retained · Oneok (cropped) |
+| jabil | Michael K. Dastoor | https://www.jabil.com/about-us/senior-leadership.html | Official leadership photo · copyright retained · Jabil (cropped) |
+| southern | Christopher C. Womack | https://www.southerncompany.com/about/leadership/chris-womack.html | Official leadership photo · copyright retained · Southern (cropped) |
+| kraft-heinz | Steven A. Cahillane | https://commons.wikimedia.org/wiki/File:20130913-OSEC-MH-0067_(9774287341).jpg | Public domain · USDA / Molly Hammond (cropped) |
+| reinsurance-group-of-america | Tony Cheng | https://www.rgare.com/our-company/leadership/executive-leadership | Official leadership photo · copyright retained · Reinsurance Group of America (cropped) |
+| newmont | Natascha Viljoen | https://www.newmont.com/about-us/leadership/default.aspx | Official leadership photo · copyright retained · Newmont (cropped) |
+| edison-international | Pedro J. Pizarro | https://www.edison.com/about-us/leadership/edison-international-leaders | Official leadership photo · copyright retained · Edison International (cropped) |
+| cleveland-cliffs | Celso L. Goncalves Jr. | https://www.clevelandcliffs.com/about/executive-team | Official leadership photo · copyright retained · Cleveland-Cliffs (cropped) |
+| pultegroup | Ryan R. Marshall | https://pultegroupinc.com/about/management/default.aspx | Official leadership photo · copyright retained · PulteGroup (cropped) |
+| autonation | Michael M. Manley | https://commons.wikimedia.org/?curid=77696040 | CC BY-SA 4.0 · Alexander Migl (cropped) |
+| southwest-airlines | Robert E. Jordan | https://commons.wikimedia.org/?curid=146151189 | CC BY 2.0 · Maryland GovPics (cropped) |
+
+Validation: npm run lint and npm run build passed. Two subsequent portrait-only additions are included in the production rebuild.

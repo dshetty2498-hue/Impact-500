@@ -239,7 +239,13 @@
     "filingYear": 2026,
     "ir": "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letters",
     "disclosures": "https://www.jpmorganchase.com/impact",
-    "logo": "/logos/jpmorgan-chase.png"
+    "logo": "/logos/jpmorgan-chase.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Chancellor_Rachel_Reeves_meets_Jamie_Dimon_(54838700663)_(cropped)_(cropped).jpg",
+      "credit": "Crown copyright · Lauren Hurley / No 10 Downing Street (cropped)",
+      "license": "Open Government Licence v3.0",
+      "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
+    }
   },
   "costco-wholesale": {
     "hq": "Issaquah, WA",
@@ -292,11 +298,11 @@
     "employees": 42000,
     "website": "https://www.nvidia.com",
     "ticker": "NVDA",
-    "ceo": "Colette M. Kress",
+    "ceo": "Jensen Huang",
     "profile": "https://fortune.com/company/nvidia/",
-    "leadership": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "leadership": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
     "appointed": 2026,
-    "title": "Interim Chief Executive Officer",
+    "title": "President and Chief Executive Officer",
     "exchange": "Nasdaq",
     "marketCapBillions": 4237.92,
     "cik": 1045810,
@@ -304,7 +310,13 @@
     "filingYear": 2026,
     "ir": "https://investor.nvidia.com/home/default.aspx",
     "report": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
-    "logo": "/logos/nvidia.png"
+    "logo": "/logos/nvidia.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=202334708",
+      "credit": "Anderseidesvik (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "meta-platforms": {
     "hq": "Menlo Park, CA",
@@ -407,7 +419,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
     "filingYear": 2026,
     "ir": "https://www.ford.com/finance/investor-center/ford-interest-advantage/?gnav=footer-finance",
-    "logo": "/logos/ford-motor.png"
+    "logo": "/logos/ford-motor.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=203501212",
+      "credit": "FordPhotographer (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "general-motors": {
     "hq": "Detroit, MI",
@@ -441,7 +459,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
     "filingYear": 2026,
     "ir": "https://www.citigroup.com/global/investors/quarterly-earnings",
-    "logo": "/logos/citigroup.png"
+    "logo": "/logos/citigroup.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=135656718",
+      "credit": "LowneyJen (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "home-depot": {
     "hq": "Atlanta, GA",
@@ -515,7 +539,13 @@
     "cik": 732712,
     "filing": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/verizon-communications.png"
+    "logo": "/logos/verizon-communications.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=45181094",
+      "credit": "PopTech, Kris Klug (cropped)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
   },
   "phillips-66": {
     "hq": "Houston, TX",
@@ -782,7 +812,13 @@
     "filingYear": 2026,
     "ir": "https://investors.thewaltdisneycompany.com/resources/investor-faqs/default.aspx",
     "disclosures": "https://impact.disney.com/esg-reporting/#main",
-    "logo": "/logos/walt-disney.png"
+    "logo": "/logos/walt-disney.png",
+    "photo": {
+      "url": "https://thewaltdisneycompany.com/leadership/josh-damaro/",
+      "credit": "Walt Disney (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://thewaltdisneycompany.com/app/uploads/2020/05/Josh-DAmaro_395x395-1024x1024.jpg"
+    }
   },
   "johnson-and-johnson": {
     "hq": "New Brunswick, NJ",
@@ -1303,7 +1339,13 @@
     "filingYear": 2026,
     "ir": "https://www.conocophillips.com/investor-relations/sec-filings/",
     "report": "https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf",
-    "logo": "/logos/conocophillips.png"
+    "logo": "/logos/conocophillips.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=120241736",
+      "credit": "Bartolomej Tomic (cropped)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
   },
   "galaxy-digital": {
     "hq": "New York, NY",
@@ -1409,7 +1451,13 @@
     "cik": 100517,
     "filing": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/united-airlines-holdings.png"
+    "logo": "/logos/united-airlines-holdings.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:Scott_Kirby,_United_Airlines.jpg",
+      "credit": "Provided by United Airlines (cropped)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
   },
   "oracle": {
     "hq": "Austin, TX",
@@ -1635,7 +1683,13 @@
     "filingYear": 2026,
     "ir": "https://investor.travelers.com/home/default.aspx",
     "disclosures": "https://asset.trvstatic.com/download/assets/Travelers_ESGAnalystData2025.pdf/5048a05231b911f1a21bea62e9fdd147",
-    "logo": "/logos/travelers.png"
+    "logo": "/logos/travelers.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=126555548",
+      "credit": "The Travelers Companies, Inc. (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "bristol-myers-squibb": {
     "hq": "Princeton, NJ",
@@ -2048,7 +2102,13 @@
     "filingYear": 2026,
     "ir": "https://investors.dow.com/en/investors/default.aspx",
     "disclosures": "https://www.dow.com/en-us/brand/sustainability-science.html",
-    "logo": "/logos/dow.png"
+    "logo": "/logos/dow.png",
+    "photo": {
+      "url": "https://corporate.dow.com/en-us/about-dow/leadership/karen-carter.html",
+      "credit": "Dow (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://corporate.dow.com/content/dam/images/public-images/corporate/leadership/karen-bckgrnd-400x400.jpg"
+    }
   },
   "us-foods-holding": {
     "hq": "Rosemont, IL",
@@ -2080,7 +2140,13 @@
     "filingYear": 2026,
     "ir": "https://www.mondelezinternational.com/investors/",
     "disclosures": "https://www.mondelezinternational.com/snacking-made-right/packaging-innovation/",
-    "logo": "/logos/mondelez-international.png"
+    "logo": "/logos/mondelez-international.png",
+    "photo": {
+      "url": "https://www.mondelezinternational.com/about-us/leadership/",
+      "credit": "Mondelez International (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://images.ctfassets.net/zo243s55pyir/mA3YGn4tO5X1y25s7J4Cj/d7167af8e9f9264e8bcee1b9dcf9f6f1/Dirk_Van_de_Put_headshot_col.png?fm=webp&q=80"
+    }
   },
   "lithia-motors": {
     "hq": "Medford, OR",
@@ -2168,7 +2234,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
     "filingYear": 2026,
     "ir": "https://investor.starbucks.com/ir-home/default.aspx",
-    "logo": "/logos/starbucks.png"
+    "logo": "/logos/starbucks.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=151561198",
+      "credit": "Phi Delta Theta (cropped)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
   },
   "world-kinect": {
     "hq": "Miami, FL",
@@ -2277,7 +2349,13 @@
     "cik": 1645590,
     "filing": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
     "filingYear": 2026,
-    "logo": "/logos/hewlett-packard-enterprise.png"
+    "logo": "/logos/hewlett-packard-enterprise.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=91291273",
+      "credit": "HPEupdate (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "d-r-horton": {
     "hq": "Arlington, TX",
@@ -2350,7 +2428,13 @@
     "filingYear": 2026,
     "ir": "https://ir.oneok.com/",
     "report": "https://edge.sitecorecloud.io/oneokinc1-oneok-prod-d654/media/Project/Sites/SUSTAINABILITY/Files/Report/ONEOK-Corporate-Sustainability-Report-2025-2026.pdf?sc_lang=en",
-    "logo": "/logos/oneok.png"
+    "logo": "/logos/oneok.png",
+    "photo": {
+      "url": "https://www.oneok.com/about-us/governance/management",
+      "credit": "Oneok (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://edge.sitecorecloud.io/oneokinc1-oneok-prod-d654/media/ONEOK/People/Management/PierceNorton.jpg?h=3362&iar=0&w=2690&sc_lang=en"
+    }
   },
   "paypal-holdings": {
     "hq": "San Jose, CA",
@@ -2569,7 +2653,13 @@
     "filingYear": 2026,
     "ir": "https://investors.jabil.com/overview/default.aspx",
     "disclosures": "https://www.jabil.com/dam/jcr:33d1968c-f744-413b-a5d7-717f3235da03/Jabil_FY25%20Sustainability%20Fact%20Sheet.pdf",
-    "logo": "/logos/jabil.png"
+    "logo": "/logos/jabil.png",
+    "photo": {
+      "url": "https://www.jabil.com/about-us/senior-leadership.html",
+      "credit": "Jabil (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.jabil.com/.imaging/mte/jabil-one-26/210x262/dam/jabil-one-8a-assets/0-migration-folder-10GB/11-migration-folder-1.3GB/About-us/Senior-Leadership/mike-dastoor.jpg0/jcr:content/mike-dastoor_02.jpg"
+    }
   },
   "southern": {
     "hq": "Atlanta, GA",
@@ -2585,7 +2675,13 @@
     "filingYear": 2026,
     "ir": "https://investor.southerncompany.com/information-for-investors/overview/default.aspx",
     "disclosures": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/sustainability-summary.pdf",
-    "logo": "/logos/southern.png"
+    "logo": "/logos/southern.png",
+    "photo": {
+      "url": "https://www.southerncompany.com/about/leadership/chris-womack.html",
+      "credit": "Southern (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.southerncompany.com/about/leadership/chris-womack/_jcr_content/root/responsivegrid/columnctr/colOne/columnctr_1333137776/colOne/image.coreimg.jpeg/1779116386721/chris-womack-smiling-arms-folded.jpeg"
+    }
   },
   "gilead-sciences": {
     "hq": "Foster City, CA",
@@ -2754,7 +2850,13 @@
     "cik": 92380,
     "filing": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/southwest-airlines.png"
+    "logo": "/logos/southwest-airlines.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=146151189",
+      "credit": "Maryland GovPics (cropped)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
   },
   "baker-hughes": {
     "hq": "Houston, TX",
@@ -2803,7 +2905,13 @@
     "cik": 350698,
     "filing": "https://www.sec.gov/Archives/edgar/data/350698/000162828026007800/an-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/autonation.png"
+    "logo": "/logos/autonation.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=77696040",
+      "credit": "Alexander Migl (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "nextera-energy": {
     "hq": "Juno Beach, FL",
@@ -3112,7 +3220,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
     "filingYear": 2026,
     "ir": "https://ir.kraftheinzcompany.com/",
-    "disclosures": "https://www.kraftheinzcompany.com/sustainability/index.html"
+    "disclosures": "https://www.kraftheinzcompany.com/sustainability/index.html",
+    "photo": {
+      "url": "https://commons.wikimedia.org/wiki/File:20130913-OSEC-MH-0067_(9774287341).jpg",
+      "credit": "USDA / Molly Hammond (cropped)",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain"
+    }
   },
   "pg-and-e": {
     "hq": "Oakland, CA",
@@ -3268,7 +3382,13 @@
     "cik": 898174,
     "filing": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000006/rga-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/reinsurance-group-of-america.png"
+    "logo": "/logos/reinsurance-group-of-america.png",
+    "photo": {
+      "url": "https://www.rgare.com/our-company/leadership/executive-leadership",
+      "credit": "Reinsurance Group of America (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.rgare.com/images/default-source/people/tony-cheng-headshot.jpg?sfvrsn=7644213c_2"
+    }
   },
   "sherwin-williams": {
     "hq": "Cleveland, OH",
@@ -3378,7 +3498,13 @@
     "filingYear": 2026,
     "ir": "https://www.newmont.com/investors/news-release/default.aspx",
     "disclosures": "https://sustainability.newmont.com/",
-    "logo": "/logos/newmont.png"
+    "logo": "/logos/newmont.png",
+    "photo": {
+      "url": "https://www.newmont.com/about-us/leadership/default.aspx",
+      "credit": "Newmont (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://s24.q4cdn.com/382246808/files/doc_person/2025/Sep/natascha-viljoen-crop-sm_lxAuxEKf1A.png"
+    }
   },
   "eog-resources": {
     "hq": "Houston, TX",
@@ -3838,7 +3964,13 @@
     "filingYear": 2026,
     "ir": "https://www.edison.com/investors/sec-filings",
     "report": "https://download.edison.com/406/files/20266/4adb13a89648fb7507f95eb511350540/2025%20Sustainability%20Report.pdf?Signature=UFl%2FbhAKY80jRzAFpDvm8UhWtSc%3D&Expires=1797894097&AWSAccessKeyId=AKIATACLJRQCWOP6ZJOW&versionId=eN4w1BnjQ_x2e4hSYkPhabVMzhRkdEOw&response-content-disposition=attachment",
-    "logo": "/logos/edison-international.png"
+    "logo": "/logos/edison-international.png",
+    "photo": {
+      "url": "https://www.edison.com/about-us/leadership/edison-international-leaders",
+      "credit": "Edison International (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://s3.amazonaws.com/cms.ipressroom.com/406/files/202612/846e575735e5bb5b0c84a0db473c314d/6b1f90ad3d6332974411d758_exec-pizarro-p/exec-pizarro-p_thmb.png?v=6a889e86-7c82-4d3d-af54-9591bc017f32"
+    }
   },
   "autozone": {
     "hq": "Memphis, TN",
@@ -3914,7 +4046,13 @@
     "filingYear": 2026,
     "ir": "https://www.clevelandcliffs.com/investors",
     "report": "https://d1io3yog0oux5.cloudfront.net/_372d519d45d4296805520e0873025638/clevelandcliffs/files/pages/clevelandcliffs/db/1149/description/2026+Documents/CLF_SustainabilityReport_2025.pdf",
-    "logo": "/logos/cleveland-cliffs.png"
+    "logo": "/logos/cleveland-cliffs.png",
+    "photo": {
+      "url": "https://www.clevelandcliffs.com/about/executive-team",
+      "credit": "Cleveland-Cliffs (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.clevelandcliffs.com/_assets/_251aac94c94d013d55e17a54f2a6513f/clevelandcliffs/db/1098/9984/photo_resized.jpg"
+    }
   },
   "global-partners": {
     "hq": "Waltham, MA",
@@ -4267,7 +4405,13 @@
     "cik": 822416,
     "filing": "https://www.sec.gov/Archives/edgar/data/822416/000082241626000007/phm-20251231.htm",
     "filingYear": 2026,
-    "logo": "/logos/pultegroup.png"
+    "logo": "/logos/pultegroup.png",
+    "photo": {
+      "url": "https://pultegroupinc.com/about/management/default.aspx",
+      "credit": "PulteGroup (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://s204.q4cdn.com/680895981/files/doc_person/2026/May/Ryan-Marshall-1_z-e9cbJI7W.jpg"
+    }
   },
   "omnicom-group": {
     "hq": "New York, NY",

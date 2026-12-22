@@ -1,0 +1,1527 @@
+{
+  "checkedDate": "2026-12-22",
+  "total": 500,
+  "withPhotos": 196,
+  "remaining": [
+    {
+      "company": "cvs-health",
+      "ceo": "J. David Joyner",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mckesson",
+      "ceo": "Brian S. Tyler",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "costco-wholesale",
+      "ceo": "Ron M. Vachris",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cigna-group",
+      "ceo": "Brian Evanko",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cardinal-health",
+      "ceo": "Jason M. Hollar",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "centene",
+      "ceo": "Sarah M. London",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "chevron",
+      "ceo": "Michael K. Wirth",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "home-depot",
+      "ceo": "Richard V. McPhail",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "phillips-66",
+      "ceo": "Mark E. Lashier",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "marathon-petroleum",
+      "ceo": "Maryann T. Mannen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "stonex-group",
+      "ceo": "Philip A. Smith",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "state-farm-insurance",
+      "ceo": "Jon Farney",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "freddie-mac",
+      "ceo": "Kenny M. Smith",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "goldman-sachs-group",
+      "ceo": "David M. Solomon",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "comcast",
+      "ceo": "Brian L. Roberts and Michael J. Cavanagh",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "morgan-stanley",
+      "ceo": "Edward N. Pick",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "valero-energy",
+      "ceo": "R. Lane Riggs",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ups",
+      "ceo": "Carol B. Tom\u00e9",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "progressive",
+      "ceo": "Susan Patricia Griffith",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "energy-transfer",
+      "ceo": "Thomas E. Long and Marshall S. McCrea III",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "procter-and-gamble",
+      "ceo": "Shailesh Jejurikar",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sysco",
+      "ceo": "Kevin P. Hourican",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "american-express",
+      "ceo": "Stephen J. Squeri",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "metlife",
+      "ceo": "Michel A. Khalaf",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "hca-healthcare",
+      "ceo": "Samuel N. Hazen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "new-york-life-insurance",
+      "ceo": "Craig L. DeSanto",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "capital-one-financial",
+      "ceo": "Richard D. Fairbank",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "allstate",
+      "ceo": "Thomas J. Wilson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "caterpillar",
+      "ceo": "Joseph E. Creed",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "nationwide",
+      "ceo": "Kirt A. Walker",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "publix-super-markets",
+      "ceo": "Kevin S. Murphy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "td-synnex",
+      "ceo": "Patrick Zammit",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "abbvie",
+      "ceo": "Robert A. Michael",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "tjx",
+      "ceo": "Ernie L. Herrman",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "oracle",
+      "ceo": "Clayton M. Magouyrk and Michael D. Sicilia",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cisco-systems",
+      "ceo": "Charles H. Robbins",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "charter-communications",
+      "ceo": "Christopher L. Winfrey",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "tyson-foods",
+      "ceo": "Jeffrey K. Schomburger",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "enterprise-products-partners",
+      "ceo": "A. James Teague",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ingram-micro-holding",
+      "ceo": "Paul D. Bay",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "general-dynamics",
+      "ceo": "Danny Deep",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "usaa",
+      "ceo": "Juan C. Andrade",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "tiaa",
+      "ceo": "Thasunda Brown Duckett",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "liberty-mutual-insurance-group",
+      "ceo": "Timothy M. Sweeney",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "bristol-myers-squibb",
+      "ceo": "Christopher S. Boerner",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "nike",
+      "ceo": "Elliott Hill",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "massachusetts-mutual-life",
+      "ceo": "Roger W. Crandall",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "deere",
+      "ceo": "John May",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "plains-gp-holdings",
+      "ceo": "Wilfred C.W. Chiang",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "molina-healthcare",
+      "ceo": "Joseph M. Zubretsky",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "netflix",
+      "ceo": "Ted Sarandos and Gregory K. Peters",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "thermo-fisher-scientific",
+      "ceo": "Marc N. Casper",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "abbott-laboratories",
+      "ceo": "Robert B. Ford",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "northwestern-mutual",
+      "ceo": "Timothy J. Gerend",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "u-s-bancorp",
+      "ceo": "Gunjan Kedia",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dollar-general",
+      "ceo": "Jerry W. Fleeman Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "us-foods-holding",
+      "ceo": "David E. Flitman",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lithia-motors",
+      "ceo": "Bryan B. DeBoer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "warner-bros-discovery",
+      "ceo": "David Ellison",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "world-kinect",
+      "ceo": "Ira M. Birns",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "d-r-horton",
+      "ceo": "Paul J. Romanowski",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lennar",
+      "ceo": "Stuart A. Miller",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "pnc-financial-services-group",
+      "ceo": "William S. Demchak",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cummins",
+      "ceo": "Jennifer Rumsey",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "guidewell-mutual-holding",
+      "ceo": "Brian D. Pieninck",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "duke-energy",
+      "ceo": "Harry K. Sideris",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "united-natural-foods",
+      "ceo": "Sandy Douglas",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "arrow-electronics",
+      "ceo": "William F. Austen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "nrg-energy",
+      "ceo": "Robert J. Gaudette",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "truist-financial",
+      "ceo": "Michael P. Lyons",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "gilead-sciences",
+      "ceo": "Daniel P. O'Day",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "pbf-energy",
+      "ceo": "Matthew C. Lucey",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "paramount-skydance",
+      "ceo": "David Ellison",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kkr",
+      "ceo": "Joseph Y. Bae and Scott C. Nuttall",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "quanta-services",
+      "ceo": "Earl C. Austin Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "paccar",
+      "ceo": "R. Preston Feight",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "medline",
+      "ceo": "James M. Boyle",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "applied-materials",
+      "ceo": "Gary E. Dickerson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "carmax",
+      "ceo": "Keith Barr",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "charles-schwab",
+      "ceo": "Richard A. Wurster",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "marsh-and-mclennan",
+      "ceo": "John Q. Doyle",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "booking-holdings",
+      "ceo": "Glenn D. Fogel",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "marriott-international",
+      "ceo": "Anthony G. Capuano",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "jones-lang-lasalle",
+      "ceo": "Christian Ulbrich",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "waste-management",
+      "ceo": "John J. Morris Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "live-nation-entertainment",
+      "ceo": "Michael Rapino",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "stryker",
+      "ceo": "Spencer S. Stiles",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dollar-tree",
+      "ceo": "Michael C. Creedon, Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "3m",
+      "ceo": "William M. Brown",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "pg-and-e",
+      "ceo": "Patricia K. Poppe",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "genuine-parts",
+      "ceo": "William P. Stengel II",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "exelon",
+      "ceo": "Calvin G. Butler Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "adobe",
+      "ceo": "Anil Chakravarthy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sherwin-williams",
+      "ceo": "Heidi G. Petz",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "wesco-international",
+      "ceo": "John J. Engel",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lear",
+      "ceo": "Raymond E. Scott",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "amphenol",
+      "ceo": "Richard Norwitt",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ross-stores",
+      "ceo": "James G. Conroy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "state-street",
+      "ceo": "Ronald P. O'Hanley",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "macy-s",
+      "ceo": "Tony Spring",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "group-1-automotive",
+      "ceo": "Daryl A. Kenningham",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cdw",
+      "ceo": "Christine A. Leahy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "avnet",
+      "ceo": "Philip R. Gallagher",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "halliburton",
+      "ceo": "Jeffrey A. Miller",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "l3harris-technologies",
+      "ceo": "Sam Mehta",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "becton-dickinson",
+      "ceo": "Thomas E. Polen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "bj-s-wholesale-club",
+      "ceo": "Robert W. Eddy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "tenet-healthcare",
+      "ceo": "Saumya Sutaria",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cognizant-technology-solutions",
+      "ceo": "Ravi Kumar S",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ge-healthcare-technologies",
+      "ceo": "Peter J. Arduini",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "colgate-palmolive",
+      "ceo": "Noel R. Wallace",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cheniere-energy",
+      "ceo": "Jack A. Fusco",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "parker-hannifin",
+      "ceo": "Jennifer A. Parmentier",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kimberly-clark",
+      "ceo": "Michael D. Hsu",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "american-family-insurance-group",
+      "ceo": "William Westrate",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "general-mills",
+      "ceo": "Dana M. McNabb",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "autozone",
+      "ceo": "Philip B. Daniele III",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ameriprise-financial",
+      "ceo": "James M. Cracchiolo",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "guardian-life-ins-co-of-america",
+      "ceo": "Andrew J. McMahon",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "aramark",
+      "ceo": "John J. Zillmer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "loews",
+      "ceo": "Benjamin J. Tisch",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lam-research",
+      "ceo": "Timothy M. Archer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "goodyear-tire-and-rubber",
+      "ceo": "Roger J. Wood",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "auto-owners-insurance",
+      "ceo": "Jamie P. Whisnant",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "peter-kiewit-sons",
+      "ceo": "Rick Lanoha",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lincoln-national",
+      "ceo": "Ellen G. Cooper",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "steel-dynamics",
+      "ceo": "Theresa E. Wagler",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "asbury-automotive-group",
+      "ceo": "Daniel E. Clara",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "w-w-grainger",
+      "ceo": "D.G. Macpherson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "jones-financial-edward-jones",
+      "ceo": "Penny Pennington",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "o-reilly-automotive",
+      "ceo": "Brad Beckham",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "texas-instruments",
+      "ceo": "Haviv Ilan",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mgm-resorts-international",
+      "ceo": "William J. Hornbuckle",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "universal-health-services",
+      "ceo": "Marc D. Miller",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "omnicom-group",
+      "ceo": "John D. Wren",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dick-s-sporting-goods",
+      "ceo": "Lauren R. Hobart",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "devon-energy",
+      "ceo": "Clay M. Gaspar",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "aflac",
+      "ceo": "Daniel P. Amos",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "targa-resources",
+      "ceo": "Matthew J. Meloy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "murphy-usa",
+      "ceo": "Mindy K. West",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "emcor-group",
+      "ceo": "Anthony J. Guzzi",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kinder-morgan",
+      "ceo": "Kimberly A. Dang",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "consolidated-edison",
+      "ceo": "Timothy P. Cawley",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "keurig-dr-pepper",
+      "ceo": "Timothy P. Cofer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "republic-services",
+      "ceo": "Jon Vander Ark",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "markel-group",
+      "ceo": "Thomas S. Gayner",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "farmers-insurance-exchange",
+      "ceo": "Raul Nicholas Vargas Ochoa",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dominion-energy",
+      "ceo": "Robert M. Blue",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "iqvia-holdings",
+      "ceo": "Ari Bousbib",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "bitgo-holdings",
+      "ceo": "Michael A. Belshe",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "united-rentals",
+      "ceo": "Matthew J. Flannery",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ecolab",
+      "ceo": "Christophe Beck",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "illinois-tool-works",
+      "ceo": "Christopher A. O'Herlihy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "casey-s-general-stores",
+      "ceo": "Darren M. Rebelez",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "raymond-james-financial",
+      "ceo": "Paul Shoukry",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ppg-industries",
+      "ceo": "Timothy M. Knavish",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dte-energy",
+      "ceo": "Joi M. Harris",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "corning",
+      "ceo": "Wendell P. Weeks",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "principal-financial",
+      "ceo": "Deanna D. Strable-Soethout",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mutual-of-omaha",
+      "ceo": "James T. Blackledge",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kohl-s",
+      "ceo": "Michael J. Bender",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "tractor-supply",
+      "ceo": "Harry A. Lawton III",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "fluor",
+      "ceo": "James R. Breuer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ally-financial",
+      "ceo": "Michael G. Rhodes",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "builders-firstsource",
+      "ceo": "Peter Jackson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sonic-automotive",
+      "ceo": "David Bruton Smith",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kenvue",
+      "ceo": "Michael D. Hsu",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "kyndryl-holdings",
+      "ceo": "Martin J. Schroeter",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "diamondback-energy",
+      "ceo": "Kaes Van\u2019t Hof",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "echostar",
+      "ceo": "Charles W. Ergen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "textron",
+      "ceo": "Lisa M. Atherton",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "w-r-berkley",
+      "ceo": "W. Robert Berkley Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "xcel-energy",
+      "ceo": "Robert C. Frenzel",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "firstenergy",
+      "ceo": "Brian X. Tierney",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "erie-insurance-group",
+      "ceo": "Timothy G. NeCastro",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "first-citizens-bancshares",
+      "ceo": "Frank B. Holding Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "fidelity-national-financial",
+      "ceo": "Michael J. Nolan",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "regeneron-pharmaceuticals",
+      "ceo": "Leonard S. Schleifer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "estee-lauder",
+      "ceo": "St\u00e9phane de La Faverie",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "northern-trust",
+      "ceo": "Michael G. O'Grady",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mastec",
+      "ceo": "Jos\u00e9 R. Mas",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "reliance",
+      "ceo": "Karla R. Lewis",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "western-and-southern-financial-group",
+      "ceo": "John F. Barrett",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "alaska-air-group",
+      "ceo": "Benito Minicucci",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "brightspring-health-services",
+      "ceo": "Jon B. Rousseau",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lkq",
+      "ceo": "Salvatore A. Abbate",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "labcorp-holdings",
+      "ceo": "Adam H. Schechter",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "arthur-j-gallagher",
+      "ceo": "J. Patrick Gallagher Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sempra",
+      "ceo": "J. Walker Martin",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "davita",
+      "ceo": "Javier J. Rodriguez",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "eversource-energy",
+      "ceo": "Joseph R. Nolan Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "servicenow",
+      "ceo": "William R. McDermott",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "m-and-t-bank",
+      "ceo": "Ren\u00e9 F. Jones",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "henry-schein",
+      "ceo": "Frederick M. Lowery",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ball",
+      "ceo": "Ronald J. Lewis",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "unum-group",
+      "ceo": "Richard P. McKenney",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "las-vegas-sands",
+      "ceo": "Patrick Dumont",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "fifth-third-bancorp",
+      "ceo": "Timothy N. Spence",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "graybar-electric",
+      "ceo": "Kathleen M. Mazzarella",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "alcoa",
+      "ceo": "William F. Oplinger",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "assurant",
+      "ceo": "Keith W. Demmings",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ryder-system",
+      "ceo": "John J. Diez",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cincinnati-financial",
+      "ceo": "Stephen M. Spray",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "chewy",
+      "ceo": "Sumit Singh",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "community-health-systems",
+      "ceo": "Kevin J. Hammons",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "huntington-bancshares",
+      "ceo": "Stephen D. Steinour",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "wayfair",
+      "ceo": "Niraj S. Shah",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lumen-technologies",
+      "ceo": "Kathleen E. Johnson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "crown-holdings",
+      "ceo": "Timothy J. Donahue",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "norfolk-southern",
+      "ceo": "Mark R. George",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "public-service-enterprise-group",
+      "ceo": "Ralph A. LaRossa",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "expand-energy",
+      "ceo": "Daniel E. Brown",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "hormel-foods",
+      "ceo": "John F. Ghingo",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "citizens-financial-group",
+      "ceo": "Bruce W. Van Saun",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mosaic",
+      "ceo": "Bruce M. Bodine",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "hilton-worldwide-holdings",
+      "ceo": "Christopher J. Nassetta",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "air-products-and-chemicals",
+      "ceo": "Eduardo F. Menezes",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "jacobs-solutions",
+      "ceo": "Bob Pragada",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "vertex-pharmaceuticals",
+      "ceo": "Reshma Kewalramani",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "j-b-hunt-transport-services",
+      "ceo": "Shelley Simpson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "chipotle-mexican-grill",
+      "ceo": "Scott Boatwright",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "equitable-holdings",
+      "ceo": "Mark Pearson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "conagra-brands",
+      "ceo": "John Brase",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "burlington-stores",
+      "ceo": "Michael B. O\u2019Sullivan",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "caesars-entertainment",
+      "ceo": "Thomas R. Reeg",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "owens-corning",
+      "ceo": "Brian D. Chambers",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "keycorp",
+      "ceo": "Christopher M. Gorman",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "westlake",
+      "ceo": "Jean-Marc Gilson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "lululemon-athletica",
+      "ceo": "Heidi O\u2019Neill",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "quest-diagnostics",
+      "ceo": "James E. Davis",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "analog-devices",
+      "ceo": "Vincent T. Roche",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "andersons",
+      "ceo": "William E. Krueger",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "gold-com",
+      "ceo": "Gregory N. Roberts",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "toll-brothers",
+      "ceo": "Karl K. Mistry",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "international-flavors-and-fragrances",
+      "ceo": "J. Erik Fyrwald",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "jefferies-financial-group",
+      "ceo": "Richard B. Handler",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "autoliv",
+      "ceo": "Mikael Bratt",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "mohawk-industries",
+      "ceo": "Paul F. De Cock",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "delek-us-holdings",
+      "ceo": "Avigal Soreq",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "accendra-health",
+      "ceo": "Edward A. Pesicka",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "american-tower",
+      "ceo": "Steven O. Vondran",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "nvr",
+      "ceo": "Eugene J. Bredow",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "interactive-brokers-group",
+      "ceo": "Milan Galik",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "cintas",
+      "ceo": "Todd M. Schneider",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "vertiv-holdings",
+      "ceo": "Giordano Albertazzi",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "global-payments",
+      "ceo": "Cameron M. Bready",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "intuitive-surgical",
+      "ceo": "David J. Rosa",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ace-hardware",
+      "ceo": "John Venhuizen",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dana",
+      "ceo": "Byron Foster",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "biogen",
+      "ceo": "Christopher A. Viehbacher",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "news-corp",
+      "ceo": "Robert J. Thomson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "concentrix",
+      "ceo": "Christopher A. Caldwell",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "seaboard",
+      "ceo": "Robert L. Steer",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "icahn-enterprises",
+      "ceo": "Ted Papapostolou",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "regions-financial",
+      "ceo": "John M. Turner Jr.",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "thor-industries",
+      "ceo": "Robert W. Martin",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "celanese",
+      "ceo": "Scott A. Richardson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "qvc-group",
+      "ceo": "Mike George",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "zoetis",
+      "ceo": "Kristin C. Peck",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "centerpoint-energy",
+      "ceo": "Jason P. Wells",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "equinix",
+      "ceo": "Adaire Fox-Martin",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "apa",
+      "ceo": "John J. Christmann IV",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "old-republic-international",
+      "ceo": "Craig R. Smiddy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "comfort-systems-usa",
+      "ceo": "Brian E. Lane",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ppl",
+      "ceo": "Vincent Sorgi",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "xylem",
+      "ceo": "Matthew F. Pine",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "packaging-corp-of-america",
+      "ceo": "Mark W. Kowlzan",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "pvh",
+      "ceo": "Stefan Larsson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "transdigm-group",
+      "ceo": "Michael J. Lisman",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sprouts-farmers-market",
+      "ceo": "Nick Konat",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "prologis",
+      "ceo": "Daniel S. Letter",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "franklin-resources",
+      "ceo": "Jennifer M. Johnson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "abm-industries",
+      "ceo": "Scott B. Salmirs",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "nov",
+      "ceo": "Jose A. Bayardo",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "j-m-smucker",
+      "ceo": "Mark T. Smucker",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "securian-financial-group",
+      "ceo": "Christopher M. Hilger",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "eqt",
+      "ceo": "Toby Z. Rice",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "graphic-packaging-holding",
+      "ceo": "Robbert E. Rietbroek",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "advance-auto-parts",
+      "ceo": "Shane M. O'Kelly",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "optimum-communications",
+      "ceo": "Dennis Mathew",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "sirius-xm-holdings",
+      "ceo": "Anjali Sud",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "hertz-global-holdings",
+      "ceo": "W. Gil West",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "rockwell-automation",
+      "ceo": "Blake D. Moret",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "monster-beverage",
+      "ceo": "Hilton H. Schlosberg",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "howmet-aerospace",
+      "ceo": "John C. Plant",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "insight-enterprises",
+      "ceo": "Jack Azagury",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "zimmer-biomet-holdings",
+      "ceo": "Ivan Tornos",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "yum-brands",
+      "ceo": "Christopher Turner",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "fastenal",
+      "ceo": "Jeffery M. Watts",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "marvell-technology",
+      "ceo": "Matthew J. Murphy",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "american-financial-group",
+      "ceo": "Carl H. Lindner III and S. Craig Lindner",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "post-holdings",
+      "ceo": "Nicolas Catoggio",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "xpo",
+      "ceo": "Mario A. Harik",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "dover",
+      "ceo": "Richard J. Tobin",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "vulcan-materials",
+      "ceo": "Ronnie Pruitt",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "api-group",
+      "ceo": "Russell A. Becker",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "roper-technologies",
+      "ceo": "L. Neil Hunn",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "moody-s",
+      "ceo": "Robert S. Fauber",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "continental-resources",
+      "ceo": "Robert D. Lawler",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "ingersoll-rand",
+      "ceo": "Vicente Reynal",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "coterra-energy",
+      "ceo": "Clay M. Gaspar",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "primoris-services",
+      "ceo": "Koti Vadlamudi",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "somnigroup-international",
+      "ceo": "Scott L. Thompson",
+      "status": "Further sourcing required"
+    },
+    {
+      "company": "resideo-technologies",
+      "ceo": "Thomas A. Surran",
+      "status": "Further sourcing required"
+    }
+  ]
+}
