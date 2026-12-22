@@ -730,7 +730,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm",
     "filingYear": 2026,
     "ir": "https://investorvalero.com/home/default.aspx",
-    "logo": "/logos/valero-energy.png"
+    "logo": "/logos/valero-energy.png",
+    "photo": {
+      "url": "https://www.valero.com/about/executive-team",
+      "credit": "Valero Energy (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.valero.com/sites/default/files/styles/headshot_card_600x600/public/2019-12/exec_lane_riggs_2011_imagegallery_970x360.jpg.webp?itok=gmfd9LW6"
+    }
   },
   "dell-technologies": {
     "hq": "Round Rock, TX",
@@ -4935,7 +4941,13 @@
     "cik": 916365,
     "filing": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm",
     "filingYear": 2026,
-    "logo": "/logos/tractor-supply.png"
+    "logo": "/logos/tractor-supply.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=119353503",
+      "credit": "Medenenberg11 (cropped)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   },
   "whirlpool": {
     "hq": "Benton Harbor, MI",
@@ -7157,7 +7169,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm",
     "filingYear": 2026,
     "report": "https://newscorp.com/wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf",
-    "logo": "/logos/news-corp.png"
+    "logo": "/logos/news-corp.png",
+    "photo": {
+      "url": "https://commons.wikimedia.org/?curid=65754136",
+      "credit": "Department of Foreign Affairs and Trade (cropped)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
   },
   "concentrix": {
     "hq": "Newark, CA",

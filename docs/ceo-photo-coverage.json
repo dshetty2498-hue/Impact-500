@@ -1,7 +1,7 @@
 {
   "checkedDate": "2026-12-22",
   "total": 500,
-  "withPhotos": 208,
+  "withPhotos": 211,
   "remaining": [
     {
       "company": "cvs-health",
@@ -81,11 +81,6 @@
     {
       "company": "morgan-stanley",
       "ceo": "Edward N. Pick",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "valero-energy",
-      "ceo": "R. Lane Riggs",
       "status": "Further sourcing required"
     },
     {
@@ -809,11 +804,6 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "tractor-supply",
-      "ceo": "Harry A. Lawton III",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "fluor",
       "ceo": "James R. Breuer",
       "status": "Further sourcing required"
@@ -1206,11 +1196,6 @@
     {
       "company": "biogen",
       "ceo": "Christopher A. Viehbacher",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "news-corp",
-      "ceo": "Robert J. Thomson",
       "status": "Further sourcing required"
     },
     {

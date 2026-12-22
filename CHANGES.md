@@ -732,3 +732,11 @@ Added 12 portraits from official leadership pages and corporate press releases. 
 | Textron | Lisa M. Atherton | https://investor.textron.com/news-releases/news-details/2026/Lisa-Atherton-Textrons-Chief-Executive-Officer-Elected-as-Chairman-of-the-Board-of-Textron/default.aspx |
 | Estee Lauder | Stéphane de La Faverie | https://www.elcompanies.com/en/who-we-are/leadership/executive-leadership |
 | Builders FirstSource | Peter Jackson | https://www.bldr.com/who-we-are/leadership/peter-jackson |
+
+## Additional verified portraits
+
+Added Valero Energy from its official executive team page, plus reviewed Commons portraits for Tractor Supply and News Corp. Coverage: 211/500. Rejected a Phillips 66 candidate with an embedded video play overlay.
+
+- valero-energy: R. Lane Riggs — https://www.valero.com/about/executive-team — Official leadership photo · copyright retained; Valero Energy (cropped)
+- tractor-supply: Harry A. Lawton III — https://commons.wikimedia.org/?curid=119353503 — CC BY-SA 4.0; Medenenberg11 (cropped)
+- news-corp: Robert J. Thomson — https://commons.wikimedia.org/?curid=65754136 — CC BY 4.0; Department of Foreign Affairs and Trade (cropped)
