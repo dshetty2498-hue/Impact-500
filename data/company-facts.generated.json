@@ -5040,7 +5040,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526054643/bldr-20251231.htm",
     "filingYear": 2026,
     "ir": "https://investors.bldr.com/overview/default.aspx",
-    "logo": "/logos/builders-firstsource.png"
+    "logo": "/logos/builders-firstsource.png",
+    "photo": {
+      "url": "https://www.bldr.com/who-we-are/leadership/peter-jackson",
+      "credit": "Builders FirstSource (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://cdn.media.amplience.net/i/stock/BLDR_BFS_Leadership_Peter_Jackson_2025?maxW=730&fmt=auto"
+    }
   },
   "sonic-automotive": {
     "hq": "Charlotte, NC",
@@ -5150,7 +5156,13 @@
     "filingYear": 2026,
     "ir": "https://investor.textron.com/financial/annual-reports-proxy-materials/default.aspx",
     "report": "https://www.textron.com/assets/CR/2025/Textron_2025_Corporate_Responsibility_Report.pdf",
-    "logo": "/logos/textron.png"
+    "logo": "/logos/textron.png",
+    "photo": {
+      "url": "https://investor.textron.com/news-releases/news-details/2026/Lisa-Atherton-Textrons-Chief-Executive-Officer-Elected-as-Chairman-of-the-Board-of-Textron/default.aspx",
+      "credit": "Textron (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://mms.businesswire.com/media/20261207113587/en/2992113/4/Textron-Lisa_Atherton-0451_High_Resolution.jpg"
+    }
   },
   "expedia-group": {
     "hq": "Seattle, WA",
@@ -5347,7 +5359,13 @@
     "filingYear": 2026,
     "ir": "https://www.elcompanies.com/en/investors",
     "report": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
-    "logo": "/logos/estee-lauder.png"
+    "logo": "/logos/estee-lauder.png",
+    "photo": {
+      "url": "https://www.elcompanies.com/en/who-we-are/leadership/executive-leadership",
+      "credit": "Estee Lauder (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://media.elcompanies.com/images/e/estee-lauder-companies/global/who-we-are/executive-leadership/stephane-de-la-faverie-bio-image.jpg?h=768&iar=0&w=615"
+    }
   },
   "borgwarner": {
     "hq": "Auburn Hills, MI",
@@ -5417,7 +5435,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/15615/000001561526000020/mtz-20251231.htm",
     "filingYear": 2026,
     "report": "https://www.mastec.com/user_area/content_media/raw/MasTec-Sustainability-Report-2021-122021.pdf",
-    "logo": "/logos/mastec.png"
+    "logo": "/logos/mastec.png",
+    "photo": {
+      "url": "https://investors.mastec.com/",
+      "credit": "MasTec (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://investors.mastec.com/system/files-encrypted/nasdaq_kms/inline-images/DSC_4487_3.jpg"
+    }
   },
   "reliance": {
     "hq": "Phoenix, AZ",
@@ -5432,7 +5456,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/861884/000110465926020651/rs-20251231x10k.htm",
     "filingYear": 2026,
     "ir": "https://investor.reliance.com/",
-    "disclosures": "https://www.reliance.com/impact/governance/#document-library"
+    "disclosures": "https://www.reliance.com/impact/governance/#document-library",
+    "photo": {
+      "url": "https://www.reliance.com/about/leadership/",
+      "credit": "Reliance (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.reliance.com/wp-content/uploads/2026/11/KLewis_Portrait.webp"
+    }
   },
   "western-and-southern-financial-group": {
     "hq": "Cincinnati, OH",
@@ -5908,7 +5938,13 @@
     "filingYear": 2026,
     "ir": "https://www.chs.net/investor-relations/",
     "report": "https://www.chs.net/_assets/docs/2026-CHS-Sustainability-Report.pdf",
-    "logo": "/logos/community-health-systems.png"
+    "logo": "/logos/community-health-systems.png",
+    "photo": {
+      "url": "https://www.chs.net/company-overview/leadership/kevin-hammons",
+      "credit": "Community Health Systems (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.chs.net/_assets/img/company-overview/leadership/kevin-hammons.webp"
+    }
   },
   "huntington-bancshares": {
     "hq": "Columbus, OH",
@@ -6065,7 +6101,13 @@
     "filingYear": 2026,
     "ir": "https://norfolksouthern.investorroom.com/",
     "report": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/2024%20CTP_Full%20Report.pdf",
-    "logo": "/logos/norfolk-southern.png"
+    "logo": "/logos/norfolk-southern.png",
+    "photo": {
+      "url": "https://www.norfolksouthern.com/en/newsroom/leadership-biographies",
+      "credit": "Norfolk Southern (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://www.norfolksouthern.com/adobe/dynamicmedia/deliver/dm-aid--294986fd-5a7f-4159-a81b-706b35f893ae/mark-george-headshot-full.jpg?quality=85&preferwebp=true"
+    }
   },
   "public-service-enterprise-group": {
     "hq": "Newark, NJ",
@@ -6704,7 +6746,13 @@
     "filingYear": 2026,
     "ir": "https://investors.andersonsinc.com/home",
     "report": "https://andecdn.andersonsinc.com/andersonsinc-umbraco-production/media/g2snqmfa/2024-sustainability-report_the-andersons-0719.pdf",
-    "logo": "/logos/andersons.png"
+    "logo": "/logos/andersons.png",
+    "photo": {
+      "url": "https://www.andersonsinc.com/about-us/our-team/",
+      "credit": "Andersons (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://andecdn.andersonsinc.com/andersonsinc-umbraco-production/media/aothzpub/bill-krueger.jpg?rxy=0.5100250626566416,0.07984440131928189&width=1000&height=1440&v=1dd75ebc8cd1230&rxy=0.51,0.08"
+    }
   },
   "gold-com": {
     "hq": "Costa Mesa, CA",
@@ -6833,7 +6881,13 @@
     "filingYear": 2026,
     "ir": "https://ir.delekus.com/resources/investor-contacts/default.aspx",
     "report": "https://s204.q4cdn.com/601669363/files/doc_downloads/sustainability/reports/2023_Delek_Sustainability_Report.pdf",
-    "logo": "/logos/delek-us-holdings.png"
+    "logo": "/logos/delek-us-holdings.png",
+    "photo": {
+      "url": "https://delekus.com/about-us/executive-leadership/default.aspx",
+      "credit": "Delek US Holdings (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://s204.q4cdn.com/601669363/files/images/2026/Personlist/Avigal-Soreq.png"
+    }
   },
   "fidelity-national-information-fis": {
     "hq": "Jacksonville, FL",
@@ -7369,7 +7423,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000015/apa-20251231.htm",
     "filingYear": 2026,
     "disclosures": "https://apacorp.com/wp-content/uploads/2026/07/APA_2026-OurApproachtoSustainability_Final_062626.pdf",
-    "logo": "/logos/apa.png"
+    "logo": "/logos/apa.png",
+    "photo": {
+      "url": "https://apacorp.com/about/leadership/",
+      "credit": "APA (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://apacorp.com/wp-content/uploads/2025/07/Apache_Board_JohnChristmann_1200x1500_2024.jpg"
+    }
   },
   "old-republic-international": {
     "hq": "Chicago, IL",
@@ -7650,7 +7710,13 @@
     "filing": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm",
     "filingYear": 2026,
     "report": "https://assets.nov.com/NCP4N68N/at/pwhgmm67f67699zkfmmrkh7/2025_NOV_Sustainability_Report.pdf?v=20260421#view=FitH&zoom=page-width",
-    "logo": "/logos/nov.png"
+    "logo": "/logos/nov.png",
+    "photo": {
+      "url": "https://investors.nov.com/corporate-governance/management/",
+      "credit": "NOV (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://investors.nov.com/system/files-encrypted/styles/large/encrypt/nasdaq_kms/people/2025/04/03/11-59-24/JOSE_BAYARDO_3_resized.jpg?itok=brtZS8b9"
+    }
   },
   "j-m-smucker": {
     "hq": "Orrville, OH",
@@ -8258,7 +8324,13 @@
     "filingYear": 2026,
     "ir": "https://ir.moodys.com/events-and-presentations/Investor-Day-2022/default.aspx",
     "disclosures": "https://www.moodys.com/web/en/us/hosted-assets/sustainability/Sustainability-related-metric-summary.pdf",
-    "logo": "/logos/moody-s.png"
+    "logo": "/logos/moody-s.png",
+    "photo": {
+      "url": "https://ir.moodys.com/corporate-governance/executive-management/default.aspx",
+      "credit": "Moody’s (cropped)",
+      "license": "Official leadership photo · copyright retained",
+      "imageUrl": "https://s203.q4cdn.com/694693571/files/images/board/2026/Rob_Fauber_800x800.png"
+    }
   },
   "continental-resources": {
     "hq": "Oklahoma City, OK",

@@ -1,7 +1,7 @@
 {
   "checkedDate": "2026-12-22",
   "total": 500,
-  "withPhotos": 196,
+  "withPhotos": 208,
   "remaining": [
     {
       "company": "cvs-health",
@@ -824,11 +824,6 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "builders-firstsource",
-      "ceo": "Peter Jackson",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "sonic-automotive",
       "ceo": "David Bruton Smith",
       "status": "Further sourcing required"
@@ -851,11 +846,6 @@
     {
       "company": "echostar",
       "ceo": "Charles W. Ergen",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "textron",
-      "ceo": "Lisa M. Atherton",
       "status": "Further sourcing required"
     },
     {
@@ -894,23 +884,8 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "estee-lauder",
-      "ceo": "St\u00e9phane de La Faverie",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "northern-trust",
       "ceo": "Michael G. O'Grady",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "mastec",
-      "ceo": "Jos\u00e9 R. Mas",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "reliance",
-      "ceo": "Karla R. Lewis",
       "status": "Further sourcing required"
     },
     {
@@ -1024,11 +999,6 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "community-health-systems",
-      "ceo": "Kevin J. Hammons",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "huntington-bancshares",
       "ceo": "Stephen D. Steinour",
       "status": "Further sourcing required"
@@ -1046,11 +1016,6 @@
     {
       "company": "crown-holdings",
       "ceo": "Timothy J. Donahue",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "norfolk-southern",
-      "ceo": "Mark R. George",
       "status": "Further sourcing required"
     },
     {
@@ -1159,11 +1124,6 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "andersons",
-      "ceo": "William E. Krueger",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "gold-com",
       "ceo": "Gregory N. Roberts",
       "status": "Further sourcing required"
@@ -1191,11 +1151,6 @@
     {
       "company": "mohawk-industries",
       "ceo": "Paul F. De Cock",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "delek-us-holdings",
-      "ceo": "Avigal Soreq",
       "status": "Further sourcing required"
     },
     {
@@ -1309,11 +1264,6 @@
       "status": "Further sourcing required"
     },
     {
-      "company": "apa",
-      "ceo": "John J. Christmann IV",
-      "status": "Further sourcing required"
-    },
-    {
       "company": "old-republic-international",
       "ceo": "Craig R. Smiddy",
       "status": "Further sourcing required"
@@ -1366,11 +1316,6 @@
     {
       "company": "abm-industries",
       "ceo": "Scott B. Salmirs",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "nov",
-      "ceo": "Jose A. Bayardo",
       "status": "Further sourcing required"
     },
     {
@@ -1486,11 +1431,6 @@
     {
       "company": "roper-technologies",
       "ceo": "L. Neil Hunn",
-      "status": "Further sourcing required"
-    },
-    {
-      "company": "moody-s",
-      "ceo": "Robert S. Fauber",
       "status": "Further sourcing required"
     },
     {

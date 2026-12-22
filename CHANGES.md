@@ -713,3 +713,22 @@ Validation: npm run lint and npm run build passed. Two subsequent portrait-only 
 ## Portrait search throttling
 
 Added a reusable candidate search script in scripts/portraits/find.py. Replaced five concurrent workers and short retries with one worker, a three-second minimum request interval, persistent response caching, Retry-After support, and exponential cooldowns. Candidates require review before publication. This improves request handling without changing Wikimedia's external quotas. Python syntax compilation passed.
+
+## Official company portrait sources — December 22, 2026
+
+Added 12 portraits from official leadership pages and corporate press releases. Coverage: 208/500. Copyright remains with the companies; these are not labeled as Creative Commons images.
+
+| Company | CEO | Official source |
+|---|---|---|
+| Moody’s | Robert S. Fauber | https://ir.moodys.com/corporate-governance/executive-management/default.aspx |
+| APA | John J. Christmann IV | https://apacorp.com/about/leadership/ |
+| NOV | Jose A. Bayardo | https://investors.nov.com/corporate-governance/management/ |
+| Delek US Holdings | Avigal Soreq | https://delekus.com/about-us/executive-leadership/default.aspx |
+| Andersons | William E. Krueger | https://www.andersonsinc.com/about-us/our-team/ |
+| MasTec | José R. Mas | https://investors.mastec.com/ |
+| Norfolk Southern | Mark R. George | https://www.norfolksouthern.com/en/newsroom/leadership-biographies |
+| Community Health Systems | Kevin J. Hammons | https://www.chs.net/company-overview/leadership/kevin-hammons |
+| Reliance | Karla R. Lewis | https://www.reliance.com/about/leadership/ |
+| Textron | Lisa M. Atherton | https://investor.textron.com/news-releases/news-details/2026/Lisa-Atherton-Textrons-Chief-Executive-Officer-Elected-as-Chairman-of-the-Board-of-Textron/default.aspx |
+| Estee Lauder | Stéphane de La Faverie | https://www.elcompanies.com/en/who-we-are/leadership/executive-leadership |
+| Builders FirstSource | Peter Jackson | https://www.bldr.com/who-we-are/leadership/peter-jackson |
