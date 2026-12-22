@@ -15,6 +15,7 @@ import { CompanyLogo } from "@/components/impact/company-logo";
 import { rankCompanies } from "@/lib/scoring";
 import { companyRiskAnalysis } from "@/lib/company-intelligence";
 import { currentResearchCycle, researchCycles } from "@/data/research-cycles";
+import { PILLAR_PRESENTATION } from "@/lib/pillar-presentation";
 
 export function CompanyComparison() {
   const [selected, setSelected] = useState(["microsoft", "salesforce"]);
@@ -202,16 +203,17 @@ export function CompanyComparison() {
           <InteractiveBarChart
             title="Pillar comparison"
             description="Direct comparison across the four Impact500 pillars."
-            data={Object.keys(compared[0]?.pillars ?? {}).map((label) => ({
-              label,
+            data={compared.map((company) => ({
+              label: company.name,
               ...Object.fromEntries(
-                compared.map((company) => [
-                  company.name,
-                  company.pillars[label as keyof typeof company.pillars],
-                ]),
+                PILLAR_PRESENTATION.map((pillar) => [pillar.key, company.pillars[pillar.key]]),
               ),
             }))}
-            series={compared.map((company) => ({ key: company.name, label: company.name }))}
+            series={PILLAR_PRESENTATION.map((pillar) => ({
+              key: pillar.key,
+              label: pillar.label,
+              color: pillar.color,
+            }))}
           />
         </div>
         <div className="rounded-2xl border bg-panel p-6">

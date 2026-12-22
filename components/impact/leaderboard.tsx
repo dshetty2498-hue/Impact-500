@@ -1,12 +1,60 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
 import { median } from "@/lib/industry-data";
 import { CompanyTable } from "@/components/impact/company-table";
+import type { LeaderboardPillarSort } from "@/lib/pillar-presentation";
+import { PILLAR_PRESENTATION } from "@/lib/pillar-presentation";
+import { PillarAverages } from "@/components/impact/pillar-averages";
+import { average } from "@/lib/industry-data";
+import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import { SectionTitle } from "@/components/ui/primitives";
 import { currentResearchCycle, previousPublishedResearchCycle } from "@/data/research-cycles";
 import { companies } from "@/lib/data";
 
 export function Leaderboard() {
-  const average = companies.reduce((sum, company) => sum + company.score, 0) / companies.length;
+  const leaderboardAverage = average(companies.map((company) => company.score)) ?? 0;
   const industries = new Set(companies.map((company) => company.industry)).size;
+  const [sortRequest, setSortRequest] = useState<
+    { mode: LeaderboardPillarSort; revision: number } | undefined
+  >();
+  const pillarAverages = useMemo(
+    () =>
+      PILLAR_PRESENTATION.map((pillar) => {
+        const scores = companies
+          .map((company) => company.pillars[pillar.key])
+          .filter((score) => Number.isFinite(score));
+        const value = average(scores);
+        const leader = [...companies]
+          .filter((company) => Number.isFinite(company.pillars[pillar.key]))
+          .sort(
+            (a, b) => b.pillars[pillar.key] - a.pillars[pillar.key] || compareCompanyScores(a, b),
+          )[0];
+        return value === null || !leader
+          ? null
+          : {
+              ...pillar,
+              value,
+              difference: value - leaderboardAverage,
+              leader,
+              count: scores.length,
+            };
+      }).filter((item): item is NonNullable<typeof item> => item !== null),
+    [leaderboardAverage],
+  );
+
+  useEffect(() => {
+    if (!sortRequest) return;
+    requestAnimationFrame(() =>
+      document.getElementById("company-directory")?.scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+        block: "start",
+      }),
+    );
+  }, [sortRequest]);
+
+  const selectPillar = (mode: LeaderboardPillarSort) =>
+    setSortRequest((current) => ({ mode, revision: (current?.revision ?? 0) + 1 }));
 
   return (
     <section className="page-shell">
@@ -24,7 +72,7 @@ export function Leaderboard() {
         {[
           [companies.length.toLocaleString(), "Company profiles"],
           [industries, "Industries"],
-          [average.toFixed(1), "Leaderboard average"],
+          [leaderboardAverage.toFixed(1), "Leaderboard average"],
           [median(companies.map((c) => c.score))?.toFixed(1) ?? "Data unavailable", "Median score"],
         ].map(([value, label]) => (
           <div
@@ -38,6 +86,11 @@ export function Leaderboard() {
           </div>
         ))}
       </div>
+      <PillarAverages
+        items={pillarAverages}
+        cycleLabel={previousPublishedResearchCycle.dateLabel}
+        onSelect={selectPillar}
+      />
       <div id="company-directory" className="mt-12 scroll-mt-28">
         <div className="mb-6 grid gap-4 border-t pt-6 lg:grid-cols-[.7fr_1.3fr]">
           <div>
@@ -50,7 +103,7 @@ export function Leaderboard() {
             pillars. Select any row to open its full research profile.
           </p>
         </div>
-        <CompanyTable />
+        <CompanyTable sortRequest={sortRequest} />
       </div>
     </section>
   );

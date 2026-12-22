@@ -664,3 +664,13 @@ Content comparison covered the rendered article paragraphs, finding fields, sour
 The 14 downloadable research PDFs are generated from the production HTML using the same report print stylesheet. To regenerate, run a production build and serve it locally, then run `node scripts/render-research-pdfs.mjs` with `BROWSER_PATH` pointing to Chromium and `PUPPETEER_MODULE` pointing to puppeteer-core if installed outside the project. Set `REPORT_BASE_URL` for a server other than localhost:3000. PDFs are checked in so production readers can download them without running Chromium.
 
 Before/after screenshots for technology-outlook, ethics-governance and retail-workforce-signal are in `docs/redesign/`, at 390 and 1280 pixels. Responsive browser checks also covered 768 and 1600 pixels.
+
+## December 21, 2026 · Leaderboard pillar averages
+
+Added a four-card Pillar averages row below the leaderboard statistics. The four displayed means come from the same 500 published company records used by the leaderboard, with non-finite pillar values excluded by the shared `average` calculator. The caption reads the published-cycle date from the leaderboard cycle registry. Pillar leaders use their pillar scores and the shared deterministic company-score comparison as a tie-breaker.
+
+Computed values, rounded to one decimal, are Philanthropy & Community 75.1, Financial Responsibility 76.3, Environmental Responsibility 75.3, and Ethics & Corporate Conduct 74.8. Their displayed mean is 75.375, which rounds to the 75.4 leaderboard average. Unrounded pillar means are 75.072, 76.274, 75.264, and 74.770. The corresponding per-company score calculator yields an overall mean of 75.3676. Four individual stored overall scores differ slightly from a fresh equal-weight calculation of their rounded pillar scores, so the unrounded aggregate pillar and overall means differ by 0.0226 points. This remains within the requested 0.1 tolerance.
+
+The prompt’s reference values were Philanthropy 78.2, Financial Responsibility 76.1, Environmental Responsibility 71.8, and Ethics 63.7. Their arithmetic mean is 72.45, not 75.4. The panel shows the current dataset-derived means above. This provides both sets for review without substituting values that do not match the company records.
+
+Pillar cards use the existing pillar icons, responsive leaderboard grid, named sort modes, accessible meters, profile links for each pillar leader, and reduced-motion-aware progress fills. The company comparison pillar chart uses the same teal, green, gold, and coral accents.

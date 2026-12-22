@@ -4,7 +4,7 @@ import { ExecutiveAvatar, EvidenceBadge } from "@/components/impact/executive";
 import { companyCount } from "@/lib/counts";
 import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   ChevronLeft,
   ChevronRight,
@@ -18,12 +18,9 @@ import { GradeBadge } from "@/components/ui/primitives";
 import { CompanyLogo } from "@/components/impact/company-logo";
 import { gradingScale } from "@/lib/grading";
 import { rankCompanies } from "@/lib/scoring";
+import type { LeaderboardPillarSort } from "@/lib/pillar-presentation";
 
-const publishedRanks = new Map(
-  rankCompanies(companies).map(({ company, rank }) => [company.slug, rank]),
-);
-
-type SortMode =
+export type SortMode =
   | "score-desc"
   | "score-asc"
   | "alphabetical"
@@ -32,12 +29,19 @@ type SortMode =
   | "founded-newest"
   | "fortune"
   | "headquarters"
-  | "environmental"
-  | "financial"
-  | "ethics"
-  | "philanthropy";
+  | LeaderboardPillarSort;
 
-export function CompanyTable({ compact = false }: { compact?: boolean }) {
+const publishedRanks = new Map(
+  rankCompanies(companies).map(({ company, rank }) => [company.slug, rank]),
+);
+
+export function CompanyTable({
+  compact = false,
+  sortRequest,
+}: {
+  compact?: boolean;
+  sortRequest?: { mode: LeaderboardPillarSort; revision: number };
+}) {
   const [query, setQuery] = useState("");
   const [industry, setIndustry] = useState("All");
   const [grade, setGrade] = useState("All");
@@ -55,6 +59,11 @@ export function CompanyTable({ compact = false }: { compact?: boolean }) {
     financial: 0,
   });
   const [sort, setSort] = useState<SortMode>("score-desc");
+  useEffect(() => {
+    if (!sortRequest) return;
+    setSort(sortRequest.mode);
+    setPage(1);
+  }, [sortRequest]);
   const [fortuneBand, setFortuneBand] = useState("All");
   const [advanced, setAdvanced] = useState(false);
   const [page, setPage] = useState(1);
