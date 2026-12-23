@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 const sections = [
   ["overview", "Overview"],
   ["pillars", "Pillars"],
-  ["risks", "Evidence"],
+  ["evidence", "Evidence"],
   ["peers", "Peers"],
   ["performance", "History"],
   ["leadership", "Leadership"],
@@ -35,6 +35,24 @@ export function ProfileSectionNav() {
             key={id}
             href={`#${id}`}
             aria-current={active === id ? "location" : undefined}
+            onKeyDown={(event) => {
+              const links = Array.from(event.currentTarget.parentElement!.querySelectorAll("a"));
+              const index = links.indexOf(event.currentTarget);
+              const next =
+                event.key === "ArrowRight"
+                  ? links[(index + 1) % links.length]
+                  : event.key === "ArrowLeft"
+                    ? links[(index + links.length - 1) % links.length]
+                    : event.key === "Home"
+                      ? links[0]
+                      : event.key === "End"
+                        ? links.at(-1)
+                        : null;
+              if (next) {
+                event.preventDefault();
+                next.focus();
+              }
+            }}
             className={`focus-ring rounded-full px-4 py-2 text-sm transition ${active === id ? "bg-cyan/10 text-cyan" : "text-zinc-400 hover:text-white"}`}
           >
             {label}

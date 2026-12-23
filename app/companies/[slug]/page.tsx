@@ -1,3 +1,4 @@
+import { ProfileEvidence } from "@/components/impact/profile-evidence";
 import { PILLAR_PRESENTATION } from "@/lib/pillar-presentation";
 import { ProfileSectionNav } from "@/components/impact/profile-section-nav";
 import { ProfilePeerTable } from "@/components/impact/profile-peer-table";
@@ -526,13 +527,13 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         <article className="rounded-2xl border p-6">
           <h2 className="font-semibold">Strengths</h2>
           <p className="mt-3 text-sm leading-6 text-zinc-400">
-            Clear targets, consistently disclosed performance, and accountable executive ownership.
+            {company.strengths.filter(Boolean).slice(0, 2).join(" ")}
           </p>
         </article>
         <article className="rounded-2xl border p-6">
           <h2 className="font-semibold">Watch areas</h2>
           <p className="mt-3 text-sm leading-6 text-zinc-400">
-            Continued reporting depth and independent validation remain material to future scores.
+            {company.weaknesses.filter(Boolean).slice(0, 2).join(" ")}
           </p>
         </article>
       </div>
@@ -659,6 +660,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           )}
         </div>
       </section>
+      <ProfileEvidence company={company} />
       <CompanyRiskAnalysis
         companyName={company.name}
         profile={riskAnalysis.profile}
@@ -749,7 +751,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
       >
         <div>
           <p className="text-xs uppercase tracking-[.18em] text-cyan">Source citations</p>
-          <h2 className="display mt-3 text-4xl">Evidence reviewed.</h2>
+          <h2 className="display mt-3 text-4xl">Research sources.</h2>
           <ol className="mt-7 divide-y overflow-hidden rounded-2xl border bg-panel">
             {[
               ...details.sources,

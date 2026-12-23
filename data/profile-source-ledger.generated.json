@@ -1,0 +1,4252 @@
+{
+  "universal-health-services": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/352915/000119312526071676/uhs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2cae43334b2ad1eaf21f1ed2da8a13915f0fc589ca714b0d01a312afb2889a42"
+    }
+  ],
+  "uber-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d742b1f2f7448a1dd293107df54e8ca62b2ebef1852c9e19abbbbea2d15813ee"
+    }
+  ],
+  "jacobs-solutions": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1ba50ac4820c49fb50dd69e640903905a0f26c586e7b774e0d959307c44908b2"
+    }
+  ],
+  "resideo-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1740332/000174033226000005/rezi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "519e412681ba6976ee2968e40c65f966032c652c13e19f94c76a59342d658496"
+    }
+  ],
+  "corteva": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b50b5663f9ada069e029b6eeb1ecbf0d464a238b2dde612d2744dd4be358d750"
+    }
+  ],
+  "w-w-grainger": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d703d227b0dbd84ee826057b81d6e694714ad90cd67ddf9c9e06d0c3c63c8c7f"
+    }
+  ],
+  "omnicom-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/29989/000002998926000006/omc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c158502515050043cc0dd0ee3f379ba315fb2ead45322d387985924d77dba313"
+    }
+  ],
+  "travelers": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5439a629bfcaf5384c1a7229293b85f950ce7539b0f8d7e3da4eedd64d66b5ec"
+    }
+  ],
+  "metlife": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "718a270d2672de534eadbe8ec699e6c08599a6c9d4cd118f88b796ef994e00aa"
+    }
+  ],
+  "eog-resources": [
+    {
+      "url": "https://www.eogresources.com/sustainability/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "edd297f8a53fdff48d7993362f3bd9749d12f69c9b08787380b31aae67788374"
+    },
+    {
+      "url": "https://www.eogresources.com/sustainability/archives/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "2e7379f840ef4cd2879ddc444e7e0b19f22f9aac3fc4b8cebffd7a64559af754"
+    }
+  ],
+  "auto-owners-insurance": [],
+  "venture-global": [],
+  "unum-group": [],
+  "medline": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "db4bd5a58aab5a8772ddeed5632f521928f93b652d5145b6e26d8da02c234b17"
+    }
+  ],
+  "caci-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026054195/caci-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "21595cd19568fb3cea94e832e66888f8c8a0a2d624aefd2841fed5120da96d69"
+    }
+  ],
+  "eversource-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000162828026008461/es-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f75c676b25c50f7bdd62ea0d981b11ee42d7fd8810eda16aea12ec443ba2f59f"
+    }
+  ],
+  "international-paper": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d04930c766b718a84eca0fba22fcac476599d5a940036f29c338fe71515d2ee0"
+    }
+  ],
+  "xpo": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "54b1761a7e513f6923db7bbec856d9880185fda50c01012de79cb053bd0a35e9"
+    }
+  ],
+  "yum-china-holdings": [
+    {
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040802396.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "469577dc4ccd5552a2f21bcfd2134f63b08dbbb2f69eea99d99f991ce340da16"
+    }
+  ],
+  "applied-materials": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "56695fa7a41f007d8f15dc3a176190a12f32a4943c9fabaee279cf28003e7d14"
+    }
+  ],
+  "morgan-stanley": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "817a7a69ca89b6beea95addb47e72b812355ef592671c302d05a54b2c7a73f40"
+    }
+  ],
+  "alaska-air-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "14ae9001dc02332aef40898953a27e7f347c67fd5924ecf424153563f84c428e"
+    }
+  ],
+  "lithia-motors": [
+    {
+      "url": "https://cdn.prod.website-files.com/62b89df648d4ea56f4609410/69e924e2084983395429a9bf_1d644fceeb6050d35389fcbbc85a8848_WF80565_LITLGL_2025CSR_cmprsd.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "42d3724c6b7d9b01a86eb9c6b2ea48b6fb19f93969c121fab54e0d771131a667"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1023128/000102312826000015/lad-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "811e3f222bc542dd23a3ab3c5d7073a237ef61213b0bb03c7be8e96b8ffb9717"
+    }
+  ],
+  "air-products-and-chemicals": [],
+  "newmont": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "83ce48bdfbb1255efe563f51a52f5c34d8f6c0a98003adde06516de93bc2053d"
+    }
+  ],
+  "usaa": [],
+  "verizon-communications": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "cd588a9026c080758b452409de61aa16f885494ffb21a5ea141a5e76ee7b126c"
+    }
+  ],
+  "icahn-enterprises": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926019821/tmb-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3a61f586a4a0d7878968b4872b7388b20bcc16cbf415d80002361090beee36f3"
+    }
+  ],
+  "equinix": [],
+  "delek-us-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "76e616108f184068ece3778d37ae5a25e913be47e3bc6ed14098d0c2c7d57250"
+    }
+  ],
+  "devon-energy": [
+    {
+      "url": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2026-Sustainability-Data-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b61e2779f6eba0af959c657361cffac5e5ae122e012d792f81879bf3b7e011a4"
+    }
+  ],
+  "henry-schein": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1000228/000100022826000013/hsic-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bab503cd559fa6655f7420fca7f188f7b3b89fff77c3eb87970897ca52075839"
+    }
+  ],
+  "wesco-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1f964ac4853744bd598d807fbfd0aedd7f3485e3c1d2f1c722fbb8bcfef52de4"
+    }
+  ],
+  "intercontinental-exchange": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000157194926000004/ice-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e24686e093c245784016c9358930784147ace1b77dc92db43c867d96a7ff10b6"
+    }
+  ],
+  "sanmina": [],
+  "tractor-supply": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7916839ea208ec43b0bbea52c7ec7b49788d0fb3464be057b1263281794eda44"
+    }
+  ],
+  "altria-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "91a6a5fd32dd4991a4996ddd997a2c8db69b76d3500031136686f17c50161902"
+    }
+  ],
+  "mosaic": [
+    {
+      "url": "https://mosaicco.com/Our-Responsibility",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "0e5aa27339f2e3836d57bffa2c39f040176220397528d52157410ac45580dcf1"
+    },
+    {
+      "url": "https://mosaicco.com/Sustainability-Reporting",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "169c675be66c41431106791e2cd844244e0bc1b53470cc59d6a50e0972d842a2"
+    }
+  ],
+  "masco": [
+    {
+      "url": "https://masco.com/wp-content/uploads/2026/11/Corporate_ESG_Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "046307600de3f5b9206ce29693bcce87784a25ca608fca9d8d05443e5c5ae387"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/62996/000006299626000005/mas-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "eda03211d3a6d8aa74bd86a8a00fb585e78fe844d29ab3af556ffcad12262235"
+    }
+  ],
+  "kroger": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "182bcf036e3aadb21e434543be19cf71c6ec8bc10b8880214e73b24b89de0c47"
+    }
+  ],
+  "avery-dennison": [
+    {
+      "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/csr-report-2026-publication.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "558ce6074bfef02175c8cfb6eff8fe92ec0daf3db6cfb7c838f269ca0787ef5c"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000015/avy-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fdbada6cecc389a4f1cac5ae63a67ad1bca7535ed97f04cc604861545ef021fe"
+    }
+  ],
+  "ingram-micro-holding": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1897762/000162828026013588/ingm-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "cdca9486fa039a8229da8c68d0e555d8a5fc33b4fef14837b6670aa00b7ec8f2"
+    }
+  ],
+  "baxter-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9301705f36902727fe9aa0c627c8381c4f1343ce7269d02ce5e1947802f980cc"
+    }
+  ],
+  "prologis": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526051453/pld-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8da414100a0b3015bcc3f5829424e41803815d1622eef2ff8af715dc14baefb1"
+    }
+  ],
+  "toll-brothers": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/tol-20261031.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2151d4f1f013c1a73b4cac7fb44783cf16ef48adac982d09dc33a7be3ee84fc2"
+    }
+  ],
+  "transdigm-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a76b9214a95b5654b95bc38c2104e5d900bb65ef84e175de1c511cfeebcd964c"
+    }
+  ],
+  "cms-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000004/cms-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4ef37f5810b53c23b0a1c81d861313b3b150a63c1b0bde58ee1a4210ea4adeda"
+    }
+  ],
+  "old-republic-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000008/ori-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7b90d7dce007de54c88079dfbaa24ce55b60ca37efbe1fdcd08fbf7487ea1c65"
+    }
+  ],
+  "charter-communications": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c1a86bb3c63bb872249561f0ca8aaa198610d8c70fbcd9795653b2adcf3778c2"
+    }
+  ],
+  "mgm-resorts-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789570/000078957026000018/mgm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d222b8b5006c58bc8129bbec8befdf0512d5836b9687acf8bc376bf593dd2002"
+    }
+  ],
+  "assurant": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9f41138e4f2e802171999c052b294ec54bf28c040bd52d822d2247571ff69b41"
+    }
+  ],
+  "centerpoint-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000008/cnp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b13b0d89f52761bfe76efb361b35d6584b1cdb9d95538a242f6da70b7d71c102"
+    }
+  ],
+  "booz-allen-hamilton-holding": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026037521/bah-20260331.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "243183d8d51e58ef0649ead5c7aaafc946c2c787fbd295f755cd92b727a9432a"
+    }
+  ],
+  "energy-transfer": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "76b7f4d29539b45658e11728a38fe1407f5d0bfbd339274ebf4ad38677a5ce9e"
+    }
+  ],
+  "occidental-petroleum": [
+    {
+      "url": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf?v=1792518263",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b22424a05ac6c67e80082eee87fb0fbd0e3db0e8b6783698035a127594c4dd31"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4b18f93a09b2896e1d912c0df3bea2e10c6fe1dbe73c315d51a7f1b9ccedd004"
+    }
+  ],
+  "community-health-systems": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526059509/cyh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "05265e8474e473d7507a298a96182f4a7c41f8bfe460440e206a4b55aeccb959"
+    }
+  ],
+  "nationwide": [],
+  "analog-devices": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a35a90d87f68fb14f622681d168088612a44fe4405381d3e5b72e04ed543d6dc"
+    }
+  ],
+  "micron-technology": [
+    {
+      "url": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1c83c78fddd10ba5a1dea0b9f62d9757689dc5bd2087ba79d2c194a9e42aa4e7"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a4d576c6e3bddd894aef38442c29fe91894453852949363ca40fe5e132eabdbc"
+    }
+  ],
+  "coterra-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/858470/000085847026000073/cog-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a09bde8a490beae5bedaae0fe0db47d79eabf5352154a31d451d70365ed741b8"
+    }
+  ],
+  "graphic-packaging-holding": [
+    {
+      "url": "https://www.graphicpkg.com/custom-content/uploads/2026/07/GraphicPackaging_2025_ImpactReport_Accessible.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "888f1ddd090984160dac61c28593ab7de1530ec465e8f0ff41c5b7dd23fac41e"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1408075/000140807526000009/gpk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5fe10e03933fa21a814a0736a0d4d7e240dec5e06ef34c40792045349e4a6c5e"
+    }
+  ],
+  "j-b-hunt-transport-services": [
+    {
+      "url": "https://www.jbhunt.com/content/dam/jbhunt/jbh/corporate-responsibility/documents/250107_Tariff_for_Specialized_Furniture_Transportation_and_Storage.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ad9fecb08bce82ce454e470d25d0569a1cf158c4064fc2391e0b326dbbf01516"
+    }
+  ],
+  "dover": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/dov-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "60a331e1f5f5394a82beca2fdbe68db1b628354656269084fae7f9fbdc4f079b"
+    }
+  ],
+  "ross-stores": [
+    {
+      "url": "https://corp.rossstores.com/wp-content/uploads/2026/12/Ross-2025-Corporate-Social-Responsibility-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1f7491b45f8faac4757197d32f16c8fbbb1120ced27422c614fd3912048ad1f0"
+    }
+  ],
+  "commercial-metals": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/22444/000002244426000065/cmc-20260831.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d99d5a4a78c028748dfe4b89688974d80089176ef5ede256e2585d322d9e4095"
+    }
+  ],
+  "ibm": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "21a0e13d34a79bdd62518802772628699076d407dc53eb21d4383f924fc23fe5"
+    }
+  ],
+  "consolidated-edison": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/000104786226000031/ed-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2ea04a66942e72e857334be0da6833229d0a1da131d2a09ba1f4eac77cb68607"
+    }
+  ],
+  "sonic-automotive": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1043509/000162828026010570/sah-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "df719e08a1e0750bd8482c629e911c767c346b432458e2427bfa5be6986ef74e"
+    }
+  ],
+  "freeport-mcmoran": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "35a141e6b6a1aad840d161c0cfecb0c1083f0463c32c20558be16a346f1fd69b"
+    }
+  ],
+  "corebridge-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953926000022/crbg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3b5bef243fb4f6a3b0e1c33074000936f597504a96847b2e454f0d84f4b8df01"
+    }
+  ],
+  "xcel-energy": [],
+  "jefferies-financial-group": [
+    {
+      "url": "https://www.jefferies.com/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "33396bc47794151f989d8bdd822b5205bda8e2ee2974c3e4de671c54b44ed4a9"
+    },
+    {
+      "url": "https://www.jefferies.com/about/sustainability-transition/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b155f76f3329f28756782feec61012a2374835d21678dfac88973891ded2db86"
+    }
+  ],
+  "markel-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000020/mkl-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "13a886400571628051f3da623edb7e98fa7cfd143a3bf59e9602f95b30c569d4"
+    }
+  ],
+  "vulcan-materials": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0f98a34626413cfc1147c0da29f4e45b9158a88affae723e2f3912ff0bb0e019"
+    }
+  ],
+  "new-york-life-insurance": [
+    {
+      "url": "https://www.newyorklife.com/assets/foundation/docs/pdfs/Corporate-Responsibility-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "03e6ca6814e0ebe1b1e15f6e54ad3cb4d3c177fbe4bb1876441ef3fba3a62ab5"
+    }
+  ],
+  "centene": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/cnc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "81282411681136002552246d978452c695d3531af15599af42b54e9f9f924a58"
+    }
+  ],
+  "world-kinect": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000015/wkc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "17d36ee5b96d85fd51c5333b09627b1c598473a4db96b0929063bf371cabaa23"
+    }
+  ],
+  "texas-instruments": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b008e7e13d492dc9acd6101c02ba8bff89f78f05ee5ab25dec5ff9564eeb0132"
+    }
+  ],
+  "live-nation-entertainment": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a99478be7c3bc2cd398fa653a319285f134345981bbfc521af0da4bfb1878d9a"
+    }
+  ],
+  "deere": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7e819a61a5613b257abc6df205f8974f4e502d1d8cd493bac144fda734403683"
+    }
+  ],
+  "american-express": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9570f104fe127dc97d31fad419fcdb053ff32add441b638e05a2b3f856b84142"
+    }
+  ],
+  "ball": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926017410/ball-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7a5735525265d8f91be794b9fb6a39cd7f7f4f2423705a6b9a5c064c82505d80"
+    }
+  ],
+  "united-rentals": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1067701/000106770126000007/uri-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "475b81c6e9a26cb58b16a239472c4d375e2e59f29badef7b60099cc6155208a7"
+    }
+  ],
+  "salesforce": [
+    {
+      "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf?bc=DB",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b786d205ee911a725c4b683e03464ab644506f824654ca56a8aaec38e415da7a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "822443228e9dd3a56a687f91720ffc2450e06b7083825775a91d6372e9b27a30"
+    }
+  ],
+  "ebay": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fe1f88e77ee72050cbcad5d68190418cdd273f080427b582b29830cfbc269b7e"
+    }
+  ],
+  "owens-corning": [
+    {
+      "url": "https://www.owenscorning.com/en/corporate/sustainability",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "acc1ccc6bff293d826f46e39cb1b5aaab4103010a9f9ac9b0c7c70b7b1f39788"
+    }
+  ],
+  "general-mills": [
+    {
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-its-imact-in-2026-global-responsibility-report",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "c80f707f0997211fc99c561fc78d444f77ea72ffba6eddc4c86374c7d442fbb4"
+    }
+  ],
+  "constellation-brands": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/16918/000001691826000011/stz-20260228.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "32b1ac40c6619d5b140841d4b8a308341a6f0f3b7c52307f7b2b4f75002aed99"
+    }
+  ],
+  "keurig-dr-pepper": [
+    {
+      "url": "https://www.keurigdrpepper.com/wp-content/uploads/2026/06/impact-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "42f218e1124a82219f66067b7c2e30ced5ff3b6be9ec1b726d4b6fc0179f744d"
+    }
+  ],
+  "regeneron-pharmaceuticals": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6c835a2f55c2fa0b190d3cd4913ad25b0ed36fe6cc5a103d03b9b7d141735a6d"
+    }
+  ],
+  "southern": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "556da635289565b62c5bcebe238047191fc7b730e7e688807eaa510b8aa5c191"
+    }
+  ],
+  "hartford-insurance-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000012/hig-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "88462d6c1df2af4a382c4f76f910be55a7056f2185d6a04212a239ee8c2fd838"
+    }
+  ],
+  "ally-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40729/000004072926000005/ally-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "186ff5b1ad764a9c01ff9626cebd5e82b8b019eb38ae2d03ab05749e419344ac"
+    }
+  ],
+  "super-micro-computer": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "98d6e0564e0da22fbd61c0cee42640e67b47c7ac50d2a2abbe42fc28d04bab07"
+    }
+  ],
+  "hershey": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a7570fd212e5b2110075cd22866f556b87881f055adccf0abb43fd2ebb34be79"
+    }
+  ],
+  "vistra": [
+    {
+      "url": "https://vistracorp.com/documents/sustainability/reporting-year/2025/Vistra-Corp-2026-CDP-Report-publish.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ab77273ea697713f8b11d08be0bb10fcbac715832cec6776e1ec2c965b30ea07"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5357e384f3df2f9a9e34f1ca1401a5a5e14276dbd261889811f10c8275507adb"
+    }
+  ],
+  "qvc-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000004/qvc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2676bbee4e922e618f2cbb1d0cba787644579ffb46579019e7bd529dc21f4646"
+    }
+  ],
+  "berkshire-hathaway": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "295d2f06e357e6d1f7765470f71af18ffe15d0639b5f101e33ed499fb6560fd1"
+    }
+  ],
+  "hf-sinclair": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000016/dino-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "13fc90aafcfa2631f64a3c047b7b1b37e52f5600e03a298c75dcda07768eb376"
+    }
+  ],
+  "aecom": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f9e9aff91ab717b813084c1cab599992162a942c97e18db16ec3e11b5e46f53a"
+    }
+  ],
+  "jabil": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "99267267323010f4ad1e2afbab605f7cef1de7ba8082927cfa032395afc96f20"
+    }
+  ],
+  "td-synnex": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026003598/snx-20251130.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "060b18b52bd40bca8111b590e5ebdc5f70f319f568af8da417c589de0158331d"
+    }
+  ],
+  "eli-lilly": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f877ba9114bf23e9d4814ee3ebdb5b7e5b9ba8425193f06f567678bc815b68f9"
+    }
+  ],
+  "dow": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178826000018/dow-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7a7b4b578346f0be4f0c5b5bf0d87de7640d3b50f3a49e7acbd21b3099c1ad94"
+    }
+  ],
+  "group-1-automotive": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000064/gpi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "952f54187199c9793b12a38330e9eb0bba190a8ba9bd999e2f5e983087b4ec29"
+    }
+  ],
+  "lear": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b7fcebbb31dfd1eacf634e170f0a0e9f642e07bd6d3f8a86128a2209148855d6"
+    }
+  ],
+  "steel-dynamics": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fbd6dd53cc8178af8345c81b4c2f8e457a7c84eb978152a87b9ad92aceb7c414"
+    }
+  ],
+  "leidos-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/ldos-20260102.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d102d283fee7540b708ee27f873d1ec43d87bb5297532e3009e82acbd8536f0a"
+    }
+  ],
+  "lpl-financial-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a947a803f499c7e7b91285dc85c0ab8c0b372cea499ae8c0920110fe427d49fe"
+    }
+  ],
+  "johnson-and-johnson": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0b1d97c259458302c5bb54b8bf53818ae795715899c4ac03a745d84e90a0e3c8"
+    }
+  ],
+  "humana": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000009/hum-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fcafb5d660d8797260d24bef08add3326fa4c8961a0e61bf14074aaa906190c4"
+    }
+  ],
+  "advanced-micro-devices": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4cddbecbcda6c23c4f8e04551333703b25164ee40fd979dd078154a04806c396"
+    }
+  ],
+  "arrow-electronics": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/7536/000110465926012765/arw-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "24528aa0edef19116fe8b3516c883f610cf36f984c4e023d5f922a55bb11842e"
+    }
+  ],
+  "insight-enterprises": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000007/nsit-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "712ea2421920bef6770e5aab87911b72632f002d583358083da0271447222c43"
+    }
+  ],
+  "republic-services": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000094/rsg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b974a3bed819f8a0ddffa5d1e069a5554e6c58930f054a612bfaea4ffe7457df"
+    }
+  ],
+  "american-tower": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000035/amt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "02af8498da936a28ea9943da6ea387cd62b7f57cf603dc94b8e6ee3c2aeb7e78"
+    }
+  ],
+  "charles-schwab": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/schw-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0006d35c6c09dc8dc6a1f5f117afffef54d85a96151c6b31bbd7d3352656074a"
+    }
+  ],
+  "molson-coors-beverage": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/24545/000002454526000006/tap-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "82e08648a34d07e96874d58c1b22ed5213e0da0f101b23333ab87739ac566029"
+    }
+  ],
+  "alphabet": [
+    {
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "696d32dd3c73f5e57b439da5bbbef8e4091835e9b5ded1bb9fd41c509a96fe84"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0bfc94a11d948e14535051f5e2943faec598e1b5226c7a85dab9ba7f2fd27232"
+    }
+  ],
+  "northern-trust": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000016/ntrs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3b9d62c196330d7507501d3386c68d31bfa91e25ec82ab68be925d3fc8efa710"
+    }
+  ],
+  "fedex": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "598d386eacc1933738fef3b8b3a7314bd62ff4a757d50a1e14ca16e2e7726aef"
+    }
+  ],
+  "macy-s": [
+    {
+      "url": "https://www.macysinc.com/purpose/mission-every-one/default.aspx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "d89939c10d7e2b7b9f10781e499080713f70a83f1e12527def2b8f0d6189322e"
+    },
+    {
+      "url": "https://www.macysinc.com/purpose/sustainability/default.aspx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "520fa32344665a0be2fefaa479e37148f816185d94131820b32cacfc08979b74"
+    }
+  ],
+  "kinder-morgan": [
+    {
+      "url": "https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2025_Sustainability_Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "a009c0f8dcfa4c656339cdfaff49b68f7da65e52d54259ff5dd0409e995f5894"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fa4b406df8bd5aa1571d8ce2f92a046c43e633d47915f463e8a677336df53635"
+    }
+  ],
+  "chevron": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "780bc6ef6d1820f7ca2d65c147006134f692cac7224742db445782592010c502"
+    }
+  ],
+  "taylor-morrison-home": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1562476/000162828026009030/tmhc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e40ce801da4c058cce5acb87036fae2e4840c1d66df4f1c0ea771714eed88396"
+    }
+  ],
+  "aflac": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/afl-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "83d5616ac31f84acfc015470d41b88095e43cb947b8124c9ab315f63f5f3d0ed"
+    }
+  ],
+  "fidelity-national-information-fis": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "96958ebb0931f381b17bf892be27197cae4d6b9203634195d155791267afeb02"
+    }
+  ],
+  "estee-lauder": [
+    {
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1bd5a60fb96cd5ebc5215cce0cfea040fea782d0b6e2b232d8ffd8697298c044"
+    }
+  ],
+  "fannie-mae": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/fnm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a8b6cea5c11e2cb6a2d3617054e01f255009774af46739c65a3d9271e511df27"
+    }
+  ],
+  "api-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1796209/000162828026011620/apg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "61f4290954de5e804415ef1d8c4a6f4a86e6c10bc44edc80364647301ca5b903"
+    }
+  ],
+  "best-buy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000009/bby-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b3d47d20f730bc875b4524324c6d9c11e895fed7a08c1baeb37ab88e8ee1ffa9"
+    }
+  ],
+  "sonoco-products": [
+    {
+      "url": "https://www.sonoco.com/sites/default/files/images/PDFs/2025_CSR_SON_073026b.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e686a2d804dbea8013e646550eca3c8cfdda32f77b9f1a60a711d68c4c35a16e"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91767/000009176726000008/son-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "67f54b1587c62d6686ff6133d1eef14ab8b1e5e56fbee3fe45783ddd6bcc69be"
+    }
+  ],
+  "campbell-s": [
+    {
+      "url": "https://www.thecampbellscompany.com/wp-content/uploads/2025/06/The-Campbells-Company-2025-Corporate-Responsibility-Data-Update-vupdate.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "541b81054261963501c134bd447f38ff08ed2bc21b2ce7a71f9e92c9b9c31c17"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4adc6d3064b46717f8235eefc5a90f963be8d0af0c77b8ecc21a23a08855c2e6"
+    }
+  ],
+  "hormel-foods": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4a37832f1eb0a053659c6b6aced9b4f22e208f341ed4098975ed4ecf8b185955"
+    }
+  ],
+  "lowe-s": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "11293d86fd8c274af0c90066a4672288a53dd01efea159e482dad3002973cf14"
+    }
+  ],
+  "penske-automotive-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026012830/pag-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fa0f029d5999278b93caf3b2fe68aee85392a77c3f05a70741c2892a64f6e6a3"
+    }
+  ],
+  "celanese": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1306830/000130683026000031/ce-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "212f6f236d7b2b982485e115940685af493b91d2396ea37beccadcf514b966a2"
+    }
+  ],
+  "ryder-system": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000007/r-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fd9ca904c09da33a7fbdd62873b240024cb0bdddc7ee5a7aad3946d15294f437"
+    }
+  ],
+  "franklin-resources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/38777/000003877726000289/ben-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b0dde36a37d49145142a6488666581283064e8944b48ba196bc2ef90e44578cb"
+    }
+  ],
+  "airbnb": [],
+  "cdw": [],
+  "arista-networks": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5544f0602d4765efcacc72eac06abc79bd3853b240ed2183ae89f9caa31cc179"
+    }
+  ],
+  "international-flavors-and-fragrances": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/51253/000005125326000006/iff-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "71d34ff7c8ef7e20bc9cea184f5068d692acdd698bc02fce4db6c9a83b7f3bd0"
+    }
+  ],
+  "nextera-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1806e1d9ab57b14db93972ddc43b0f3c4a0e35ce6a256b060b778f7e3333ecb9"
+    }
+  ],
+  "sempra": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000010/sre-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "32b7d91a4da11712967b4da5bd4af55b8542a9cd559aa22d407e4b565d179b45"
+    }
+  ],
+  "walmart": [
+    {
+      "url": "https://corporate.walmart.com/purpose/esgreport",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "cd36456a9cb451ed91246371056b697e95aa3c22f889caea83c69a2ee7783326"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "52f0f42309ba6375e3731b0c2716d276b06d7fed4213fbe057b68b307ace6213"
+    }
+  ],
+  "costco-wholesale": [
+    {
+      "url": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:6df027a5-f17a-463d-83d7-221313ee3a8d/original/as/costco-sustainability-report-2025.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "863dc746e3b3e36eda04c1b437309276e9264bbc0f329966159ae34461e48228"
+    }
+  ],
+  "dupont": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000013/dd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "aa45a7d98b1f72c7f58a553329968ee858859bb79d5c37330d644863752a8ec2"
+    }
+  ],
+  "abbott-laboratories": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "43b0d20c7c563661e2beec064c3600e60d213cd171548ce06d63a7347b1d1255"
+    }
+  ],
+  "csx": [
+    {
+      "url": "https://csx.com/safety-responsibility",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "37b1c61ef33357875cc8a16a3efd90732f48b2a47e8a9ad49dff3f1fa4e8928c"
+    },
+    {
+      "url": "https://csx.com/safety-responsibility/safety-at-csx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "99d821e24fc8b6a6dc6cc9323adbaffb1fa9ea75a1ab7ebb96db99a82bd68616"
+    }
+  ],
+  "carrier-global": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000008/carr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "18854440942705edf4541545ef8e406b82a1a28087f0e83ae73692ddfeb6faa0"
+    }
+  ],
+  "archer-daniels-midland": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000011/adm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3e441fb119ab655ab3c9f91ca49e59e3a4313d96506936aff73d2e4d709e7743"
+    }
+  ],
+  "fiserv": [
+    {
+      "url": "https://www.fiserv.com/en/about-fiserv/corporate-social-responsibility.html",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e465a6953338c345f80f46b3f7993d705797e4479b64b6ced9df5d2d72b019f3"
+    }
+  ],
+  "oracle": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bfd2427062bd2652abbb1f3a7e1f3b6ec6a2c8e9ccd6e3567de54fe65c84a150"
+    }
+  ],
+  "echostar": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d95f2685228439192009e29584e6def2dc2a71a27e76c6fda7dce9309791f571"
+    }
+  ],
+  "colgate-palmolive": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/cl-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9f784ffa93febabcb0455872a7b9e032bc993de55be57b77937c9388efc6ee54"
+    }
+  ],
+  "ecolab": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5e4623aa40af87a7b543c0d8c3d9232917f0ed2f0b9743559d3faca345ddc5ec"
+    }
+  ],
+  "microsoft": [
+    {
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "a341279839a160bda4d081dd6a25b8daca67b090f88f8e783ac9d4d93b4f8844"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "866b554075195a1fc24e0ecc8202eda839e340d800726d21e2ccb41092e48fa8"
+    }
+  ],
+  "guardian-life-ins-co-of-america": [
+    {
+      "url": "https://www.guardianlife.com/social-responsibility",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "d82e384a4b82cef3249bab48d8b86aaf75da81e585d807fc28705917901c0d55"
+    }
+  ],
+  "eqt": [
+    {
+      "url": "https://cdn.prod.website-files.com/6751b0d7add5edb1f0141aef/6b203a3005bcf953050b7e8f_2025%20Sustainability%20Report(1).pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "59dbe6dee91e9acf061c0a158e4bbea8d049551256d804aab64a663f933c512b"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e0bdac51b4b4ae62c5c7f08537866ef481ffbb116acdc182aa251db2806af2ad"
+    }
+  ],
+  "avnet": [],
+  "s-and-p-global": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2f0b7038c715486e81efeba40c60afd20e53f723c725a479310e41a07ec802d4"
+    }
+  ],
+  "continental-resources": [],
+  "automatic-data-processing": [
+    {
+      "url": "https://investors.adp.com/csr/our-csr-report/default.aspx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e5a223ebe6fc62ffacdc48146a4264d36248b44c6784439afded9731c75f2a57"
+    }
+  ],
+  "mcdonald-s": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "38930e2aa07071b6fa4312bd28da072685bc904bdc76dc615c924b4b16e96526"
+    }
+  ],
+  "raymond-james-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000086/rjf-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0b68fd13677f518e63375a62d9f4f548a24e2c56833340fe66e42a9ec6f09b97"
+    }
+  ],
+  "caesars-entertainment": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089526000011/czr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fcf57c95a7732ac38705b66ac198894aae5155f0c5f8284bd82a87b0f0ba6d83"
+    }
+  ],
+  "brightspring-health-services": [],
+  "post-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1530950/000153095026000101/post-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7bacb1d17435c39fc75936719af5ed13ebc47cfa4a90595c10736c5582803fc7"
+    }
+  ],
+  "westlake": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "edac7a8632196321cd8b3b19167803c101727428c8270d3615dd54d169954487"
+    }
+  ],
+  "apple": [
+    {
+      "url": "https://www.apple.com/mideast/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "294587a989beb1bd2c1688e0bf67d18c601b55dcf582343ca87e917dc2aec38a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d66ab4f8f1ad14004021b92f85ca81ccf760563b6363620737e67188ca77513a"
+    }
+  ],
+  "nvidia": [
+    {
+      "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "7a318d8a8f19a7ab07bed2f02437c8c9e408a61e629b0c91784cc1e6c9e4502a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "92da0d69d783ecff319d5889ceaedec8c7bb278beb9e190b78bd44282e287a26"
+    }
+  ],
+  "hewlett-packard-enterprise": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2772843ffa28c00ccb0075bca25c5e039f96348a80c98e86209e736f9d0ae00c"
+    }
+  ],
+  "m-and-t-bank": [
+    {
+      "url": "https://www.mtb.com/about-us/protecting-environment/sustainability-report#planet",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "a6938f02c3b4e1eb11bbe2d74def9150c2c99cbacdb7ed0cc11e81a963030c5c"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8019025a6e1a2e8c998c10920f4fcbc5d4418d6ff1a8de1bedb956406a2c2fe7"
+    }
+  ],
+  "cummins": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5b405beb9224a616036c115897635c82b07bfd616963077261ef5710b6b5713a"
+    }
+  ],
+  "quanta-services": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "984f9036067dde4614a0087b665bc5faa092bb250bb3a1570be6d5d248835e8b"
+    }
+  ],
+  "goodyear-tire-and-rubber": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9c418d638aee6061e6a0dfac79a1e42b37ec6604df2a3502920742442574e4be"
+    }
+  ],
+  "albertsons": [
+    {
+      "url": "https://s29.q4cdn.com/239956855/files/our_impact/sustainability_doc/albcdacsiv199540_aci_23_esg-report-1-2.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "7cc8d605116cebdab74d8a7912d72867d8833aafcc8adaaae2dd99985055d8b6"
+    }
+  ],
+  "ulta-beauty": [
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_d051642c4375c5c91572b2ff43015cb3/ulta/db/1975/17667/description/ULTA-008_2025_CRR_Report_PDF_6_ADA_04.22.26.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "60babfd015a9f14a9f7fe9f2225fcf4a192ad32fe2e4b0d7ba46be3efbbca639"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926035243/ulta-20260131x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3d4a55daecd3f49980de64d315a5a44941ecec9527770eb5ae468923caeb8efa"
+    }
+  ],
+  "howmet-aerospace": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d5ba1812e2246e00ef284026e1c283b3e92e2864f0c7133a1523e02786236a37"
+    }
+  ],
+  "edison-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "69d12339308cb12790ea7f61258a6f93af3f692f4ec36c76b8a5729c63c4c0dc"
+    }
+  ],
+  "general-motors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9b44bbc6c4cb327eda93d4707e9cce9c80fa4958f7368cbe683643c0a077ef4f"
+    }
+  ],
+  "marathon-petroleum": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "07951abe98064f0cc18f751a2dd521906f4f0068b886774e35b447488debbbdd"
+    }
+  ],
+  "public-service-enterprise-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312526077446/peg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7218209b39d27c9fd75e72cfc9feee2f54f72037c6530917e53ec62ff736d5a4"
+    }
+  ],
+  "mckesson": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5ac4a667aa5c820a874151a139e7b8067d7fed45b6dbe18218926c083808c9b2"
+    }
+  ],
+  "corning": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0fcce71fea3896602709140bef72a0b16fc86c2f830b81924df67ab032a712f1"
+    }
+  ],
+  "amgen": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e31bc4d4a70b6244a6b796f42e7e6362515e8e53d4164744bece7382e051ad48"
+    }
+  ],
+  "prudential-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "30f50a8a431b2e0cefca3f87bb58e41bfad7adabae27a05d3f88e6f4fad26a10"
+    }
+  ],
+  "carvana": [],
+  "united-natural-foods": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "cab337eafd293986a869c0a3011c3356c72a306e26d35756c53487987caae95e"
+    }
+  ],
+  "cleveland-cliffs": [
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_372d519d45d4296805520e0873025638/clevelandcliffs/files/pages/clevelandcliffs/db/1149/description/2026+Documents/CLF_SustainabilityReport_2025.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "8e48d54ac61bc81ee2da38aa76aee2a28726b6d39fc39331a3aa9120d77a5f6d"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000025/clf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d1e38b45e85ce568f7aca6ac2b33fdcb1bfd5ccf7573e9dbe3e728a07b27cde0"
+    }
+  ],
+  "cencora": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6a9c09a280d44a2f08461bc82fb58212e219d557670b85121caa830b98e21859"
+    }
+  ],
+  "servicenow": [],
+  "dana": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/26780/000143774926006076/dan20251231_10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "89a8ef3a10fcc61baa93d5a92f80a3f3bf0e7a2bc88ffadbbdd95f30be700858"
+    }
+  ],
+  "expand-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/895126/000089512626000011/exe-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "35550d3bc58ba6ed59b7a64b48c57b756b190b332b8fafea158cb720e7beea1e"
+    }
+  ],
+  "fifth-third-bancorp": [],
+  "parker-hannifin": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "afb08a0019aef6a45b899d7f1dd97fe06d330cdc188346c86e428c68828dfda2"
+    }
+  ],
+  "paccar": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/pcar-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1b4b84a5cd1fbd425c094d6d4e26d2761f428ef7e7ca9c640c6edda599881b2e"
+    }
+  ],
+  "dxc-technology": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1688568/000168856826000022/dxc-20260331.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "09cc76813cc0cacccf28b3446247f916b2e728a7d80d4e1384bc0b84dac91be8"
+    }
+  ],
+  "westinghouse-air-brake": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/943452/000162828026008067/wab-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8a038f421c5d7e86e5afc7bcfb695e51adf3b9224d6172688e875ccf46ec3b02"
+    }
+  ],
+  "biogen": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0cd2af72d6586c46cfac9c24d2d76d12897c3eeef1f3b281310ed288a07fcb96"
+    }
+  ],
+  "solventum": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1964738/000196473826000007/solv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1acf509c071faf64373e8e96f8c6d90233fe72eadf80b6709acf8284418a7cac"
+    }
+  ],
+  "fidelity-national-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000026/fnf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "01d11eab28a05c97187b8cb2bb86883af8e31702bb35e29898eeb9cb84500f97"
+    }
+  ],
+  "autozone": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f1ad53e96ec9aff8d71416b53bd175532d292dd193c09f201435761c7e667cb1"
+    }
+  ],
+  "o-reilly-automotive": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8df06e68ff7159fc0c50326cef881b59b3028e0f7ab66576e62dcebe8ea975a7"
+    }
+  ],
+  "stanley-black-and-decker": [
+    {
+      "url": "https://www.stanleyblackanddecker.com/sites/default/files/2026-08/2025_sbd_impact_report_1.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1195f210407871b834600c1308897a136046aa54c8f9446c7f73e591339fb803"
+    }
+  ],
+  "wec-energy-group": [
+    {
+      "url": "https://www.wecenergygroup.com/csr/index.htm",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ec7057833f2033bf5b2d1415c16bb89046b7ca9e5c209406978b9c296959fc11"
+    },
+    {
+      "url": "https://www.wecenergygroup.com/#tabs_hero3",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "7e19af002da942c23a32f36b662919217c6b0bb9d1bb8172bace067b66a2ee34"
+    }
+  ],
+  "agco": [
+    {
+      "url": "https://www.agcocorp.com/content/dam/public/agco-corp-v2/en/sustainability/sustainability-report-2024.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f45a63747c1a575ded8f0728eab4d9473220abf086a5ee8af609792132bb4238"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e0ca48e5412dd707d32d236c026904725bdc45237b8636c0882d596eff5f5b78"
+    }
+  ],
+  "core-and-main": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000031/cnm-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4131de97d384a8c1c336f984deffc787364494e295791839e09be56c6af70cf1"
+    }
+  ],
+  "waste-management": [
+    {
+      "url": "https://sustainability.wm.com/wp-content/uploads/WM_2026_Sustainability_Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f3b47f2e93b2906a6567e22fb6bb69d13fdfb8149b007be6db1fe09d984e79df"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7be47f06c633e79df54ece61396cc5924d9bf437c6736b21f39030790b66bff7"
+    }
+  ],
+  "warner-bros-discovery": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000020/wbd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9b9a1dbaaee700b0c2dbb68fc1798a60d727aeefb8a0a153348ce8e1dbb9f874"
+    }
+  ],
+  "state-farm-insurance": [
+    {
+      "url": "https://impact.statefarm.com/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "c75e2122aa0d5abf2ef1c34560aa24ec332a5a2551cf6ac6ec53b702b2d83b0f"
+    }
+  ],
+  "intuit": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d2a264ce53f2d1dc21ff6736ca8562adaf62fbf5d60bf9cc2667307c7dda96fc"
+    }
+  ],
+  "western-and-southern-financial-group": [
+    {
+      "url": "https://www.westernsouthern.com/about/corporate-responsibility",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e4584ef2d43a1d784fde2574d91e78d6fd05b852cdd5866f366e6bbf5c815a99"
+    }
+  ],
+  "w-r-berkley": [],
+  "mastec": [
+    {
+      "url": "https://www.mastec.com/user_area/content_media/raw/MasTec-Sustainability-Report-2021-122021.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "8e2b7487c8de3970d287a4fc19d5aa88f357e73e447335bda558f83dd966dfc0"
+    }
+  ],
+  "kyndryl-holdings": [
+    {
+      "url": "https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/kyndryl-foundation-annual-impact-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ab68375511bad10686a788d20fbf2da3d9bb5883cdeb084a699103dd15ccbbb8"
+    }
+  ],
+  "honeywell-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dceeead5acf91532d1f8a9668f36932d5d4d00b8a6e34045e9efd7ad64824515"
+    }
+  ],
+  "becton-dickinson": [
+    {
+      "url": "https://www.bd.com/en-in/about-bd/esg",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "44263094251c2000084991f87410b644b066ce75f5d3aa8f00d38bef34809951"
+    },
+    {
+      "url": "https://www.bd.com/en-in/about-bd/esg?activetab=3",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "6fe10b884e01286c8a73ef3049dae54fbba640f6631ae7b63e34b621ad0d4c84"
+    }
+  ],
+  "reliance": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/861884/000110465926020651/rs-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1bee7a0f397715b6f540abb6cadd14e6bfa803a2c49e1dcc71c68f8e25e92cd5"
+    }
+  ],
+  "ovintiv": [
+    {
+      "url": "https://www.ovintiv.com/wp-content/uploads/2026/05/sustainability-report-full.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "a85f63ffefe836b9d4ee54a85589128ea3a303d01ab90b51aaac066ad509c63b"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8a921b8e37efee297707b0d303617a9a644fe0b555a547eda99c23a5a0ba6eb8"
+    }
+  ],
+  "apollo-global-management": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f60ca9ebdd6df40845527cd43d3bfb72bc218a911682fc41c0e4916bce3c7e60"
+    }
+  ],
+  "graybar-electric": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/205402/000020540226000018/c402-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5e480f69e486d4b2f8d966106de546fe81314847fe4238c386e238508db21d9d"
+    }
+  ],
+  "delta-air-lines": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fc525e0f2be06b5f00f861516cd22fb63520b011f0ebe24a18e0a03bb87827af"
+    }
+  ],
+  "cincinnati-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a171bc9ca855fca8be1c634682b9c110e7440670211fd60f89a4a89a692e84aa"
+    }
+  ],
+  "u-s-bancorp": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b6d53936ba94cfde2ad9ab20c25361cfd49c1cef005868a53ddbcf94edf8d61f"
+    }
+  ],
+  "valero-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3e3a6015a4b8e70c9f9ee229a80c9b300686ff7b5547cc09cdea5b169604941d"
+    }
+  ],
+  "global-partners": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1323468/000110465926021381/glp-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "16838101b53841a96e6a4ce256a1e617b83a1d3b213d29d2b8227622fc31b2ff"
+    }
+  ],
+  "publix-super-markets": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/81061/000008106126000038/ck0000081061-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "75cbcf5e5326b440d05b155b90fb11874e3c6c01b06b8d840b408809ae6be640"
+    }
+  ],
+  "nov": [
+    {
+      "url": "https://assets.nov.com/NCP4N68N/at/pwhgmm67f67699zkfmmrkh7/2025_NOV_Sustainability_Report.pdf?v=20260421#view=FitH&zoom=page-width",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "4f1a0727ee7d0c7f7969c38cb60cff3b75e08b2c63243a59973805376c12ac89"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2dc6767840f0cd2f219cfb432ee0acbf574de018255b2726f8336d29a78f06f6"
+    }
+  ],
+  "davita": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1cdf488e9d0d2157419808f0a7fae326d41ef9b3c8e58d834bb40ff06277d4b5"
+    }
+  ],
+  "ameren": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1002910/000100291026000009/aee-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dfbf0b97db8594f4f4fc0f551d5c87a300db736274b3ec9074e5424916312882"
+    }
+  ],
+  "fastenal": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "01265a621a4bb16296cae1da21e77aae9f2752fb467272dea17e77c57937fd8e"
+    }
+  ],
+  "williams": [
+    {
+      "url": "https://www.williams.com/wp-content/uploads/sites/14/2026/07/Williams-2025-Sustainability-Report-Final-8-25-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b1d8b86f9dbe3f397777c29b812951d9864e47bddad4da8c9e601cb148a10a93"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "55a209c087f69581b8b1d72e7f44f51691386994cef5ceb647dbd22de1d0b8d0"
+    }
+  ],
+  "constellation-energy": [
+    {
+      "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2026-Sustainability-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "b19d668ab318095d10240f13e0c9552964d8f09775346c01c8c930458ba672bc"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c766b21b961a3c85d3297685febd8c7bcc15a92271546bb7f31ff5eca8677994"
+    }
+  ],
+  "aramark": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1584509/000158450926000160/cik0-20261002.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d6fa04d71d1f70743e0d3e21553ecdc33bb854c082e4d1ed85e82314caf009ca"
+    }
+  ],
+  "j-m-smucker": [
+    {
+      "url": "https://www.jmsmucker.com/assets/jmsmucker/news-stories/corporate-publications/2026-corporate-impact-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "2324c24469220ce75a3deb5fbb76dcf4c54aa5957f68ed16b2c6f91bb6b23c6b"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000050/sjm-20260430.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a1ff2cb0a4dfb740ba45123f605763dc6eeade5cda688d5b0595f6a72b9c7178"
+    }
+  ],
+  "netflix": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d62dbc7531e946bb8af22bc7099262d3c22ae51833862c7d9b28adadf51b11b6"
+    }
+  ],
+  "pfizer": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "91f354d3ef568e92889129f6f1c48c339429eb4ed9d0a351ff40533c1d3fb977"
+    }
+  ],
+  "synchrony": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/syf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3febb524fa3fb251c1e083b204db89d3650d73b145ce3575a2cd32c9b5055aff"
+    }
+  ],
+  "us-foods-holding": [
+    {
+      "url": "https://www.usfoods.com/content/dam/us-foods/platforms/www/pdf/US_Foods_2025_Corporate_Sustainability_Report.pdf#page=15",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "5640e4ad9e6689f68e64fb045e36c8908f0989de49905d6b1b44c32645c3a4cc"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591826000008/usfd-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "03b7504df75620a1eb34dddfa4940803ab0c8bf3566715605108b628856a86b7"
+    }
+  ],
+  "gilead-sciences": [
+    {
+      "url": "https://www.gilead.com/-/media/files/pdfs/company/annual-impact-reports/2025-impact-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "adf13873e6ccd7507640e6b7678025ccb21d54c23a9188a531d0147e0a6586a6"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d5623f45868c4ce66c91238bf99541fa717e50ccab794b7a085572e7191c1971"
+    }
+  ],
+  "nike": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "56d4fe28a6b4dc2eb58272cdda795a141be31aa5e5d003c311197a46eb2f5d99"
+    }
+  ],
+  "nucor": [
+    {
+      "url": "https://nucor.com/sustainability/#reports",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "5cab4d30636e9b2a7b57977fe8f65994a05f10c1d0f936820f33aa1f990db0ad"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "567a037186b588a8b1ced1711c6d88ea0d17b904b8f3a38d957dfbe1e0cf720c"
+    }
+  ],
+  "block": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ee3aad10fefbc3d50b409ab2e8a4af70aaef45e2570977ce82f608ef715db0c0"
+    }
+  ],
+  "securian-financial-group": [
+    {
+      "url": "https://www.securian.com/about-us/sustainability/strengthening-communities/securian-foundation.html",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "952277f25b43584d58f87c8d6ca97525e05061d9246ef4f07f7ac13942efe119"
+    }
+  ],
+  "jetblue-airways": [
+    {
+      "url": "https://www.jetblue.com/sustainability",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "eb5aa0001b7bd9ee421e6b826d9250e1fb56692a6a1bd8f5da0ae708d4ff15a0"
+    }
+  ],
+  "meta-platforms": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7268581c7fb2367f2ccdca12efe6495990029639079508d7f7e03d6b209f5b3a"
+    }
+  ],
+  "dollar-general": [
+    {
+      "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/documents/ServingOthersReportFY25_MasterFinaUpdated.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "9a3535682eef2fa8282cdbdbf61161b046236d552b9f1ffea6fda668b5077aa1"
+    }
+  ],
+  "manpowergroup": [
+    {
+      "url": "https://www.manpowergroup.com/-/media/project/manpowergroup/mpg-marketing/pdf/insights/2026/mpg_2026_sustainability_report.pdf?rev=b8cdf87c387b4fd7a07a49dda29676d9&hash=56BBD1FFA5DEA77D95BE80E601A1186C",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "09cdee235703f7b753bbcbe45d867452743c914896983bdf81377b9dc8b5942a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/871763/000119312526064113/man-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2179f862bb8a693486609418957fb334ca110133c776d6eafbefbeb51a5fe9bd"
+    }
+  ],
+  "northrop-grumman": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "095c19bc4ada71ace4ae8cc22dae571da601068217b1af31854400a27375f5f3"
+    }
+  ],
+  "borgwarner": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f35a5930c7b6cbdaf6e8c1cffe7c4d72312d64c5c34b2936b8d46657ab6e93a8"
+    }
+  ],
+  "lockheed-martin": [
+    {
+      "url": "https://sustainability.lockheedmartin.com/sustainability/content/Lockheed_Martin_2022_Sustainability_Performance_Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "55883f5a4f02d637aeb7100438c53308738840155ddc8e5a9d02c4985efae29a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3cb115f4aa1c621e6e53aa00425e3ac4d27a465ea4e0666fd5a9e943cc3f68df"
+    }
+  ],
+  "home-depot": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1c8c859fcd25f4bfff2d5274a62d5d2f355182acd57a31b315120ff34ee932f0"
+    }
+  ],
+  "capital-one-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "589cf6a69142a3ef5390860b6b5641d7b4b9f74d27a70ace031e03d301609f67"
+    }
+  ],
+  "targa-resources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/trgp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "00d92da42983bbd4f8f0645e12319a1878efb63dd4d15a68cd9ca63bf7087187"
+    }
+  ],
+  "western-digital": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "47b13145bbcf9ed55f3f69927ad4dfda1047743982d6a1263df0c602ab14476d"
+    }
+  ],
+  "philip-morris-international": [
+    {
+      "url": "https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-tnfd-report-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1a058983cf353feb2fd41b83d6f822a2d45fc707d8998f3008256690c285fecf"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "053a8e21b08409d0019a6fa33fbab2bc433d8ebbe7020b7d072a43e011bdd0c4"
+    }
+  ],
+  "loews": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000008/l-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ba879eca5f2933dfb0b3a349f7b16e743cf51a1f4709973131198f5cb6ec9c70"
+    }
+  ],
+  "pnc-financial-services-group": [
+    {
+      "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "d2292af7bd5c9484109bccd9752ab5646e2be2a4db8ec401cbea9d3678eb02d1"
+    }
+  ],
+  "kenvue": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1944048/000194404826000030/kvue-20251228.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6a91cf4207c0196cdeae1f7d717b82026b22ca3e294dc4e35451916cda4d4d89"
+    }
+  ],
+  "diamondback-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3409cb765565a1e10ab8182ae0424ebec95890ccae8862f46fb2ec4e132fac0f"
+    }
+  ],
+  "las-vegas-sands": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "47ed2b89e0fc0a17cb162f1614ea21e2db7f85aa79003dadaf4174ba55bd450f"
+    }
+  ],
+  "genuine-parts": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40987/000004098726000003/gpc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b16f3d4fff303aa68c9bee2f13563b8b1090fb9d48290d2acad9256d5013ed09"
+    }
+  ],
+  "amentum-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2011286/000162828026075740/amtm-20261002.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3cc837b2df1a2e90028d4a6496b768e6fcec6cf52830ba3680aec82a5e1be454"
+    }
+  ],
+  "iqvia-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1478242/000162828026008322/iqv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dd413cb141a4274824ae45c0ae9c23a754fd4bbfd350ea500c575e3c04ce4a0a"
+    }
+  ],
+  "bank-of-america": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e2a5f4c395abf4c375d8df8edb5263940a18689594e793ff4b2e6697c7e9fddf"
+    }
+  ],
+  "global-payments": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000008/gpn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "012eb3c232dd81f6ed0dd8feb42970a2f91cd7180065bfedec2ee2696a517c20"
+    }
+  ],
+  "exelon": [
+    {
+      "url": "https://www.exeloncorp.com/sustainability",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f153d24bf9420630003f6e6ff40ed41ed480cddbab337ef10f8ecf0e1f88f41a"
+    },
+    {
+      "url": "https://www.exeloncorp.com/sustainability/performance",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "9605d3c2a1b1e767605d5510d63101988a47199388b963f74c9718ad2d7f4748"
+    }
+  ],
+  "peter-kiewit-sons": [],
+  "ppl": [
+    {
+      "url": "https://www.pplweb.com/wp-content/uploads/2026/11/PPL-Corporation-2025-Sustainability-Report_NEW.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "0ef630f30d7ce897dff7eff2afd593ed6411b6dd7e4d6d84548c853aa4e766ad"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000008/ppl-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d5d5ae6d84a752b36efe92aab8a16691fe6653740c5517a9146aa0367a6f903d"
+    }
+  ],
+  "lumen-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ff1058a9a603c95ae7b50fe30aa3662705aaadac0ddae0bb1be529536a38c5da"
+    }
+  ],
+  "kimberly-clark": [],
+  "expeditors-intl-of-washington": [
+    {
+      "url": "https://www.expeditors.com/media/x3qfhcs4/expeditorssustainabilityreport2025.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f1dddd1f9edc348501bd172655e82ddc9e39ae807004ec54d18d3805385adfff"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526071569/expd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b4de8cb4dfd72dc1f30f30279adc0d050251c1c66a804034aaf72c797486f362"
+    }
+  ],
+  "northwestern-mutual": [
+    {
+      "url": "https://www.northwesternmutual.com/assets/pdf/sustainability/2025-sustainability-and-impact-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "51371cb55c6e0fa7c0f8629584bb77839618d6294209797b74254e5dacf9ea4b"
+    }
+  ],
+  "caterpillar": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b1dba23366dbaae81561959d09bcbbcbd570588baee50ee1de6bcacbe856e3d1"
+    }
+  ],
+  "sirius-xm-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/siri-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b7a3056e4821b22a95d65a628c235289c9b966ad021f6cab31bc911c84646b60"
+    }
+  ],
+  "oneok": [
+    {
+      "url": "https://edge.sitecorecloud.io/oneokinc1-oneok-prod-d654/media/Project/Sites/SUSTAINABILITY/Files/Report/ONEOK-Corporate-Sustainability-Report-2025-2026.pdf?sc_lang=en",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "6300d5063e1e0cf38e38097f3bee90bebd1c3eae5738d7bcb4dccf37e3392ffc"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5df18115748c3751a8287dbb82aca86d765e6f9fa45a9512a186b6ac22fcbb3f"
+    }
+  ],
+  "marsh-and-mclennan": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c9575dbf1716fdb5c9843ea7a4241c06b06dc3bbe79feb1ee894d7c33bf0acc2"
+    }
+  ],
+  "dick-s-sporting-goods": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f75742293b430a4abfacad5e8963f9655f94a1a119aeb0f0e2d545cabe383d2b"
+    }
+  ],
+  "avis-budget-group": [
+    {
+      "url": "https://www.avisbudgetgroup.com/content/dam/avisbudgetgroup/esg/reports-and-statements/Code-of-Conduct_rev2023_vF.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "d80e0cd806d80c2386e2029b8ffa7185a8596c0a245c2d4351f7b2f6f5f6e08e"
+    }
+  ],
+  "cbre-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1138118/000113811826000005/cbre-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f8263562295d951a29c6b2d5dbd1bbb90c6186bc4864fa84b78363e952512723"
+    }
+  ],
+  "wayfair": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1616707/000161670726000027/w-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a9ab078fbb4774250eb3f2ac39367a3586a4e3679f20b703cc4e310fb977cb21"
+    }
+  ],
+  "ge-aerospace": [
+    {
+      "url": "https://www.geaerospace.com/sites/default/files/2026-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "8fa7a786380c97dc34dba2ea2bb9748b984c603de3665c3e9196696ee272d16a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fa172fabf62a043d4a848e6e051536a3d829da6f500eb136b8e78bd0af98dc66"
+    }
+  ],
+  "intuitive-surgical": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b9f3996f0b3928c7e6d763a44dbe86cecbb87158182da84ddbc6b8ce3574d6e9"
+    }
+  ],
+  "stryker": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/syk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "875680ac30e9e2c9fb22dab402028660ae6f71155156aec4ca3060b7cb2852d3"
+    }
+  ],
+  "molina-healthcare": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f8cec0ccc0402498a7b75585a335aa8eb3fd75046f290b2d8456f5b7f4b555a3"
+    }
+  ],
+  "news-corp": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "eee46b97124ee8e601ebc213f0819d8e130068faefe0ea6f9e893a858dec9481"
+    }
+  ],
+  "ppg-industries": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000046/ppg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8fdee9e3d51626304a093a3b153d59fbb26569da0aa1e2318eabef0f9d5aff0b"
+    }
+  ],
+  "united-airlines-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d4d60c5b2a74b871b74a31064ce0f4666a73b128a00fa367175e4bfeb7b2f635"
+    }
+  ],
+  "xylem": [
+    {
+      "url": "https://www.xylem.com/en-us/about/watermark/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "754faab9def044cfea4ae187a1f3f623d52c49d2370f1db4ca53f1665f5cf13b"
+    },
+    {
+      "url": "https://www.xylem.com/en-us/about/sustainability/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "da95a4f80da9095557cf748ce53e019c758d833777cc87a14020e978ee251d5a"
+    }
+  ],
+  "keycorp": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3da3c77c4ed901ca36f10971a94a49219d4d6cd9c2c7a08804269fee0708ee1a"
+    }
+  ],
+  "comcast": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3c94a556204b873beb82d9bb09c63a1c9766897636473b4aefe2785914506254"
+    }
+  ],
+  "ameriprise-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/820027/000082002726000011/amp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "16b2c841b5f515124663ad1dcf1a9711bdd0a44944377bd72becbe0a715c2f7e"
+    }
+  ],
+  "roper-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/882835/000088283526000009/rop-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b1d8cf93d4df0d5f1e72b8ed6fef3c80b3306fd80955720c608f60a260646ab3"
+    }
+  ],
+  "doordash": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1352ea53fc881aea0188a52ec2cdae430511b5fa2fa43fd39b6c8a12ae2372a6"
+    }
+  ],
+  "tiaa": [],
+  "aig": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527226000023/aig-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4ecc2b7d17911f90e7e5d0ca50bd3e7d0c5c3c1efa9274261da2ff57bfd2a246"
+    }
+  ],
+  "merck": [
+    {
+      "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/08/PurposeforProgressMerckImpactReport2025-2026.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "834321533a9d16b04cf063ebb3c297c3239b96b84ce4234a765c7829e19342b3"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "442feca56a8c9b401d8a6944e8d62c95ce096dd5665b0ec5ab0f633a9fe8878b"
+    }
+  ],
+  "guidewell-mutual-holding": [
+    {
+      "url": "https://www.guidewell.com/news/impact-report",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "4da3aa7b793018003674d2f0d9d1a805f584f0f7f77216c70f35e6a966941991"
+    }
+  ],
+  "kohl-s": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/885639/000119312526115982/kss-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3f628871b5ddb8896c3b0cc15788dd25483e9e5119ac894e4ffaba2631e54c5d"
+    }
+  ],
+  "hertz-global-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785326000008/htz-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e3531455607ca7bb6a1d7c28ff7323dd2c7bc167703b47caac99de9316ee593f"
+    }
+  ],
+  "norfolk-southern": [
+    {
+      "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/2024%20CTP_Full%20Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "215ba51ddb99cd7270e37477bf4c6a65ed5fc5aca13791f2b7541464e281957d"
+    }
+  ],
+  "dominion-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9813045ae5742070456b358789309ad98d9031fefea58204e4950781df9b25c6"
+    }
+  ],
+  "murphy-usa": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1573516/000157351626000090/musa-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ffc2d721ed7ebfe8a8d303cf2134923858e10f9c76469d3eddf57ae1fd8e5a99"
+    }
+  ],
+  "zoetis": [
+    {
+      "url": "https://www.zoetis.com/our-company/corporate-sustainability/downloads/zoetis-2025-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "0e6448b020e5c565689a490848aab60e20346985ab0747f07272fbf5ca3a0c64"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000011/zts-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c31e2812e0837071f4b50184de45a2a1220faccdba7e1d49f123cc69ec774ce8"
+    }
+  ],
+  "concentrix": [
+    {
+      "url": "https://www.concentrix.com/en-gb/2025-sustainability-report/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "a790337ba3d20500262260ed40eb911d45c4810d5f7c246eb29c6e392a305137"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000027/cnxc-20251130.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9b5facc7c1ebbfd948d2f800d0ff0795affc6841b991937145b8d4b3455035db"
+    }
+  ],
+  "alcoa": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fee12eb1399430f70464cc59a744ded51a1bb65e1e040b4b50329320561fffa3"
+    }
+  ],
+  "exxon-mobil": [
+    {
+      "url": "https://corporate.exxonmobil.com/-/media/global/files/sustainability-report/2026/2026-acs-and-sr-executive-summary.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "28f5733cda48a329d761fa85d5f3e3304afe354ed935ee4eb20882308d06d758"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1aff457e4a076c83c957353eac039075d7fdd70368cf746ad89c1a65a4b1504d"
+    }
+  ],
+  "oshkosh": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/775158/000119312526054061/osk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7cfbfcb950af64da673ce53dfbd0e0854411c312b96dcad51b17dafdd9fb0bf9"
+    }
+  ],
+  "conocophillips": [
+    {
+      "url": "https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "0f48965648ecca2f8aed404eb212ae50d62c7f87cbbf4ecae19ebc3e8a3c6e07"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "410057cff40ec009c1719028c4004804d282c9bae921b9fe3b006e54d9b16d80"
+    }
+  ],
+  "monster-beverage": [],
+  "thor-industries": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000027/tho-20260731.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7cf01f9a69acdc83de324a3ee05b5491d3adb22cb285e587fa8ab57e7dc40b9b"
+    }
+  ],
+  "aes": [
+    {
+      "url": "https://www.aes.com/sustainability-impact",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "eaabc82bd010b0684dac6b2145a396872a6c3ef418e0912358c0faab132e0d0d"
+    },
+    {
+      "url": "https://www.aes.com/sustainability-impact/people-communities",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "51c9d60f994a3d99a25779aa2a9c36e1e13d0cf865218aa9db6e027e479f5b78"
+    }
+  ],
+  "carmax": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000021/kmx-20260228.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b7e0abbf7d1d18423f426124cb1c4bd52ecb80705a279904e481f76179a0fd22"
+    }
+  ],
+  "pvh": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000021/pvh-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f78ad9cb428933cebd69a1bcfe25f79852e5eef6db818a92474975e2c093cd61"
+    }
+  ],
+  "andersons": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000010/ande-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d35aecae2ead121a29b63166bfda428fd179205823d4bc6a7d8a37d95cdb271e"
+    }
+  ],
+  "general-dynamics": [
+    {
+      "url": "https://assets.ctfassets.net/cvtx8nff3lgl/5j0fuKyvL02Z5j3rJAeYI9/d13098ecf3f87be0d2c108d743022502/GD_2026_Sustainability_Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "17f30daff6bd32f0daa0c8a81ede4b0724b987a2a8eae07177a230716b618543"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0a280c4eb88997f478a754d3f6e5cae21b51a5ad8e7379ce6cf0c11dcc839b07"
+    }
+  ],
+  "seaboard": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/88121/000008812126000012/seb-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e98ab64bc11fcc1edc7d8fc3878b8140d3310131ae4b43ee3efeda48dc7d604d"
+    }
+  ],
+  "ge-vernova": [
+    {
+      "url": "https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2025.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "eca1d21baa435548c382f1e307334ebf6aca112f5ce9c20f46a8129662209084"
+    }
+  ],
+  "nvr": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616326000018/nvr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "99a6541a48444348d37e6f182254b71a96f76384dd485932262dbc1941099e5d"
+    }
+  ],
+  "amazon": [
+    {
+      "url": "https://sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2025-amazon-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f6aef75289d7ca61af1d74155ff5dbfd2c6c219f03373233926fef82fc879e83"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b217235a0b93989218837fe0135d50604e7621eddc332c60f51dc0f0e0b9bbdd"
+    }
+  ],
+  "lkq": [
+    {
+      "url": "https://lkqcorp.com/wp-content/uploads/2026/05/LKQ_2025_Sustainability_Report_Final.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ff5fbed4af239f8297c0e38ad9d79af89fd3ab64fb161c6cd7e5b89bccb3ed3e"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6622123427decebc2d09c1e3857978afda33d5c085a2786fbf84897bc69e2e78"
+    }
+  ],
+  "apa": [
+    {
+      "url": "https://apacorp.com/sustainability/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "3f94cb1d5471714604e1205021de0183ccf8bb379c3ca306d7cb4c1c15163742"
+    },
+    {
+      "url": "https://apacorp.com/sustainability/social/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "d711a156ddf9676c933c1f93bfdb12f25379eb4b7c2cb5f36f690163105e302a"
+    }
+  ],
+  "performance-food-group": [
+    {
+      "url": "https://files.uniform.global/p/OPOHFNqaTyOCPyaHz5PXPg/Y435qNP2RCOQbhb3lBImIQ-PFG_Sustainability-Report-2025_FINAL.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "35ea99b87ccc3b9b26d01d62bfa773959345b5a7f602b90e38bc865c4fe97839"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1618673/000119312526346886/pfgc-20260627.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7bab3e1121389c8fdbb505b8c0040f037f0a2dbceec37d1acbb415cb4facd39f"
+    }
+  ],
+  "jpmorgan-chase": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "828c4ee7756e9d969a42aa4a1b18f546d05414f81259ece4e43524de54b4812e"
+    }
+  ],
+  "gold-com": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6c1109ae4eb47bb737f93b43c4b7bb64bf295be73547b89a672ca72537ad7a28"
+    }
+  ],
+  "hca-healthcare": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0b4d318b82113408322c4877539012c4e7ee72087f1718a594950d271cab5eb9"
+    }
+  ],
+  "procter-and-gamble": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "167c7cbfa0411ce0358545b84f975cc180aeeecbddd7122609494c2f4d1cf869"
+    }
+  ],
+  "comfort-systems-usa": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fa425be4c70a843b13ae31760de4a9acb7ca0e66fae296ba4360807b4bbc9c32"
+    }
+  ],
+  "starbucks": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e5980568406b352b86be37cda04c4cc444d74a56122e58cf9d4acf6dbe2ef7d5"
+    }
+  ],
+  "arthur-j-gallagher": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8a997050f79dc3ff8efabfa72923fdbdc5a412ae353f0fa991aa7b525687a88c"
+    }
+  ],
+  "motorola-solutions": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/68505/000006850526000010/msi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e51acfe468381a8fcfe1c7b48efd102a8c42e4bb384a29d9fb41b1326b21c2ef"
+    }
+  ],
+  "state-street": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000124/stt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a3e74288bafa0910ddf9a915fcd7c4611c44d1c93dd6bc7fa4dbe830cefec863"
+    }
+  ],
+  "unitedhealth-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ef161d646394167d2086ce9033efd02db82a69a86eb3899d1397bdbf29c809fb"
+    }
+  ],
+  "liberty-mutual-insurance-group": [],
+  "blackrock": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d4e282fb4b29f2540e80c43cd6544eee5d0a38919057c7a17e565fe758f5213f"
+    }
+  ],
+  "boston-scientific": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7647f625ab2dec73a1c3d41f0d713c54977e946794cc7496ed36901f0a5cca15"
+    }
+  ],
+  "farmers-insurance-exchange": [],
+  "thrivent-financial": [],
+  "marvell-technology": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "eecd3c2dd74565b9192ba8518485b448ae293c3629e1aefc7553bb7ff3a21423"
+    }
+  ],
+  "chewy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dc8e04b8b537f76238c449765176efe96ae1a7444e04d64cd2997a9d382cd0a1"
+    }
+  ],
+  "darden-restaurants": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/dri-20260531.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3f9d8c62cff5554b6b441219def3b759b86c60cfb660f57034977080d5051e34"
+    }
+  ],
+  "walt-disney": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "62a0cac96d1c973ddb72f68091b915f72c2eae6a209409f54e38f15c86191cc7"
+    }
+  ],
+  "marriott-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "562c9c30687a177a58f4dab25d634b0dc180383d26e3676eabc5b022ce4dba83"
+    }
+  ],
+  "whirlpool": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4a20752947a13ed50a0adbc3749f77cf543058692932e4031b40980adf6d7af1"
+    }
+  ],
+  "rtx": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1a13a6344cbdea55df573a49327dbea23c36761ad81fb176e1bb1fdff5eaca8d"
+    }
+  ],
+  "conagra-brands": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "184aab40727d7dc5c9b0ccd9b50dc458764d78997e6e68f326f2d83db5608752"
+    }
+  ],
+  "textron": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/217346/000021734626000006/txt-20260103.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "da3fa9aac4db4fb02912ba7c4c049723822c2ae25bf3e8874b673e336f264b76"
+    }
+  ],
+  "builders-firstsource": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526054643/bldr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8beea70fa747090feff6112f474721caf8d395eb72ac2dfda2c8543ab7ec6519"
+    }
+  ],
+  "allstate": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/all-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "01c9a093cb6be5ea9744f5a4a40af77be07bf288d3c6857959f54a34c6490869"
+    }
+  ],
+  "abbvie": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "61093b61146225ab158a530e0ef3ce75bdcb3d256b48f0b41e70091a96635494"
+    }
+  ],
+  "cintas": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9531f2ead725646a6ea10c4ba76cbfd5216f0713c1565622739bf50e81e9e8a6"
+    }
+  ],
+  "danaher": [
+    {
+      "url": "https://filecache.investorroom.com/mr5ir_danaher/995/Danaher_2026_Sustainability_Report_FINAL.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1e300ec73d4b3a714258f85cc8b6b14f49687281341b7d9c558ce4240fe9e52c"
+    }
+  ],
+  "illinois-tool-works": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/itw-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3f77f1c75788bdb917bfb2aeee006fedbcc8138c3c6bf4a725a95c7ef412279c"
+    }
+  ],
+  "cisco-systems": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "619b489bf0cc0cccd84adb40e98fb138dd754a16cedac4643e5d283df9f7a2ad"
+    }
+  ],
+  "fm": [],
+  "phillips-66": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1fa28f93084696c665f60d2ba4ddb397ba69a839dc38924a073318ee7d51956d"
+    }
+  ],
+  "tesla": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f2672ba1f41a85023fc53b2b6f8cfaed677c99bcb452da63324939af748f9341"
+    }
+  ],
+  "workday": [
+    {
+      "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-global-impact-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "4b9a640f68143c80960c77c09e786cae7f5a1b74fb88d6cb74664af6b9c1ede2"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0b78623d406121b704c1f7ba70ded33175371878519f44b0713cb153b9926a25"
+    }
+  ],
+  "progressive": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000086/pgr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1782a76c582190c47bc113d87c8cfbf026181401b58241d14fa8d58ab7deafca"
+    }
+  ],
+  "mutual-of-omaha": [],
+  "moody-s": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026009136/mco-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9416a3570d55431e09e3243f7c8bf550303e5b738a69c7a4777fc656462436ca"
+    }
+  ],
+  "bank-of-new-york-bny": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "36f18efc1c9134d03b327e86a0437bb9d1e56a70e641ef8985df4718eb3a6ee1"
+    }
+  ],
+  "primoris-services": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1361538/000110465926018677/prim-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bd5a54d0d7e1fcddb5108ae37ddd199f69d33731d20a305841de06ecf54000ea"
+    }
+  ],
+  "wells-fargo": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ba324f3eaf1d1d2103e1ef3b27ccce36b2c2a70154072e5708a6fa720bd701b8"
+    }
+  ],
+  "asbury-automotive-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1144980/000114498026000051/abg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d408a0d7ce8c0a05a00ccc0f817fb89c2a2e11af19f8b989f9e7d4770c21127c"
+    }
+  ],
+  "gxo-logistics": [
+    {
+      "url": "https://gxo.com/wp-content/uploads/2026/08/2025-Impact-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "bb0df96c333c0b111b52f603e43d9ca0b8c428fd75c20aeffa342ab2c0d70f56"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1852244/000185224426000007/gxo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "25cfd72ca78cc59d1a8dd8602dbb5c59e84839f34c4b24cd495c77a230c2af00"
+    }
+  ],
+  "crown-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026012904/cck-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9f3b211161ac045418ddfca7ce5c646d5f6092479aa094dfe1fe5317a245c7bd"
+    }
+  ],
+  "vf": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000030/vfc-20260328.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0ddae05234ac603431baa94a6d8f5d235270a6886e2c51176e74e504ce894631"
+    }
+  ],
+  "otis-worldwide": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000011/otis-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "188fa328122dd3b6b697122d4d68571cf2d726ad6c9a8bf8bd06539ed9932ae1"
+    }
+  ],
+  "lululemon-athletica": [
+    {
+      "url": "https://corporate.lululemon.com/our-impact/reporting-and-governance/impact-governance#main-content-wrapper",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "dc24ed60c0750c2e3b833fc0bd6da233eb2ab99c77366bb170733619cc7e4c48"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "165cf33e7ca4fdd6cfd3adf473121f886a8baf58127b8e0cc2329fb8843c9482"
+    }
+  ],
+  "boeing": [
+    {
+      "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2026-boeing-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "55e0871de3a0e8fa58ee60ff60f6dff591a314888e27682aab26c558520222f8"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d93f36c01d46d0ccc6d1c25747208ff177cad8ae3d03347f98b11176d97e457b"
+    }
+  ],
+  "huntington-bancshares": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000015/hban-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "29f411516351839532dfce157a7a121a0592694e46c51b5612e0990d7737aea7"
+    }
+  ],
+  "tyson-foods": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000079/tsn-20261003.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e84dd95d9c1bec036b0c2a0d289e35c264ec2be75e4cebc890bffc23ad90b897"
+    }
+  ],
+  "d-r-horton": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000157/dhi-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7b58b5f6f5328970c17c3038b3ff299f161af33da13f683ff360263a309005b9"
+    }
+  ],
+  "lam-research": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2bc987d19ee26a95d92a4be32efc9d32d35aebfa02faf8b6e6c40985ab149d0e"
+    }
+  ],
+  "zimmer-biomet-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1136869/000119312526059853/zbh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "95ad0b93965d4aea688636a7770bdc0f6696c7b7d4bffed776f18129f335aa7d"
+    }
+  ],
+  "ferguson-enterprises": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164125000027/ferg-20250731.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3b8168145e2bb46ce263231034de256f776e03f9176655a1dde562713956446f"
+    }
+  ],
+  "autonation": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/350698/000162828026007800/an-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b4e88c0c9a87d259f7c6de65aba809f117ccf97d901e8a0edb5735c6658a3d3f"
+    }
+  ],
+  "nrg-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bf82695f56fb2230db72490e4d04d865fdfcb6f4425198149fb045d0283e105a"
+    }
+  ],
+  "eastman-chemical": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ed8df0660cd9bc3352b7e47001617691b81aebe40fe49e27d2ef3d3b7e5ccc71"
+    }
+  ],
+  "union-pacific": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5b3401030780b4f5462c89ff6d17905ba5fe68900cda465cad9e8fad0e32ce78"
+    }
+  ],
+  "dell-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e3cde02b9c26aa71e101b679619d93b98412d390fabf2b10baaed8e28b454cf9"
+    }
+  ],
+  "dollar-tree": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/dltr-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "9f544da94c8faa9036467e85905ea5e270aad34aad00da97678baef9c622dd13"
+    }
+  ],
+  "adobe": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "21e14562105993e4372d8eebfee3c4a0dc5d46a5f4323f842c4d13ca6a4f769e"
+    }
+  ],
+  "paramount-skydance": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000011/psky-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3474bc9dd24d35c8c6318f1c62c9076449094ee599a97282d1964d55358819c6"
+    }
+  ],
+  "citigroup": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7aa34e9c9787b4f2942353d3d2fb2933e5285363c25366ba89d275d55caecc2f"
+    }
+  ],
+  "jones-financial-edward-jones": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526105798/ck0000815917-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b231fb59a120cd817f14c937b6f9a24f2f1de0d5cf8a8c222561ed1536065c2f"
+    }
+  ],
+  "thermo-fisher-scientific": [
+    {
+      "url": "https://corporate.thermofisher.com/csr/csr-report/?overlay=Letter-from%20CEO",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "35a6617008f78f7b9032e1f02d263c802628c47b0666c1556f6ee9a24a7cc867"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "cab89ab4afd326007a77c6cc591eae7853fa3813f067182a85a52d69db6264b5"
+    }
+  ],
+  "kraft-heinz": [
+    {
+      "url": "https://www.kraftheinzcompany.com/sustainability/index.html",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "56f95f632f9a5552cc1b212404ed8d293d9c92f48b5b0c4879e588d60def9278"
+    }
+  ],
+  "mastercard": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "881837f529669412fa0020c45381cc4b696eec7c5ca03b59e6e56218d1adfcf5"
+    }
+  ],
+  "c-h-robinson-worldwide": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1043277/000104327726000009/chrw-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4eed3e8b7d21d65713c35329553a2185ffc241903ab60fb25cb4daa3a122e05f"
+    }
+  ],
+  "paypal-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0842775a16938a4daf76e8c737d6ab1b03b90e507a3c6d05e944500e0d7b4017"
+    }
+  ],
+  "at-and-t": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c6c40379dcff486a5556994b7aa8f47d2cd840f3d7f4b42f957c5c856118dc04"
+    }
+  ],
+  "booking-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a88c0dd32ff3528844bf01f73d62c426f83ba72e14b883a9dc9ebf6642e5d251"
+    }
+  ],
+  "first-citizens-bancshares": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/798941/000079894126000015/fcnca-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "84527ebf9225ec55ef0b30e59e001217eae4ea20419bc80d39bffc25fe57d463"
+    }
+  ],
+  "optimum-communications": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000013/optu-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "504b718e723ce43ecc252d1b59afa495919f95f380905fbf86c86d1034f25873"
+    }
+  ],
+  "fluor": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1124198/000112419826000007/flr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bde9f310d0acf044187dc948dbc75674daefc39fb1b3b23f76aec8b6c58d2e81"
+    }
+  ],
+  "cognizant-technology-solutions": [
+    {
+      "url": "https://www.cognizant.com/us/en/about-cognizant/responsible-ai",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "4e5fa9d5a8b8f3c55f8ffc74b17ee16f4d3fe912711507f44fe318e4f5dc1333"
+    },
+    {
+      "url": "https://www.cognizant.com/us/en/services/iot-solutions/sustainability-services",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e8be8756d1975f0619cf4881df65a601fe332e8e70c8fdc181e4ec465cbbaa3c"
+    }
+  ],
+  "huntington-ingalls-industries": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "daf3288f14636fc76e106dedd85e68699314481f30afbe3f0d774be5c94157bd"
+    }
+  ],
+  "packaging-corp-of-america": [
+    {
+      "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2025_Responsibility-Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "72a30aeb55960f3de98f8b8ec0fe6d0ccb8adf057a5711fe60429e76fb7509c9"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0f74b9f0fe8db0a257b9257ae4f242726ad286f5187062c35065b2977867c3cd"
+    }
+  ],
+  "yum-brands": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/yum-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ea756e23c8f36e98de1c5c7164268924aa2f7020d42694b5e88b51e2663b64c6"
+    }
+  ],
+  "ace-hardware": [],
+  "ford-motor": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fbc1b12d40d64747984c13f0bddd98fe1c36dea3aac3b89f3af3b94a001a96ee"
+    }
+  ],
+  "southwest-airlines": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "83e832dc48d08d64aba40cd08c020314459c7fe5c7de47c6367b1556cb99be80"
+    }
+  ],
+  "halliburton": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000015/hal-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "38454b2d0ca65c17a02c0e7ca16c00d84435765afca8a79367f58952d17f3f92"
+    }
+  ],
+  "amphenol": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1cf6a12c8e39ff9c18540fed0f0644e2db4493330e0ffc4b35f702d14775d67c"
+    }
+  ],
+  "accendra-health": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/75252/000110465926018169/omi-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "935cd4e81fa5ae5c9d64efa948adf9757c2837e0944752330b0e3d7559b11bbc"
+    }
+  ],
+  "kkr": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0a441ea83987a12bccf5892b5e5d9981da04619e1e2eb7f6b7ca36a0148429b6"
+    }
+  ],
+  "plains-gp-holdings": [
+    {
+      "url": "https://cms.plains.com/wp-content/uploads/2026/09/2025-plains-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "804ce0b712f3d00fdc3c950a718b2b9bc666aee1a4b6695415ddb1854d906c6a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/pagp-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "5d0602ac6870d19e954b79bb0eadbfa4e15ae23598e0900c6c54f4e0ae20f94c"
+    }
+  ],
+  "nasdaq": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "60679e3a1276c93373af8be86aa7d3525cc8dc4a3041df6eb73a2d31d019fc80"
+    }
+  ],
+  "principal-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926017031/pfg-20251231x10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "29a45970a93cd21e0f8c8568d0e0f37409729708774a481fd77b4c62fe0e7732"
+    }
+  ],
+  "chipotle-mexican-grill": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f10a23713169c833f40b0a708a4961afdc9bdab1575dd13aaec61acd037223be"
+    }
+  ],
+  "equitable-holdings": [
+    {
+      "url": "https://ir.equitableholdings.com/financial-information/annual-reports-and-proxy/default.aspx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "ff88e085fd337d03dffb020b64c9066d28266e398650f9f1aff76624ae120412"
+    },
+    {
+      "url": "https://ir.equitableholdings.com/corporate-governance/corporate-responsibility/default.aspx",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "653469774990de9a8c5a4e8c34f97292abcaa9532e9735490b7bc0b1c1d601b0"
+    }
+  ],
+  "freddie-mac": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "76cc9de66a5d3714a4b568090d88d47ffd75c40783a4c78a5ee7ab9590fb966f"
+    }
+  ],
+  "expedia-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "218e3a711f9b67a78dda1d6bb6c5db1ac97feb9083e09305ed9704b573973d10"
+    }
+  ],
+  "galaxy-digital": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "57fcd688a9e544ce5624a7d055ddf8b0fcabaa37ba2c9e7f03d88a82b4f4fd76"
+    }
+  ],
+  "kla": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "51a24d09806437c04fa1e9334c034e4fc7ea8ae93e37bff547c70700ac574da9"
+    }
+  ],
+  "erie-insurance-group": [],
+  "pacific-life": [
+    {
+      "url": "https://www.pacificlife.com/crp/public/csr/2025_CSR.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "0f87b5e198e60fd3aa9ee39a3c8f87e5c26d056735042b38261589a573eeb68c"
+    }
+  ],
+  "broadcom": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d65db24992669b5d590394a4e73e4f01ff0b186960b164631de444a8c360fc1e"
+    }
+  ],
+  "kbr": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000051/kbr-20260102.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d77e8d74e6293ef9c2cba04bdc06b1e1a02f90e4b1dd89e852fcd1dee7abba69"
+    }
+  ],
+  "land-o-lakes": [],
+  "american-airlines-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "150a6bad1354feeb7a0fe2bd79c71fdd27bb989660da6eb7f303bc727718b56b"
+    }
+  ],
+  "advance-auto-parts": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1158449/000119312526051305/aap-20260103.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "06ee5c2fd83b0823d06b56db10ca8db99cd083c84607d8374698b8281fc2b26a"
+    }
+  ],
+  "cvs-health": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6ed439094bef633a43a4f0b3773b55d1579f91bded6be75d964a1607b4fd8384"
+    }
+  ],
+  "reinsurance-group-of-america": [
+    {
+      "url": "https://www.rgare.com/our-company/responsibility",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "f626ce9e3505583a3b008f80b3e9bc548250c9374495fb8a0b094d9a199ae742"
+    },
+    {
+      "url": "https://www.rgare.com/our-company/responsibility/social-and-community-investment",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "94e3b3e9189593d36d51b2a975751f98de8a83a9f94e30f204f29a2f744c66fd"
+    }
+  ],
+  "labcorp-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000111/lh-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "818bfe6458f49d43722266415ec0ccd42bdac1d376a4149e6cce4aa8c0d038f1"
+    }
+  ],
+  "3m": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "63e0927decabeb17c4a888db796bc515774092587022391356c77db2a97acfce"
+    }
+  ],
+  "interactive-brokers-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "03f6ae5a2397ee48b073bfcd3f4482bfc9c190bc9ce8caa63d4d434b2cd4073f"
+    }
+  ],
+  "cigna-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a8d45b5129bd5243051a305e8c7a0464ea376fb88aeff432b783a3773e6d1379"
+    }
+  ],
+  "qualcomm": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d652f6f8b6000d4e754fc83f859dc872723045b847159c56f17cfb8d336acc43"
+    }
+  ],
+  "casey-s-general-stores": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000046/casy-20260430.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f552bde8aa671abdfaa933bd4872684699827821f1a4bbcd15dca92898ac27d0"
+    }
+  ],
+  "somnigroup-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1206264/000120626426000015/sgi-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d7ddeec9bf774494e11e0edae7e9f9f306eeae6ccbc6b8c76c857ead2c05e079"
+    }
+  ],
+  "blackstone": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bbd7c83e9946fdc41dd4047e08a143b3404bc303da7bb912111633201bb5d0c9"
+    }
+  ],
+  "gap": [
+    {
+      "url": "https://www.gapinc.com/en-us/impact/impact-report",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e1d1f18d4b29a8e714c5bb71f03352442b23d7dc8bf19c339e610ffa9452ef6c"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/39911/000162828026018573/gap-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "b203cd21322ccf83db806ad79d0d05f392da55aae7953907935a432a7d107483"
+    }
+  ],
+  "american-electric-power": [
+    {
+      "url": "https://www.aep.com/investors/esg/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "218da65db5cb6dda2b6679facc7dbbcf49f531e49adc39082dd737a0e0a2b220"
+    },
+    {
+      "url": "https://www.aep.com/sustainability/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e920fec8effd78e1bf34b15d8eaf763dd9d3a535731c37808712f539bf1555c8"
+    }
+  ],
+  "emcor-group": [
+    {
+      "url": "https://emcorgroup.com/application/files/5717/8034/6833/EME_SustainabilityReport_FY25_260602.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "9e8e2bab7603c76b605005eabf90ce06b52b02b9df9d3ffbf12340098a4a3e55"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7776edd8dbb053e1d9606385306c117fc85b993377c4668b4636e5ee255dec0c"
+    }
+  ],
+  "enterprise-products-partners": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "bf46c29e3b94c5ecc4e12f2145d2998a14c1484c44206f18cca7c8c17c71721d"
+    }
+  ],
+  "quest-diagnostics": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "95dacae0cdc1087c451a2f30921ff88124ee8fcbe36a8562d90f440e43ced4df"
+    }
+  ],
+  "citizens-financial-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000028/cfg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dbb6c4f81d819a49c4851abdf113150b285d2338d7b452ddc0c31189e3f25233"
+    }
+  ],
+  "fox": [
+    {
+      "url": "https://www.foxcorporation.com/#CSR-Report",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "312f2e9afbf856037d7feb5b26ad101bf6f3c44a49a59894118db3a9aac1d7d8"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "dc004a13c71bc82234fdd06a21c010da0cb9828431cdeee8c8db388861e7b82f"
+    }
+  ],
+  "sherwin-williams": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "480b9ebd614e1464a22728143391de2b0a571411405e1ed3adf5962717affdc0"
+    }
+  ],
+  "abm-industries": [
+    {
+      "url": "https://www.abm.com/perspectives/global-pharmaceutical-company-transforms-facilities-into-a-strategic-asset-with-integrated-services",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "dac6082a4a6c9af5c0e758205ecf0328fe7c3373946dfbbb32baf7254714b7bb"
+    },
+    {
+      "url": "https://www.abm.com/solutions/sets/sustainability",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "81f96f083e2849d7d9d6c6b2265354eda7f08b82f551ac7253a23281e5b8c24b"
+    }
+  ],
+  "target": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "856e65245426c266b4feecdbc27283847534368bf3903b3eca6e1a96522618df"
+    }
+  ],
+  "stonex-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/intl-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "4f25df419723fcc858786beb760d6d471c127e3fb523ae8750992e6ed79340cb"
+    }
+  ],
+  "bristol-myers-squibb": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "367949e09a54ebeae02eec335b052bcd7727fe367a6eaeccfbae58b58e0808ea"
+    }
+  ],
+  "rockwell-automation": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6fc423543e8305d7a07ab3cfa573e9be281c9da82b04d0259601f7458b2728dd"
+    }
+  ],
+  "autoliv": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1034670/000119312526058162/alv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6b2086598a21597627d8d877f9280034192d729ce383671b5feca9567c10a509"
+    }
+  ],
+  "mondelez-international": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "435fe13790618aebbf5a2f6450a7ddc7a3190177d277f0f2d518ebd1c6fa3f0b"
+    }
+  ],
+  "emerson-electric": [
+    {
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/1060/9800/document/Emerson+2025+Sustainability+Report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "c27af4ba4c4234a90ea86abaed1c29d5f80b4aa53bd42057f2311fa05bf2ae73"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "0e147f100c4581311d0de83ca6a9e2ca3c0e4ef2c746a1ba7a4e293bd55cbb65"
+    }
+  ],
+  "american-family-insurance-group": [],
+  "dte-energy": [
+    {
+      "url": "https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/dte-impact-and-news/our-impact/2024ESGReport.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "51fb5490cd4cdd3cf26fbdd90d7976e476413db16f4a17e3a304a13fccd8c889"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c86476a88fc59efb3429660860490ce1e209840d91c238d348a38ead3de60056"
+    }
+  ],
+  "massachusetts-mutual-life": [],
+  "bitgo-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "576a8de405a11ac89838236ca071398331957765e8625722c54556f7df53bd21"
+    }
+  ],
+  "viatris": [
+    {
+      "url": "https://www.viatris.com/-/media/project/common/viatris/csrpromo/pdfs/2025-sustainability-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "de087ceddaab1f4d12da42ed26e46f821be3a7c0308096c3570d7a732a3ac0f0"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792044/000179204426000013/vtrs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "6b13209a5a84b91dbe0b3436a185f46b2fea753c3e992a45ede2ad6324275994"
+    }
+  ],
+  "tjx": [
+    {
+      "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "c405dd499bd22162be1c1e890d46839f7beb97c1d4dc0350c7e3b7b2bc1d5a1e"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "beabb465773d65df5938ca8c759745d9356dc43a8cfffdb1f75f5d47ff41d3c5"
+    }
+  ],
+  "intel": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "ee1564cecdc2e14a339f42fb1520fb5a163c7653842693a48a408960004c5eab"
+    }
+  ],
+  "pg-and-e": [
+    {
+      "url": "https://www.pgecorp.com/sustainability/corporate-sustainability/corporate-sustainability-report-2026.html",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "2fd871602a3125836b00d6527a4565e0577abc6960e33cf32b19eb8c3ba10c85"
+    },
+    {
+      "url": "https://www.pgecorp.com/sustainability/corporate-sustainability.html",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "5bdf6bedfd601d30bac744e1b667c7f90f82d90e0c89bd1c83c1e77d5ee8c483"
+    }
+  ],
+  "pbf-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "959cd013452caa4e5952acb66d43db67928b5deaf46765e29fa6d1f733f8ede9"
+    }
+  ],
+  "american-financial-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204626000010/afg-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "72eadda03c42db7effd534c9b81f79bd72e2550d2825933ae7c0cd4cec1e9aa5"
+    }
+  ],
+  "hp": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2d8fb34c231ef2c8873aa8441f5e1d1a99db2001271fb0639359c5cea21176fd"
+    }
+  ],
+  "tenet-healthcare": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/70318/000007031826000012/thc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "660716826ab686b3e2ec6a0492a5866afa3cd5436d80eb33ed75c4d10a92e0f7"
+    }
+  ],
+  "baker-hughes": [
+    {
+      "url": "https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "e72e4ea4ded97371bbecd769f64b144fc6e4212c986443515a19bd24bfef201a"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "aed6776dd759b584d1012580185d1302428b61772533680cd7164a0b3746ae39"
+    }
+  ],
+  "vertiv-holdings": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "819e389d2a1d35e4e7f046efd7c62a22af1296a056f87330033626888d197f37"
+    }
+  ],
+  "chs": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000039/chscp-20260831.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8792b233a967136717399b38f99e9af4ee6c0a3d7df67a1be2829426473b0840"
+    }
+  ],
+  "lincoln-national": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000016/lnc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "8fa9e91054e22ca205183cc2c5ba8134feddc5c185301a9cc92710a1238b4ea8"
+    }
+  ],
+  "visa": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "921dc9596137f9f0c6f0510c48fe11f2f6af1e90e3fed55ea3ccb293fe150945"
+    }
+  ],
+  "welltower": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000010/well-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "7bcb877d9e511a9df084601a9a67072c47c824307942b1bf0f3571e76311179f"
+    }
+  ],
+  "l3harris-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "96a8259aa317b8ddada0a48fdb085b2a3612b477f19e8707507f76dbc9fa38a5"
+    }
+  ],
+  "duke-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "42b308d17fa6e04e2ac2c0f343709f9bad21c49e34729a5c3253b49d00ec922c"
+    }
+  ],
+  "ups": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "c995301245952f2fecefad0d9eabf70e6decc3b4bc228b4c45c5467e9218851c"
+    }
+  ],
+  "vertex-pharmaceuticals": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "53c179163d67130b492cbd6843872992cceeb189354b42abf42ef7508058b3bb"
+    }
+  ],
+  "lennar": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026003870/len-20251130.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "f0c40efdbbdf3a38aa8d72325682d3c9e945eadcfea93cf4ea447eb30ce86d60"
+    }
+  ],
+  "voya-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000043/voya-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "1bb2529fbc41046d9a27cafd2cee935b4bee268b2a779cfa6fbc1520f77f4b68"
+    }
+  ],
+  "goldman-sachs-group": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "99772dbf126f5b40905182c3d0490c3be8f83af1be387aadd5dddb46909099dd"
+    }
+  ],
+  "pepsico": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "02c5d838b7f29fa86be99f9f4c7133e7396375ec5be7f47bc035601ff39e420e"
+    }
+  ],
+  "burlington-stores": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526116001/burl-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e5fc40973b77104877a861ac0087c6af8b944eaaf07f9a057462e8dca05a1cb0"
+    }
+  ],
+  "bj-s-wholesale-club": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a03e74b372108d673d300fb08bf32832022d361edbb2f663096606c662a63920"
+    }
+  ],
+  "coupang": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000024/cpng-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a2b9c6f624d579564d5e801f0fe38e99a524990583fe2624f9c4a9ee24dac141"
+    }
+  ],
+  "williams-sonoma": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000059/wsm-20260201.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "db8e4117fe3fb07e77863c3ec35d59b05f915bc4ce6f5642f9224f987e7a2da4"
+    }
+  ],
+  "entergy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "48a6f4fbb3fff8a2e2d07d1c8895a5694e9063024b0cfa650711b06da604369a"
+    }
+  ],
+  "pultegroup": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/822416/000082241626000007/phm-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "866d9e04918a9c96c30b98e1122f0d351df92bf75b202414fb18cfc8f1b68191"
+    }
+  ],
+  "cheniere-energy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d4a0577fc59baa53ba5cc7452b0e830c4f31703f8a7de5ccbc86999b01502dd4"
+    }
+  ],
+  "hilton-worldwide-holdings": [
+    {
+      "url": "https://ir.hilton.com/sec-filings/annual-reports",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "4abe19feb4b2b18ce7859c2854cf7e132e47d375f85f37458fa2052d6351415f"
+    },
+    {
+      "url": "https://travelwithpurpose.hilton.com/responsible-business/",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "1905076fca3fcea450c8fd0bb5b32249c7543649278ccaa4d43fb9aa2e69b75f"
+    }
+  ],
+  "palo-alto-networks": [
+    {
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy25-cr-report.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "12245e0375294c6ffe4354a79a2e8356c852d51ffb8b498a6db1a2421c043fe9"
+    }
+  ],
+  "firstenergy": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000046/fe-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "3fc0526a588aec0191304886f02e5ccf1d7c699c3105226cd5ac315a083aff86"
+    }
+  ],
+  "oscar-health": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000011/oscr-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d624ce00a71c8331bc1544a385297882229160a40819ddfe62baacc77be5064a"
+    }
+  ],
+  "coca-cola": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "be48f080ff9bdf7537065828a86dacd2373449211de03e5e9761be65dd91544d"
+    }
+  ],
+  "cardinal-health": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000038/cah-20260630.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e84e7dd0d3605caf8a7e0d15d2e982962dcab69d75f999d7465c492cb833c843"
+    }
+  ],
+  "sprouts-farmers-market": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1575515/000157551526000008/sfm-20251228.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "fc927be9bcfe485a324a15819619ac398a043bcfca8b0db0daf2b131c75a2b6f"
+    }
+  ],
+  "regions-financial": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/rf-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "94d941a8561d0c838402d83eb3d507add2e5640cdbebf8ab0ef098bb5b0d793b"
+    }
+  ],
+  "sysco": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "a9b9334946a93bdf44f61ca12afc5cabba7bc26b6c667620eb80dd06add14738"
+    }
+  ],
+  "elevance-health": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "e41d58f89f6978ec45ec368fcc62de95f02cce407c4a8e9bc7e3d9df8d1ffed1"
+    }
+  ],
+  "ge-healthcare-technologies": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "831a2f13f6f0f3be883b23549e8388e92b16d851eced8cc9612a90a1989cfe1d"
+    }
+  ],
+  "jones-lang-lasalle": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1037976/000103797626000037/jll-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "d40217db35e00521c4fe3468892cce3ee3ca3df0914102b980c7c58f8ce08fa9"
+    }
+  ],
+  "mohawk-industries": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/851968/000085196826000011/mhk-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "2d33a9af4a6cfe4c376b95b94d65bf2ba53ba79169ca5b1cdedcd4139d89bc89"
+    }
+  ],
+  "ingersoll-rand": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+      "accessedOn": "2026-12-22",
+      "type": "10-K / filing",
+      "sha256": "77310d7b1b4f74adffc6221e59d002d56aa8fc3621860c9b205b42538095f8aa"
+    }
+  ],
+  "truist-financial": [
+    {
+      "url": "https://filecache.investorroom.com/mr5ir_truist/1139/Truist2025CorporateResponsibilityReport.pdf",
+      "accessedOn": "2026-12-22",
+      "type": "Corporate reporting",
+      "sha256": "6ad13c91ab55322e5a7fc8784fe32c0f9899f363c7941f2ab329ca8fbe55c58d"
+    }
+  ]
+}

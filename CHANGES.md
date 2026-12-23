@@ -759,3 +759,9 @@ Collection completed for 500/500 companies: 499 documents retrieved across 438 c
 ## Alternate primary-source retrieval
 
 Added an alternate-source collector for the original 62 retrieval gaps, using company investor/CSR pages and report links. Retrieved-source coverage is now 468/500. Retrieval gaps and source URLs are documented in research/evidence/ALTERNATE_SOURCES.md and company records. These remain evidence candidates pending contextual review.
+
+## Shared profile completion pass
+
+Applied shared profile features to all 500 company routes: a dedicated evidence-coverage section, expandable document records with collection dates and source fingerprints, profile skeleton loading, keyboard navigation through section links, native share/copy feedback, and company-specific strengths/watch areas. Neutral source headings distinguish documents from published scoring assessments. The source ledger is generated from the research collection and contains no duplicate scores or ranks. All 500 ledger keys match the central company dataset.
+
+The profile presentation update does not publish methodology v5 scores or declare unreviewed evidence approved. Published cycle metadata and v4.2 scores remain accurate.
