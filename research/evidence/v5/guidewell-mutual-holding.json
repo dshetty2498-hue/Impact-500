@@ -1,7 +1,33 @@
 {
   "companySlug": "guidewell-mutual-holding",
-  "status": "source discovery required",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.guidewell.com/news/impact-report",
+      "resolvedUrl": "https://www.guidewell.com/news/impact-report",
+      "sha256": "4da3aa7b793018003674d2f0d9d1a805f584f0f7f77216c70f35e6a966941991",
+      "accessedOn": "2026-12-22",
+      "characters": 2436,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "CEO, GuideWell Read Brian's Message OUR IMPACT $24M in charitable giving $3.2M to 174 United Way chapters 38,000 hours of"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "accepted web accessibility standards and requirements. CODE OF CONDUCT"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.guidewell.com/news/news-and-impact/guidewells-2025-impact-report-charts-a-path-towards-a-more-connected-people-centered-health-system?category=community",
+      "error": "HTTPSConnectionPool(host='www.guidewell.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

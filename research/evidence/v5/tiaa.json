@@ -1,7 +1,8 @@
 {
   "companySlug": "tiaa",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

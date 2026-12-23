@@ -1,7 +1,13 @@
 {
   "companySlug": "massachusetts-mutual-life",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.massmutual.com",
+      "error": "HTTPSConnectionPool(host='www.massmutual.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

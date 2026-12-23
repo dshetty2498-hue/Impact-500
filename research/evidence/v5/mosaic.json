@@ -1,12 +1,52 @@
 {
   "companySlug": "mosaic",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://mosaicco.com/Our-Responsibility",
+      "resolvedUrl": "https://mosaicco.com/Our-Responsibility",
+      "sha256": "0e5aa27339f2e3836d57bffa2c39f040176220397528d52157410ac45580dcf1",
+      "accessedOn": "2026-12-22",
+      "characters": 2392,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "erformance Targets \u0393\u00c7\u00f4 Video Series Significant Topics Community Investments Foundation Careers Job Opportunities Employee Features Co-Op and Internships Request for"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Business Conduct and Ethics | Mosaic Business Partner Code of Conduct and Ethics. | Privacy Policy | Terms and Conditions"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://mosaicco.com/Sustainability-Reporting",
+      "resolvedUrl": "https://mosaicco.com/Sustainability-Reporting",
+      "sha256": "169c675be66c41431106791e2cd844244e0bc1b53470cc59d6a50e0972d842a2",
+      "accessedOn": "2026-12-22",
+      "characters": 4480,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "erformance Targets \u0393\u00c7\u00f4 Video Series Significant Topics Community Investments Foundation Careers Job Opportunities Employee Features Co-Op and Internships Request for"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Business Conduct and Ethics | Mosaic Business Partner Code of Conduct and Ethics. | Privacy Policy | Terms and Conditions"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/mos-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

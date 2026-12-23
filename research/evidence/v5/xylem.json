@@ -1,12 +1,61 @@
 {
   "companySlug": "xylem",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.xylem.com/en-us/about/watermark/",
+      "resolvedUrl": "https://www.xylem.com/en-us/about/watermark/",
+      "sha256": "754faab9def044cfea4ae187a1f3f623d52c49d2370f1db4ca53f1665f5cf13b",
+      "accessedOn": "2026-12-22",
+      "characters": 11858,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "resilient communities. Through nonprofit partnerships, volunteerism, and humanitarian support, Xylem Watermark expands access to water, sanitation, and hygiene (WASH) while"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Careers Investors Newsroom Leadership & Governance Our Code of Conduct Corporate Social Responsibility Sustainability Cybersecurity Our Partnerships Xylem Innovation Labs"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.xylem.com/en-us/about/sustainability/",
+      "resolvedUrl": "https://www.xylem.com/en-us/about/sustainability/",
+      "sha256": "da95a4f80da9095557cf748ce53e019c758d833777cc87a14020e978ee251d5a",
+      "accessedOn": "2026-12-22",
+      "characters": 11920,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "025 Sustainability Goal. 81% Employee participation in volunteer activities in 2025 46 disaster-affected areas supported in 2025. Humanitarian aid delivered"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Careers Investors Newsroom Leadership & Governance Our Code of Conduct Corporate Social Responsibility Sustainability Cybersecurity Our Partnerships Xylem Innovation Labs"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1524472/000152447226000012/xyl-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.xylem.com/en-us/investors/",
+      "error": "403 Client Error: Forbidden for url: https://www.xylem.com/en-us/investors/"
+    },
+    {
+      "url": "https://www.xylem.com",
+      "error": "403 Client Error: Forbidden for url: https://www.xylem.com/"
+    }
+  ]
 }

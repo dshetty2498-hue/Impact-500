@@ -1,6 +1,6 @@
 {
   "companySlug": "carvana",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1690820/000169082026000009/cvna-20251231.htm (Caused by NameResolutionError(\""
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.carvana.com",
+      "error": "403 Client Error: Forbidden for url: https://www.carvana.com/"
+    }
+  ]
 }

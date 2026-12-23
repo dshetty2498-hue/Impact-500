@@ -1,7 +1,25 @@
 {
   "companySlug": "auto-owners-insurance",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.auto-owners.com",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
+      "url": "https://www.auto-owners.com/about/annual-report",
+      "error": "HTTPSConnectionPool(host='www.auto-owners.com', port=443): Max retries exceeded with url: /about/annual-report (Caused by NameResolutionError(\"HTTPSConnection(host='www.auto-owners"
+    },
+    {
+      "url": "https://www.auto-owners.com/documents/36532/0/12131%2B%2803-26%29%2BAnnual%2BReport_Spreads_a11y%2B%281%29.pdf/d2204af9-38db-db0e-ef69-0a2859f053a9",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    }
+  ],
+  "locatedAlternateSources": [
+    "https://www.auto-owners.com/about/annual-report",
+    "https://www.auto-owners.com/documents/36532/0/12131%2B%2803-26%29%2BAnnual%2BReport_Spreads_a11y%2B%281%29.pdf/d2204af9-38db-db0e-ef69-0a2859f053a9"
+  ]
 }

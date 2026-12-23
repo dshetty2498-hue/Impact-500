@@ -1,12 +1,44 @@
 {
   "companySlug": "equitable-holdings",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://ir.equitableholdings.com/financial-information/annual-reports-and-proxy/default.aspx",
+      "resolvedUrl": "https://ir.equitableholdings.com/financial-information/annual-reports-and-proxy/default.aspx",
+      "sha256": "ff88e085fd337d03dffb020b64c9066d28266e398650f9f1aff76624ae120412",
+      "accessedOn": "2026-12-22",
+      "characters": 3470,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://ir.equitableholdings.com/corporate-governance/corporate-responsibility/default.aspx",
+      "resolvedUrl": "https://ir.equitableholdings.com/corporate-governance/corporate-responsibility/default.aspx",
+      "sha256": "653469774990de9a8c5a4e8c34f97292abcaa9532e9735490b7bc0b1c1d601b0",
+      "accessedOn": "2026-12-22",
+      "characters": 4063,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "n our communities. We have a responsibility to support philanthropy, volunteerism and sustainability to help build a better future for"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1333986/000133398626000012/eqh-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.equitableholdings.com",
+      "error": "HTTPSConnectionPool(host='ir.equitableholdings.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ir.equitableholdings.com', po"
+    }
+  ]
 }

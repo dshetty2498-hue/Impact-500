@@ -1,12 +1,44 @@
 {
   "companySlug": "apa",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://apacorp.com/sustainability/",
+      "resolvedUrl": "https://apacorp.com/sustainability/",
+      "sha256": "3f94cb1d5471714604e1205021de0183ccf8bb379c3ca306d7cb4c1c15163742",
+      "accessedOn": "2026-12-22",
+      "characters": 2848,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://apacorp.com/sustainability/social/",
+      "resolvedUrl": "https://apacorp.com/sustainability/social/",
+      "sha256": "d711a156ddf9676c933c1f93bfdb12f25379eb4b7c2cb5f36f690163105e302a",
+      "accessedOn": "2026-12-22",
+      "characters": 2315,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "rtunities, and investing in community partnerships and philanthropic causes. Learn more APA Corporation 2000 W. Sam Houston Pkwy S, Ste."
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000015/apa-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.apacorp.com",
+      "error": "403 Client Error: Forbidden for url: https://www.apacorp.com/"
+    }
+  ]
 }

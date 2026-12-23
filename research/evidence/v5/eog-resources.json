@@ -1,7 +1,28 @@
 {
   "companySlug": "eog-resources",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.eogresources.com/sustainability/",
+      "resolvedUrl": "https://www.eogresources.com/sustainability/",
+      "sha256": "edd297f8a53fdff48d7993362f3bd9749d12f69c9b08787380b31aae67788374",
+      "accessedOn": "2026-12-22",
+      "characters": 2402,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.eogresources.com/sustainability/archives/",
+      "resolvedUrl": "https://www.eogresources.com/sustainability/archives/",
+      "sha256": "2e7379f840ef4cd2879ddc444e7e0b19f22f9aac3fc4b8cebffd7a64559af754",
+      "accessedOn": "2026-12-22",
+      "characters": 715,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://eogresources.s3.us-east-2.amazonaws.com/EOG_2025_Sustainability_Performance_Report.pdf",
@@ -12,5 +33,6 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/821189/000082118926000054/eog-20251231.htm (Caused by NameResolutionError(\"HT"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

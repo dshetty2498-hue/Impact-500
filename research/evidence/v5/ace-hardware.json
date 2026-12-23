@@ -1,7 +1,13 @@
 {
   "companySlug": "ace-hardware",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.acehardware.com",
+      "error": "403 Client Error: Forbidden for url: https://www.acehardware.com/"
+    }
+  ]
 }

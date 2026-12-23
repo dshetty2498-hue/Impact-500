@@ -1,7 +1,33 @@
 {
   "companySlug": "wec-energy-group",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.wecenergygroup.com/csr/index.htm",
+      "resolvedUrl": "https://www.wecenergygroup.com/csr/index.htm",
+      "sha256": "ec7057833f2033bf5b2d1415c16bb89046b7ca9e5c209406978b9c296959fc11",
+      "accessedOn": "2026-12-22",
+      "characters": 4157,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "lity energy mix and emission rates Related information Independent assurance of emissions data: 2025 | 2024 | 2023, 2022 |"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.wecenergygroup.com/#tabs_hero3",
+      "resolvedUrl": "https://www.wecenergygroup.com/#tabs_hero3",
+      "sha256": "7e19af002da942c23a32f36b662919217c6b0bb9d1bb8172bace067b66a2ee34",
+      "accessedOn": "2026-12-22",
+      "characters": 2265,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.wecenergygroup.com/csr/cr2025/wec-corporate-responsibility-report-2025.pdf",
@@ -12,5 +38,6 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

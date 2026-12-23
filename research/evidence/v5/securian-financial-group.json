@@ -1,12 +1,34 @@
 {
   "companySlug": "securian-financial-group",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.securian.com/about-us/sustainability/strengthening-communities/securian-foundation.html",
+      "resolvedUrl": "https://www.securian.com/about-us/sustainability/strengthening-communities/securian-foundation.html",
+      "sha256": "952277f25b43584d58f87c8d6ca97525e05061d9246ef4f07f7ac13942efe119",
+      "accessedOn": "2026-12-22",
+      "characters": 10464,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "hat discriminate in their hiring, those they accept as volunteers, or the clients they serve. In order to maintain focus"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.securian.com/content/dam/doc/sf/sustainability-report_93706-9.pdf",
       "error": "HTTPSConnectionPool(host='www.securian.com', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.securian.com/about-us/sustainability.html",
+      "error": "HTTPSConnectionPool(host='www.securian.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

@@ -1,12 +1,43 @@
 {
   "companySlug": "hilton-worldwide-holdings",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://ir.hilton.com/sec-filings/annual-reports",
+      "resolvedUrl": "https://ir.hilton.com/sec-filings/annual-reports",
+      "sha256": "4abe19feb4b2b18ce7859c2854cf7e132e47d375f85f37458fa2052d6351415f",
+      "accessedOn": "2026-12-22",
+      "characters": 2476,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://travelwithpurpose.hilton.com/responsible-business/",
+      "resolvedUrl": "https://travelwithpurpose.hilton.com/responsible-business/",
+      "sha256": "1905076fca3fcea450c8fd0bb5b32249c7543649278ccaa4d43fb9aa2e69b75f",
+      "accessedOn": "2026-12-22",
+      "characters": 7626,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "communities where you gather. Opportunities for impact Volunteer activities Donate excess food Learn more about Meet with Purpose Documents and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "about Meet with Purpose Documents and Policies Hilton Code of Conduct Hilton Global Privacy Statement Hilton U.S. Political Contributions &"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

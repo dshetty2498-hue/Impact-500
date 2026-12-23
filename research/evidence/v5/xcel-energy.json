@@ -1,6 +1,6 @@
 {
   "companySlug": "xcel-energy",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,6 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/72903/000007290326000009/xel-20251231.htm (Caused by NameResolutionError(\"HTT"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

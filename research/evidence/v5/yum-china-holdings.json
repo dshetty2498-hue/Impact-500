@@ -1,12 +1,45 @@
 {
   "companySlug": "yum-china-holdings",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040802396.pdf",
+      "resolvedUrl": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040802396.pdf",
+      "sha256": "469577dc4ccd5552a2f21bcfd2134f63b08dbbb2f69eea99d99f991ce340da16",
+      "accessedOn": "2026-12-22",
+      "characters": 248767,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "In 2025, Pizza Hut launched the \"Little Red Hat\" youth volunteer Championing Food Safety and Food Innovation value\u2011chain greenhouse gas"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ement Business Ethics Governance Structure Yum China's Code of Conduct was adopted to emphasize the Company's commitment to the highest"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1673358/000119312526082824/yumc-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://ir.yumchina.com",
+      "error": "403 Client Error: Forbidden for url: https://ir.yumchina.com/"
+    },
+    {
+      "url": "https://ir.yumchina.com/system/files-encrypted/nasdaq_kms/assets/2026/04/08/6-45-10/Yum%20China%202025%20Sustainability%20Report.pdf",
+      "error": "403 Client Error: Forbidden for url: https://ir.yumchina.com/system/files-encrypted/nasdaq_kms/assets/2026/04/08/6-45-10/Yum%20China%202025%20Sustainability%20Report.pdf"
+    }
+  ],
+  "locatedAlternateSources": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040802396.pdf",
+    "https://www.yumchina.com/sustainability/en/Reports/Download"
+  ]
 }

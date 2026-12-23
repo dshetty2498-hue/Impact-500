@@ -1,12 +1,34 @@
 {
   "companySlug": "american-electric-power",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.aep.com/investors/esg/",
+      "resolvedUrl": "https://www.aep.com/investors/esg/",
+      "sha256": "218da65db5cb6dda2b6679facc7dbbcf49f531e49adc39082dd737a0e0a2b220",
+      "accessedOn": "2026-12-22",
+      "characters": 4347,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.aep.com/sustainability/",
+      "resolvedUrl": "https://www.aep.com/sustainability/",
+      "sha256": "e920fec8effd78e1bf34b15d8eaf763dd9d3a535731c37808712f539bf1555c8",
+      "accessedOn": "2026-12-22",
+      "characters": 3891,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

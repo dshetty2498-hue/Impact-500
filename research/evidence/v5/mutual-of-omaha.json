@@ -1,7 +1,13 @@
 {
   "companySlug": "mutual-of-omaha",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.mutualofomaha.com",
+      "error": "403 Client Error: Forbidden for url: https://www.mutualofomaha.com/"
+    }
+  ]
 }

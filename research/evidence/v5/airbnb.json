@@ -1,6 +1,6 @@
 {
   "companySlug": "airbnb",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.airbnb.com/help/responsible-hosting",
+      "error": "HTTPSConnectionPool(host='www.airbnb.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

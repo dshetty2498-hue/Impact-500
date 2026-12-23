@@ -1,12 +1,34 @@
 {
   "companySlug": "abm-industries",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.abm.com/perspectives/global-pharmaceutical-company-transforms-facilities-into-a-strategic-asset-with-integrated-services",
+      "resolvedUrl": "https://www.abm.com/perspectives/global-pharmaceutical-company-transforms-facilities-into-a-strategic-asset-with-integrated-services",
+      "sha256": "dac6082a4a6c9af5c0e758205ecf0328fe7c3373946dfbbb32baf7254714b7bb",
+      "accessedOn": "2026-12-22",
+      "characters": 22417,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.abm.com/solutions/sets/sustainability",
+      "resolvedUrl": "https://www.abm.com/solutions/sets/sustainability",
+      "sha256": "81f96f083e2849d7d9d6c6b2265354eda7f08b82f551ac7253a23281e5b8c24b",
+      "accessedOn": "2026-12-22",
+      "characters": 13341,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/771497/000077149726000016/abm-20261031.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

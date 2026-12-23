@@ -1,0 +1,22 @@
+{
+  "discoveredOn": "2026-12-22",
+  "status": "Located through public search; document retrieval and contextual review tracked separately",
+  "companies": {
+    "auto-owners-insurance": [
+      "https://www.auto-owners.com/about/annual-report",
+      "https://www.auto-owners.com/documents/36532/0/12131%2B%2803-26%29%2BAnnual%2BReport_Spreads_a11y%2B%281%29.pdf/d2204af9-38db-db0e-ef69-0a2859f053a9"
+    ],
+    "usaa": [
+      "https://static.usaa.com/content/dam/digital/documents/pdf/brand/2025-annual-report-to-members.pdf",
+      "https://www.usaa.com/about/annual-report-members/"
+    ],
+    "general-mills": [
+      "https://globalresponsibility.generalmills.com/",
+      "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-its-imact-in-2026-global-responsibility-report"
+    ],
+    "yum-china-holdings": [
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040802396.pdf",
+      "https://www.yumchina.com/sustainability/en/Reports/Download"
+    ]
+  }
+}

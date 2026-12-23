@@ -1,6 +1,6 @@
 {
   "companySlug": "sanmina",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://ir.sanmina.com/overview/default.aspx",
+      "error": "403 Client Error: Forbidden for url: https://ir.sanmina.com/overview/default.aspx"
+    }
+  ]
 }

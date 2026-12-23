@@ -1,7 +1,24 @@
 {
   "companySlug": "state-farm-insurance",
-  "status": "source discovery required",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://esg.statefarm.com/",
+      "resolvedUrl": "https://impact.statefarm.com/",
+      "sha256": "c75e2122aa0d5abf2ef1c34560aa24ec332a5a2551cf6ac6ec53b702b2d83b0f",
+      "accessedOn": "2026-12-22",
+      "characters": 2003,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.statefarm.com",
+      "error": "403 Client Error: Forbidden for url: https://www.statefarm.com/"
+    }
+  ]
 }

@@ -1,12 +1,44 @@
 {
   "companySlug": "macy-s",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.macysinc.com/purpose/mission-every-one/default.aspx",
+      "resolvedUrl": "https://www.macysinc.com/purpose/mission-every-one/default.aspx",
+      "sha256": "d89939c10d7e2b7b9f10781e499080713f70a83f1e12527def2b8f0d6189322e",
+      "accessedOn": "2026-12-22",
+      "characters": 9174,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nerships that intentionally bring people together. Our community investments focus on creating shared experiences and supporting services that strengthen connection,"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.macysinc.com/purpose/sustainability/default.aspx",
+      "resolvedUrl": "https://www.macysinc.com/purpose/sustainability/default.aspx",
+      "sha256": "520fa32344665a0be2fefaa479e37148f816185d94131820b32cacfc08979b74",
+      "accessedOn": "2026-12-22",
+      "characters": 11965,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/m-20260131.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.macysinc.com",
+      "error": "403 Client Error: Forbidden for url: https://www.macysinc.com/"
+    }
+  ]
 }

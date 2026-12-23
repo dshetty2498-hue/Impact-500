@@ -1,6 +1,6 @@
 {
   "companySlug": "cdw",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.cdw.com/content/cdw/en/brand/supermicro.html",
+      "error": "429 Client Error: Too Many Requests for url: https://www.cdw.com/content/cdw/en/brand/supermicro.html"
+    }
+  ]
 }

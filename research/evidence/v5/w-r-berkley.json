@@ -1,6 +1,6 @@
 {
   "companySlug": "w-r-berkley",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/11544/000001154426000005/wrb-20251231.htm (Caused by NameResolutionError(\"HTT"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://ir.berkley.com/overview/default.aspx?_gl=1*1q2pjkx*_ga*MTI4MzQzOTA1OC4xNzUwMTkxNTU1*_ga_V1NYTQRPQL*czE3NTYzMDk2MjEkbzM0JGcwJHQxNzU2MzA5NjI3JGo1NCRsMCRoMA..",
+      "error": "403 Client Error: Forbidden for url: https://ir.berkley.com/overview/default.aspx?_gl=1*1q2pjkx*_ga*MTI4MzQzOTA1OC4xNzUwMTkxNTU1*_ga_V1NYTQRPQL*czE3NTYzMDk2MjEkbzM0JGcwJHQxNzU2MzA5"
+    }
+  ]
 }

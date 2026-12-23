@@ -1,7 +1,18 @@
 {
   "companySlug": "fiserv",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.fiserv.com/en/about-fiserv/corporate-social-responsibility.html",
+      "resolvedUrl": "https://www.fiserv.com/en/about-fiserv/corporate-social-responsibility.html",
+      "sha256": "e465a6953338c345f80f46b3f7993d705797e4479b64b6ced9df5d2d72b019f3",
+      "accessedOn": "2026-12-22",
+      "characters": 6407,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf",
@@ -12,5 +23,6 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/798354/000079835426000009/fi-20251231.htm (Caused by NameResolutionError(\"HTT"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

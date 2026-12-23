@@ -1,12 +1,39 @@
 {
   "companySlug": "pg-and-e",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.pgecorp.com/sustainability/corporate-sustainability/corporate-sustainability-report-2026.html",
+      "resolvedUrl": "https://www.pgecorp.com/sustainability/corporate-sustainability/corporate-sustainability-report-2026.html",
+      "sha256": "2fd871602a3125836b00d6527a4565e0577abc6960e33cf32b19eb8c3ba10c85",
+      "accessedOn": "2026-12-22",
+      "characters": 1648,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.pgecorp.com/sustainability/corporate-sustainability.html",
+      "resolvedUrl": "https://www.pgecorp.com/sustainability/corporate-sustainability.html",
+      "sha256": "5bdf6bedfd601d30bac744e1b667c7f90f82d90e0c89bd1c83c1e77d5ee8c483",
+      "accessedOn": "2026-12-22",
+      "characters": 8773,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ovation and progress, economic development and growth, community investment and vitality, and environmental leadership.<br>\\r\\n</p>\\r\\n<p><br>\\r\\nOur <a href=\\\"/content/pgecorp/language-masters/en/sustaina"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1004980/000100498026000009/pcg-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

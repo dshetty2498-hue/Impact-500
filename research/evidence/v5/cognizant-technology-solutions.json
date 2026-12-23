@@ -1,12 +1,34 @@
 {
   "companySlug": "cognizant-technology-solutions",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.cognizant.com/in/en/about-cognizant/responsible-ai",
+      "resolvedUrl": "https://www.cognizant.com/us/en/about-cognizant/responsible-ai",
+      "sha256": "4e5fa9d5a8b8f3c55f8ffc74b17ee16f4d3fe912711507f44fe318e4f5dc1333",
+      "accessedOn": "2026-12-22",
+      "characters": 11016,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.cognizant.com/in/en/services/iot-solutions/sustainability-services",
+      "resolvedUrl": "https://www.cognizant.com/us/en/services/iot-solutions/sustainability-services",
+      "sha256": "e8be8756d1975f0619cf4881df65a601fe332e8e70c8fdc181e4ec465cbbaa3c",
+      "accessedOn": "2026-12-22",
+      "characters": 10221,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

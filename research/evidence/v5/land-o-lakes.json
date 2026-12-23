@@ -1,7 +1,13 @@
 {
   "companySlug": "land-o-lakes",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.landolakesinc.com",
+      "error": "HTTPSConnectionPool(host='www.landolakesinc.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

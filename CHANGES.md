@@ -755,3 +755,7 @@ Added Valero Energy from its official executive team page, plus reviewed Commons
 - Source discovery results are recorded under research/evidence/v5. These documents do not yet constitute 500 reviewed v5 assessments, and no unsupported new ranking is published.
 
 Collection completed for 500/500 companies: 499 documents retrieved across 438 companies; 62 require alternate sources. Browser QA: 40 profile loads across the four requested widths, no page exceptions or horizontal overflow. Added profile-to-Compare preselection with validated company slugs.
+
+## Alternate primary-source retrieval
+
+Added an alternate-source collector for the original 62 retrieval gaps, using company investor/CSR pages and report links. Retrieved-source coverage is now 468/500. Retrieval gaps and source URLs are documented in research/evidence/ALTERNATE_SOURCES.md and company records. These remain evidence candidates pending contextual review.

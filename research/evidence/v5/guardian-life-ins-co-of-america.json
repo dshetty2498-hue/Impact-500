@@ -1,7 +1,29 @@
 {
   "companySlug": "guardian-life-ins-co-of-america",
-  "status": "source discovery required",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.guardianlife.com/social-responsibility",
+      "resolvedUrl": "https://www.guardianlife.com/social-responsibility",
+      "sha256": "d82e384a4b82cef3249bab48d8b86aaf75da81e585d807fc28705917901c0d55",
+      "accessedOn": "2026-12-22",
+      "characters": 10222,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "alents, and financial contributions. Notable strategic philanthropy Our signature philanthropic initiatives make the most of Guardian\u2019s impact and goodwill in"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.guardianlife.com",
+      "error": "HTTPSConnectionPool(host='www.guardianlife.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

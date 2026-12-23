@@ -1,12 +1,24 @@
 {
   "companySlug": "kraft-heinz",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.kraftheinzcompany.com/sustainability/index.html",
+      "resolvedUrl": "https://www.kraftheinzcompany.com/sustainability/index.html",
+      "sha256": "56f95f632f9a5552cc1b212404ed8d293d9c92f48b5b0c4879e588d60def9278",
+      "accessedOn": "2026-12-22",
+      "characters": 4981,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

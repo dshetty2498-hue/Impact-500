@@ -1,12 +1,53 @@
 {
   "companySlug": "becton-dickinson",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.bd.com/en-in/about-bd/esg",
+      "resolvedUrl": "https://www.bd.com/en-in/about-bd/esg",
+      "sha256": "44263094251c2000084991f87410b644b066ce75f5d3aa8f00d38bef34809951",
+      "accessedOn": "2026-12-22",
+      "characters": 41562,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "most vulnerable. Encouraging Associate Engagement and Volunteerism BD encourages its employees to get involved and give back to their local"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.bd.com/en-in/about-bd/esg?activetab=3",
+      "resolvedUrl": "https://www.bd.com/en-in/about-bd/esg?activetab=3",
+      "sha256": "6fe10b884e01286c8a73ef3049dae54fbba640f6631ae7b63e34b621ad0d4c84",
+      "accessedOn": "2026-12-22",
+      "characters": 41562,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "most vulnerable. Encouraging Associate Engagement and Volunteerism BD encourages its employees to get involved and give back to their local"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm (Caused by NewConnectionError(\"HTTP"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.bd.com",
+      "error": "403 Client Error: Forbidden for url: https://www.bd.com/"
+    },
+    {
+      "url": "https://www.bd.com/en-in/about-bd/esg?activetab=2",
+      "error": "HTTPSConnectionPool(host='www.bd.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

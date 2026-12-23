@@ -1,6 +1,6 @@
 {
   "companySlug": "servicenow",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.servicenow.com",
+      "error": "403 Client Error: Forbidden for url: https://www.servicenow.com/"
+    }
+  ]
 }

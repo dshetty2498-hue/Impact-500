@@ -1,7 +1,29 @@
 {
   "companySlug": "usaa",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.usaa.com",
+      "error": "403 Client Error: Forbidden for url: https://www.usaa.com/"
+    },
+    {
+      "url": "https://static.usaa.com/content/dam/digital/documents/pdf/brand/2025-annual-report-to-members.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    },
+    {
+      "url": "https://static.usaa.com/content/dam/digital/documents/pdf/brand/2025-annual-report-to-members.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    },
+    {
+      "url": "https://www.usaa.com/about/annual-report-members/",
+      "error": "HTTPSConnectionPool(host='www.usaa.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "locatedAlternateSources": [
+    "https://static.usaa.com/content/dam/digital/documents/pdf/brand/2025-annual-report-to-members.pdf",
+    "https://www.usaa.com/about/annual-report-members/"
+  ]
 }

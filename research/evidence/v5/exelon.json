@@ -1,7 +1,42 @@
 {
   "companySlug": "exelon",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.exeloncorp.com/sustainability",
+      "resolvedUrl": "https://www.exeloncorp.com/sustainability",
+      "sha256": "f153d24bf9420630003f6e6ff40ed41ed480cddbab337ef10f8ecf0e1f88f41a",
+      "accessedOn": "2026-12-22",
+      "characters": 6069,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ofiles Board of Directors Governance Overview Ethics \uff06 Code of Conduct Derivative Settlement Notice Derivative Stipulation of Settlement Investor Relations"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.exeloncorp.com/sustainability/performance",
+      "resolvedUrl": "https://www.exeloncorp.com/sustainability/performance",
+      "sha256": "9605d3c2a1b1e767605d5510d63101988a47199388b963f74c9718ad2d7f4748",
+      "accessedOn": "2026-12-22",
+      "characters": 4259,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "tments in technological innovation and local corporate philanthropy. The global survey evaluated over 600 of the largest North American companies"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ofiles Board of Directors Governance Overview Ethics \uff06 Code of Conduct Derivative Settlement Notice Derivative Stipulation of Settlement Investor Relations"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report",
@@ -12,5 +47,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out."
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://investors.exeloncorp.com/esg",
+      "error": "403 Client Error: Forbidden for url: https://investors.exeloncorp.com/esg"
+    }
+  ]
 }

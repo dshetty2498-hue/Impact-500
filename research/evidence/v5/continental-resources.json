@@ -1,6 +1,6 @@
 {
   "companySlug": "continental-resources",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,6 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out."
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

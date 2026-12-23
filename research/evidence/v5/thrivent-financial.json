@@ -1,7 +1,13 @@
 {
   "companySlug": "thrivent-financial",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.thrivent.com",
+      "error": "HTTPSConnectionPool(host='www.thrivent.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ]
 }

@@ -1,7 +1,13 @@
 {
   "companySlug": "liberty-mutual-insurance-group",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.libertymutualgroup.com/about-lm/corporate-information/sustainability/corporate-sustainability",
+      "error": "No substantive document text retrieved"
+    }
+  ]
 }

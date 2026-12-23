@@ -1,7 +1,17 @@
 {
   "companySlug": "farmers-insurance-exchange",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.farmers.com",
+      "error": "HTTPSConnectionPool(host='www.farmers.com', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://www.farmers.com/corporate-responsibility/",
+      "error": "No substantive document text retrieved"
+    }
+  ]
 }

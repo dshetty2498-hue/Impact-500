@@ -1,7 +1,17 @@
 {
   "companySlug": "fm",
-  "status": "source discovery required",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://fm.com/",
+      "error": "HTTPSConnectionPool(host='www.fm.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.fm.com', port=443): Failed to resolve '"
+    },
+    {
+      "url": "https://www.fm.com/about-us/sustainability",
+      "error": "HTTPSConnectionPool(host='www.fm.com', port=443): Max retries exceeded with url: /about-us/sustainability (Caused by NameResolutionError(\"HTTPSConnection(host='www.fm.com', port=44"
+    }
+  ]
 }

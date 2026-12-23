@@ -1,6 +1,6 @@
 {
   "companySlug": "brightspring-health-services",
-  "status": "retrieval blocked",
+  "status": "alternate source discovery required",
   "sources": [],
   "errors": [
     {
@@ -8,5 +8,11 @@
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1865782/000119312526079454/btsg-20251231.htm (Caused by NameResolutionError(\""
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.brightspringhealth.com/",
+      "error": "403 Client Error: Forbidden for url: https://www.brightspringhealth.com/"
+    }
+  ]
 }

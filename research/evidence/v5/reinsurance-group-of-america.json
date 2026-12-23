@@ -1,12 +1,44 @@
 {
   "companySlug": "reinsurance-group-of-america",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.rgare.com/our-company/responsibility",
+      "resolvedUrl": "https://www.rgare.com/our-company/responsibility",
+      "sha256": "f626ce9e3505583a3b008f80b3e9bc548250c9374495fb8a0b094d9a199ae742",
+      "accessedOn": "2026-12-22",
+      "characters": 3093,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "d the highest ethical standards. Learn More Social and Community Investment Through our business and reinsurance practices, we seek to"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.rgare.com/our-company/responsibility/social-and-community-investment",
+      "resolvedUrl": "https://www.rgare.com/our-company/responsibility/social-and-community-investment",
+      "sha256": "94e3b3e9189593d36d51b2a975751f98de8a83a9f94e30f204f29a2f744c66fd",
+      "accessedOn": "2026-12-22",
+      "characters": 5099,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "Social and Community Investment | RGA Search Portal Login ASAP RGA Central Gateway Gateway TK Gateway UK Gateway US FAC"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000006/rga-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

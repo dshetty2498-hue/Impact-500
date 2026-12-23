@@ -1,12 +1,45 @@
 {
   "companySlug": "general-mills",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-its-imact-in-2026-global-responsibility-report",
+      "resolvedUrl": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-its-imact-in-2026-global-responsibility-report",
+      "sha256": "c80f707f0997211fc99c561fc78d444f77ea72ffba6eddc4c86374c7d442fbb4",
+      "accessedOn": "2026-12-22",
+      "characters": 7659,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "0 acres; contributes more than $83 million in food and charitable donations worldwide. General Mills (NYSE: GIS) today released its"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/gis-20260531.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/40704/000162828026046466/gis-20260531.htm (Caused by NameResolutionError(\"HTT"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": [
+    {
+      "url": "https://www.generalmills.com",
+      "error": "HTTPSConnectionPool(host='www.generalmills.com', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://globalresponsibility.generalmills.com/",
+      "error": "HTTPSConnectionPool(host='globalresponsibility.generalmills.com', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://globalresponsibility.generalmills.com/",
+      "error": "HTTPSConnectionPool(host='globalresponsibility.generalmills.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "locatedAlternateSources": [
+    "https://globalresponsibility.generalmills.com/",
+    "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-its-imact-in-2026-global-responsibility-report"
+  ]
 }

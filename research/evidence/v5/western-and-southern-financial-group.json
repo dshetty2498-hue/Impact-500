@@ -1,12 +1,33 @@
 {
   "companySlug": "western-and-southern-financial-group",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.westernsouthern.com/about/corporate-responsibility",
+      "resolvedUrl": "https://www.westernsouthern.com/about/corporate-responsibility",
+      "sha256": "e4584ef2d43a1d784fde2574d91e78d6fd05b852cdd5866f366e6bbf5c815a99",
+      "accessedOn": "2026-12-22",
+      "characters": 30372,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ate & Inheritance Taxes Leaving Money to Grandchildren Charitable Giving All Estate Planning Top Articles Estate Planning Myths That Can"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "Requesting Your Quote Purchasing Your Policy Naming a Beneficiary All How to Buy Life Insurance Top Articles What Is a"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.westernsouthern.com/-/media/files/wsfg/2025-corporate-responsibility-report.pdf?rev=8d51f9d208f7434cb688949b5265a735",
       "error": "HTTPSConnectionPool(host='www.westernsouthern.com', port=443): Read timed out."
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

@@ -1,12 +1,39 @@
 {
   "companySlug": "aes",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.aes.com/sustainability-impact",
+      "resolvedUrl": "https://www.aes.com/sustainability-impact",
+      "sha256": "eaabc82bd010b0684dac6b2145a396872a6c3ef418e0912358c0faab132e0d0d",
+      "accessedOn": "2026-12-22",
+      "characters": 10867,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.aes.com/sustainability-impact/people-communities",
+      "resolvedUrl": "https://www.aes.com/sustainability-impact/people-communities",
+      "sha256": "51c9d60f994a3d99a25779aa2a9c36e1e13d0cf865218aa9db6e027e479f5b78",
+      "accessedOn": "2026-12-22",
+      "characters": 13832,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "English Vietnam Ti\u1ebfng Vi\u1ec7t English ENERGY PROJECTS AND COMMUNITY INVESTMENTS Creating a positive impact for our people, partners, and communities"
+        }
+      ],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }

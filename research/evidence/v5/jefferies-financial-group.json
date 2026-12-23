@@ -1,12 +1,34 @@
 {
   "companySlug": "jefferies-financial-group",
-  "status": "retrieval blocked",
-  "sources": [],
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.jefferies.com/#",
+      "resolvedUrl": "https://www.jefferies.com/",
+      "sha256": "33396bc47794151f989d8bdd822b5205bda8e2ee2974c3e4de671c54b44ed4a9",
+      "accessedOn": "2026-12-22",
+      "characters": 17699,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    },
+    {
+      "url": "https://www.jefferies.com/about/sustainability-esg/",
+      "resolvedUrl": "https://www.jefferies.com/about/sustainability-transition/",
+      "sha256": "b155f76f3329f28756782feec61012a2374835d21678dfac88973891ded2db86",
+      "accessedOn": "2026-12-22",
+      "characters": 18325,
+      "candidates": [],
+      "reviewStatus": "unreviewed",
+      "discoveryMethod": "alternate official report link"
+    }
+  ],
   "errors": [
     {
       "url": "https://www.sec.gov/Archives/edgar/data/96223/000009622326000009/jef-20251130.htm",
       "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
     }
   ],
-  "scoringStatus": "requires evidence review"
+  "scoringStatus": "requires evidence review",
+  "alternateSourceAttempts": []
 }
