@@ -1,0 +1,31 @@
+{
+  "companySlug": "mohawk-industries",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/851968/000085196826000011/mhk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/851968/000085196826000011/mhk-20251231.htm",
+      "sha256": "2d33a9af4a6cfe4c376b95b94d65bf2ba53ba79169ca5b1cdedcd4139d89bc89",
+      "accessedOn": "2026-12-22",
+      "characters": 359297,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rce consumption and landfill impact. Mohawk\u2019s Supplier Code of Conduct outlines the Company\u2019s expectations that its vendors align their values"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.mohawkind.com/downloads/Mohawk_2025_Impact_Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.mohawkind.com', port=443): Max retries exceeded with url: /downloads/Mohawk_2025_Impact_Report.pdf (Caused by NameResolutionError(\"HTTPSConnection(hos"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

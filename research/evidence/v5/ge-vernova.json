@@ -1,0 +1,35 @@
+{
+  "companySlug": "ge-vernova",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2025.pdf",
+      "resolvedUrl": "https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2025.pdf",
+      "sha256": "eca1d21baa435548c382f1e307334ebf6aca112f5ce9c20f46a8129662209084",
+      "accessedOn": "2026-12-22",
+      "characters": 522258,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "y future. and is supported by GE Vernova engineers and volunteers education or through ~10,700 30,000 By The Foundation\u2019s approach"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "cs and Leading Goal 3 Innovate toward our 2050 Scope 3 compliance training net zero ambition for use of sold"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ort on Form 10-K, including the \u201cRisk Factors\u201d section limited assurance on enterprise-wide Scope 1 and Scope 2 data and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm (Caused by ConnectTimeoutError(<H"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

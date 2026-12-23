@@ -1,0 +1,35 @@
+{
+  "companySlug": "estee-lauder",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
+      "resolvedUrl": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
+      "sha256": "1bd5a60fb96cd5ebc5215cce0cfea040fea782d0b6e2b232d8ffd8697298c044",
+      "accessedOn": "2026-12-22",
+      "characters": 345935,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "FROM Through our brands and The Est\u00e9e Lauder Companies Charitable Foundation, we continue to support women and girls, with NANCY"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "information technology, of Conduct (CoC) and Supplier Code of Conduct (SCoC). cybersecurity, AI, tax, treasury and legal matters. To read"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "es 78-86. PricewaterhouseCoopers LLP (PwC) performed a limited assurance engagement on certain environmental and social metrics. See PwC\u2019s Report of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1001250/000100125026000041/el-20260630.htm (Caused by NameResolutionError(\"HT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

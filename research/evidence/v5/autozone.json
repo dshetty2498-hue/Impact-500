@@ -1,0 +1,30 @@
+{
+  "companySlug": "autozone",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm",
+      "sha256": "f1ad53e96ec9aff8d71416b53bd175532d292dd193c09f201435761c7e667cb1",
+      "accessedOn": "2026-12-22",
+      "characters": 314318,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "reign Corrupt Practices Act and local anti-bribery and anti-corruption laws, greater difficulty in obtaining and enforcing intellectual property rights, challenges"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "1 1 0000866787 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember us-gaap:OtherAssetsNoncurrent 2026-08-29 0000866787 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember us-gaap:Othe"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

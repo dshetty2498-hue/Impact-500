@@ -1,0 +1,52 @@
+{
+  "companySlug": "microsoft",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+      "resolvedUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+      "sha256": "a341279839a160bda4d081dd6a25b8daca67b090f88f8e783ac9d4d93b4f8844",
+      "accessedOn": "2026-12-22",
+      "characters": 275580,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "through circularity and contracting energy procurement community investment funds. It also supports In 2023, we expanded on this model of"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "negative is a marathon, not standards via our Supplier Code of Conduct. by innovating through circularity and contracting. helping build"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "sha256": "866b554075195a1fc24e0ecc8202eda839e340d800726d21e2ccb41092e48fa8",
+      "accessedOn": "2026-12-22",
+      "characters": 357668,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "em 1A decisions, public policy positions, or corporate philanthropic initiatives. Damage to our reputation or our brands may occur from,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ent provenance, digital replicas, and AI companions. \u2022 Anti-corruption: The Foreign Corrupt Practices Act (\u201cFCPA\u201d) and other anti-corruption laws and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "are evaluated to determine whether we are the primary beneficiary of the VIE, in which case we would be required"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ins accounting and internal control systems to provide reasonable assurance at reasonable cost that assets are safeguarded against loss from"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

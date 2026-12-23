@@ -1,0 +1,26 @@
+{
+  "companySlug": "ingersoll-rand",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
+      "sha256": "77310d7b1b4f74adffc6221e59d002d56aa8fc3621860c9b205b42538095f8aa",
+      "accessedOn": "2026-12-22",
+      "characters": 453500,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ements, international labor laws and work councils and anti-corruption and bribery laws such as the U.S. Foreign Corrupt Practices Act,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

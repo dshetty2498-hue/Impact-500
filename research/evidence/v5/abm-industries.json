@@ -1,0 +1,12 @@
+{
+  "companySlug": "abm-industries",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000077149726000016/abm-20261031.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

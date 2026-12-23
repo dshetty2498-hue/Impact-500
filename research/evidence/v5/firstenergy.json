@@ -1,0 +1,39 @@
+{
+  "companySlug": "firstenergy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000046/fe-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000046/fe-20251231.htm",
+      "sha256": "3fc0526a588aec0191304886f02e5ccf1d7c699c3105226cd5ac315a083aff86",
+      "accessedOn": "2026-12-22",
+      "characters": 900258,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "e now-resolved PUCO proceeding reviewing political and charitable spending and legislative activity in response to the investigation of HB 6."
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s website at www.firstenergycorp.com/responsibility, a Code of Conduct, The Power of Integrity, which applies to all employees, including FirstEnergy\u2019s Chief"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001031296 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001031296 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001031296 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/2026-corporate-responsibility-report.pdf",
+      "error": "('Connection broken: IncompleteRead(7653684 bytes read, 68701503 more expected)', IncompleteRead(7653684 bytes read, 68701503 more expected))"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "galaxy-digital",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000016/glxy-20251231.htm",
+      "sha256": "57fcd688a9e544ce5624a7d055ddf8b0fcabaa37ba2c9e7f03d88a82b4f4fd76",
+      "accessedOn": "2026-12-22",
+      "characters": 840220,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "tract assignments, privacy protection regulations, and anti-corruption rules relating to investors associated with U.S. state or local governments. The Advisers"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "entFundsMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001859392 glxy:SponsoredInvestmentFundsMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-1"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "gned our disclosure controls and procedures to provide reasonable assurance that information we must disclose in reports we file or"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "ferguson-enterprises",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2011641/000201164125000027/ferg-20250731.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/2011641/000201164125000027/ferg-20250731.htm",
+      "sha256": "3b8168145e2bb46ce263231034de256f776e03f9176655a1dde562713956446f",
+      "accessedOn": "2026-12-22",
+      "characters": 346562,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "outlined in our Code of Business Conduct and Ethics (\u201cCode of Conduct\u201d), which sets forth the standards that we expect"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://s201.q4cdn.com/465729859/files/doc_downloads/esg/2025/Ferguson_Sustainability_Report_FY2025.pdf",
+      "error": "('Connection broken: IncompleteRead(3849326 bytes read, 13725141 more expected)', IncompleteRead(3849326 bytes read, 13725141 more expected))"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -747,3 +747,11 @@ Added Valero Energy from its official executive team page, plus reviewed Commons
 - Kept the published v4.2 engine and historical scores intact while the v5.0 evidence audit blocks publication. RESCORE_REPORT.md records the missing inputs and uncalibrated thresholds; research/methodologies/v5-audit.json contains machine-readable results.
 - Updated the shared company profile with a compact score badge, index and industry position, percentile context, scroll-aware navigation, pillar peer comparisons, accessible meters and a sortable industry peer table with profile links and current-company highlighting.
 - Remaining scope: verified v5.0 assessments and calibration, complete indicator evidence views, full profile design requirements, cross-site movement labeling, browser/responsive QA and production publication. No claim of a completed 500-company rescore is made.
+
+## Primary-source collection and profile comparisons
+
+- Added resumable primary-document retrieval across all 500 central company records, with PDF text extraction, source fingerprints, dates, short discovery excerpts and explicit review status. Retrieval and source review are separate steps; generic financial assurance and risk disclosures are not treated as verified CSR outcomes.
+- Added company/industry/index radar comparisons, a compact horizontal fact strip, consistent pillar accents and published cycle history tables to the shared profile.
+- Source discovery results are recorded under research/evidence/v5. These documents do not yet constitute 500 reviewed v5 assessments, and no unsupported new ranking is published.
+
+Collection completed for 500/500 companies: 499 documents retrieved across 438 companies; 62 require alternate sources. Browser QA: 40 profile loads across the four requested widths, no page exceptions or horizontal overflow. Added profile-to-Compare preselection with validated company slugs.

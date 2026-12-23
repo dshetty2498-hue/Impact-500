@@ -1,0 +1,48 @@
+{
+  "companySlug": "packaging-corp-of-america",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2025_Responsibility-Report.pdf",
+      "resolvedUrl": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2025_Responsibility-Report.pdf",
+      "sha256": "72a30aeb55960f3de98f8b8ec0fe6d0ccb8adf057a5711fe60429e76fb7509c9",
+      "accessedOn": "2026-12-22",
+      "characters": 210955,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "at giving back, including food packing activities for charitable organizations and \u201cbuild-a-bike\u201d events where bikes are built and donated to"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "rate Governance section of the PCA website. Ethics and Compliance Training PCA holds ethics, integrity and lawful conduct as essential"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "year marks the first time we have obtained independent limited assurance on our scope 1 and 2 GHG emissions data."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm",
+      "sha256": "0f74b9f0fe8db0a257b9257ae4f242726ad286f5187062c35065b2977867c3cd",
+      "accessedOn": "2026-12-22",
+      "characters": 339091,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000075677 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000075677 us-gaap:ReclassificationOutOfAccumulatedOtherComprehensiveIncomeMember us-gaap:AccumulatedDefinedBen"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

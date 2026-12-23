@@ -1,0 +1,48 @@
+{
+  "companySlug": "lithia-motors",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://cdn.prod.website-files.com/62b89df648d4ea56f4609410/69e924e2084983395429a9bf_1d644fceeb6050d35389fcbbc85a8848_WF80565_LITLGL_2025CSR_cmprsd.pdf",
+      "resolvedUrl": "https://cdn.prod.website-files.com/62b89df648d4ea56f4609410/69e924e2084983395429a9bf_1d644fceeb6050d35389fcbbc85a8848_WF80565_LITLGL_2025CSR_cmprsd.pdf",
+      "sha256": "42d3724c6b7d9b01a86eb9c6b2ea48b6fb19f93969c121fab54e0d771131a667",
+      "accessedOn": "2026-12-22",
+      "characters": 127925,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "oster these relationships with classroom sponsorships, volunteering, donations, and with more specialized knowledge and skill sets. job-shadowing opportunities. Another rapidly"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "tee. Employees can report concerns through a Corporate Whistleblower Hotline, available 24/7 via a third-party provider, ensuring anonymity and multilingual"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1023128/000102312826000015/lad-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1023128/000102312826000015/lad-20251231.htm",
+      "sha256": "811e3f222bc542dd23a3ab3c5d7073a237ef61213b0bb03c7be8e96b8ffb9717",
+      "accessedOn": "2026-12-22",
+      "characters": 366253,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ance with U.S. Foreign Corrupt Practices Act and other anti-corruption laws; \u2022 wage inflation; \u2022 treatment of revenue from international"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "could be significant. Accordingly, we are the primary beneficiary of the trusts and are required to consolidate them. We recognize"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "resideo-technologies",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1740332/000174033226000005/rezi-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1740332/000174033226000005/rezi-20251231.htm",
+      "sha256": "519e412681ba6976ee2968e40c65f966032c652c13e19f94c76a59342d658496",
+      "accessedOn": "2026-12-22",
+      "characters": 351023,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "as embargoes)\u037e tariffs; violations by our employees of anti-corruption laws (despite our efforts to mitigate these risks)\u037e changes in regulations"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "our internal control over financial reporting provided reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

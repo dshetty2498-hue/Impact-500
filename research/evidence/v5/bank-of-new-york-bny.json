@@ -1,0 +1,35 @@
+{
+  "companySlug": "bank-of-new-york-bny",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm",
+      "sha256": "36f18efc1c9134d03b327e86a0437bb9d1e56a70e641ef8985df4718eb3a6ee1",
+      "accessedOn": "2026-12-22",
+      "characters": 249805,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "e Guidelines, Amended and Restated By-laws, Directors\u2019 Code of Conduct and the Charters of the Audit, Finance, Corporate Governance, Nominating"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001390777 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001390777 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001390777 bk:VotingModelEntityPri"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ve disclosure controls and procedures can only provide reasonable assurance of achieving their control objectives. As of Dec. 31, 2025,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.bny.com/assets/corporate/documents/pdf/2025-bny-sustainability-report.pdf",
+      "error": "('Connection broken: IncompleteRead(15243141 bytes read, 46357672 more expected)', IncompleteRead(15243141 bytes read, 46357672 more expected))"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

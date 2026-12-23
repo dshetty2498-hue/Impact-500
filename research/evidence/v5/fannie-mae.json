@@ -1,0 +1,34 @@
+{
+  "companySlug": "fannie-mae",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/fnm-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/310522/000031052226000015/fnm-20251231.htm",
+      "sha256": "a8b6cea5c11e2cb6a2d3617054e01f255009774af46739c65a3d9271e511df27",
+      "accessedOn": "2026-12-22",
+      "characters": 1202196,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "egiving and bereavement leave; paid leave to engage in volunteer activities; and broad mental, physical and financial well-being benefits. In"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "an to hold an annual meeting of stockholders in 2026 . Code of Conduct We have a Code of Conduct"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000310522 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000310522 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000310522 srt:ParentCompanyMember"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tive challenge Internal Audit xxxxxxxxxxx Third Line : Independent assurance Three Lines Model Board of Directors \u2022 Oversees our enterprise"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

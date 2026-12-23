@@ -1,0 +1,30 @@
+{
+  "companySlug": "new-york-life-insurance",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.newyorklife.com/assets/foundation/docs/pdfs/Corporate-Responsibility-Report.pdf",
+      "resolvedUrl": "https://www.newyorklife.com/assets/foundation/docs/pdfs/Corporate-Responsibility-Report.pdf",
+      "sha256": "03e6ca6814e0ebe1b1e15f6e54ad3cb4d3c177fbe4bb1876441ef3fba3a62ab5",
+      "accessedOn": "2026-12-22",
+      "characters": 164136,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ntinues to exceed industry benchmarks. And the 323,900 volunteer hours our people contributed this year in communities across the country"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ompliance with applicable laws and regulations, and an Ethics Hotline is available. Our goal is to resolve complaints promptly and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "provides a faster, easier, and more convenient way for beneficiaries to submit claims and stay informed with instant status updates."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

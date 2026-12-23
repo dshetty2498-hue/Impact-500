@@ -1,0 +1,30 @@
+{
+  "companySlug": "unitedhealth-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+      "sha256": "ef161d646394167d2086ce9033efd02db82a69a86eb3899d1397bdbf29c809fb",
+      "accessedOn": "2026-12-22",
+      "characters": 372260,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "sult of changes in the enforcement of antitrust laws), whistleblower claims (including claims under the False Claims Act or similar"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "care coverage for seniors and other eligible Medicare beneficiaries through the Medicare Advantage program administered by the Centers for Medicare"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

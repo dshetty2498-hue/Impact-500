@@ -1,0 +1,34 @@
+{
+  "companySlug": "visa",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+      "sha256": "921dc9596137f9f0c6f0510c48fe11f2f6af1e90e3fed55ea3ccb293fe150945",
+      "accessedOn": "2026-12-22",
+      "characters": 462329,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ed in fiscal 2026 over the prior year primarily due to charitable contributions to the Visa Foundation in the current"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "business, see Item 1A\u2014Regulatory Risks of this report. Anti-Corruption, Anti-Money Laundering, Anti-Terrorism and Sanctions: We are subject to anti-corruption laws"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "t entities (VIEs) for which the Company is the primary beneficiary. The Company\u2019s investments in VIEs have not been material"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ense designed to promote accountability, oversight and independent assurance across our cybersecurity program. The first line of defense consists of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,16 @@
+{
+  "companySlug": "fiserv",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf",
+      "error": "HTTPSConnectionPool(host='www.fiserv.com', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/798354/000079835426000009/fi-20251231.htm (Caused by NameResolutionError(\"HTT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,48 @@
+{
+  "companySlug": "boeing",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2026-boeing-sustainability-report.pdf",
+      "resolvedUrl": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2026-boeing-sustainability-report.pdf",
+      "sha256": "55e0871de3a0e8fa58ee60ff60f6dff591a314888e27682aab26c558520222f8",
+      "accessedOn": "2026-12-22",
+      "characters": 157621,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ve Council and serves as a member of the political and charitable contributions; corporate sustainability; and key strategic, operational Management"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "evaluates the Resilience Annual Employee Training and Code of Conduct Reaffirmation company\u2019s current and emerging compliance risks, such as those"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "sha256": "d93f36c01d46d0ccc6d1c25747208ff177cad8ae3d03347f98b11176d97e457b",
+      "accessedOn": "2026-12-22",
+      "characters": 494399,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ees are required on an annual basis to sign the Boeing Code of Conduct to reaffirm their commitment to do"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ement, layoff, disability, or death, the executive (or beneficiary) may remain eligible to exercise some or all of their stock"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "united-natural-foods",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/unfi-20260801.htm",
+      "sha256": "cab337eafd293986a869c0a3011c3356c72a306e26d35756c53487987caae95e",
+      "accessedOn": "2026-12-22",
+      "characters": 463896,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ations our associates support through paid time off to volunteer. In fiscal 2026, we launched our Zero Waste Champions Network,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "implemented and continue to develop import/export and anti-corruption compliance programs and processes to comply with applicable laws and regulations governing"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "plans as it relates to our associates who are or were beneficiaries of these plans. In the future, we may"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

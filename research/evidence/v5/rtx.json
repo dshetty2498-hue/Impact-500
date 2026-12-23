@@ -1,0 +1,30 @@
+{
+  "companySlug": "rtx",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+      "sha256": "1a13a6344cbdea55df573a49327dbea23c36761ad81fb176e1bb1fdff5eaca8d",
+      "accessedOn": "2026-12-22",
+      "characters": 606084,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "iffs, taxes, investment, sanctions, exchange controls, anti-corruption, privacy, and cash repatriation. Our international sales are also subject to varying currency,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000101829 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000101829 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000101829 rtx:CommercialAerospace"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

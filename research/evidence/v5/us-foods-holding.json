@@ -1,0 +1,44 @@
+{
+  "companySlug": "us-foods-holding",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.usfoods.com/content/dam/us-foods/platforms/www/pdf/US_Foods_2025_Corporate_Sustainability_Report.pdf#page=15",
+      "resolvedUrl": "https://www.usfoods.com/content/dam/us-foods/platforms/www/pdf/US_Foods_2025_Corporate_Sustainability_Report.pdf#page=15",
+      "sha256": "5640e4ad9e6689f68e64fb045e36c8908f0989de49905d6b1b44c32645c3a4cc",
+      "accessedOn": "2026-12-22",
+      "characters": 194547,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "tal tools, including our associates increased reported volunteer hours by 70%, MOX\u0113\u00ae e-commerce portal, to make these items easier contributing"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ing remedial actions, and any communicated through our Code of Conduct, Cultural us to understand their interests and informs a"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591826000008/usfd-20251227.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1665918/000166591826000008/usfd-20251227.htm",
+      "sha256": "03b7504df75620a1eb34dddfa4940803ab0c8bf3566715605108b628856a86b7",
+      "accessedOn": "2026-12-22",
+      "characters": 376910,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "information required by this item with respect to our Code of Conduct will be included in our 2026 Proxy Statement"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

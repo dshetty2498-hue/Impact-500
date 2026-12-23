@@ -1,0 +1,34 @@
+{
+  "companySlug": "bitgo-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1740604/000174060426000020/btgo-form10xk.htm",
+      "sha256": "576a8de405a11ac89838236ca071398331957765e8625722c54556f7df53bd21",
+      "accessedOn": "2026-12-22",
+      "characters": 814512,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "idity, and adoption. If a malicious actor or botnet (a volunteer or hacked collection of computers controlled by networked software"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "or additional information. Prohibitions on Bribery and Anti-corruption We are subject to regulations imposed by the Foreign Corrupt Practices Act"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rator, options shall not be transferable other than by beneficiary designation, will or the laws of descent and distribution and,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "possessed an appropriate level of expertise to provide reasonable assurance that transactions were being appropriately recorded and disclosed, including evaluating"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

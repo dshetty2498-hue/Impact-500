@@ -1,0 +1,30 @@
+{
+  "companySlug": "ryder-system",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000007/r-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000007/r-20251231.htm",
+      "sha256": "fd9ca904c09da33a7fbdd62873b240024cb0bdddc7ee5a7aad3946d15294f437",
+      "accessedOn": "2026-12-22",
+      "characters": 414412,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "r warehouse associates also receive regular safety and compliance training that is specific to their location. As of December 31,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ies (VIEs) where Ryder is determined to be the primary beneficiary in accordance with generally accepted accounting principles in the"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

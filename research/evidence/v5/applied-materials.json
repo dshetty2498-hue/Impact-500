@@ -1,0 +1,26 @@
+{
+  "companySlug": "applied-materials",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "sha256": "56695fa7a41f007d8f15dc3a176190a12f32a4943c9fabaee279cf28003e7d14",
+      "accessedOn": "2026-12-22",
+      "characters": 319870,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rights, privacy, data protection and localization, and anti-corruption. See \u201cRisk Factors \u2013 Legal, Compliance and Other Risks \u2013 We are"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "We recognize this investment tax credit when there is reasonable assurance that we will qualify for the credit and the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

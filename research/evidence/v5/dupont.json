@@ -1,0 +1,35 @@
+{
+  "companySlug": "dupont",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000013/dd-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1666700/000166670026000013/dd-20251231.htm",
+      "sha256": "aa45a7d98b1f72c7f58a553329968ee858859bb79d5c37330d644863752a8ec2",
+      "accessedOn": "2026-12-22",
+      "characters": 607475,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "n-U.S. laws and regulations including those related to anti-corruption, anti-bribery, global trade, trade sanctions, anti-trust, anti-money laundering laws, anti-slavery and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "entities (\"VIEs\") in which the Company is the primary beneficiary due to the Company's power to direct the VIEs significant"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "viewed periodically by the plans' actuaries to provide reasonable assurance that there will be adequate funds for the payment of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2026Sustainability/DuPont_2026SustainabilityReport.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

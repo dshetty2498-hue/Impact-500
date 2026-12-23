@@ -1,0 +1,44 @@
+{
+  "companySlug": "performance-food-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://files.uniform.global/p/OPOHFNqaTyOCPyaHz5PXPg/Y435qNP2RCOQbhb3lBImIQ-PFG_Sustainability-Report-2025_FINAL.pdf",
+      "resolvedUrl": "https://files.uniform.global/p/OPOHFNqaTyOCPyaHz5PXPg/Y435qNP2RCOQbhb3lBImIQ-PFG_Sustainability-Report-2025_FINAL.pdf",
+      "sha256": "35ea99b87ccc3b9b26d01d62bfa773959345b5a7f602b90e38bc865c4fe97839",
+      "accessedOn": "2026-12-22",
+      "characters": 107511,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "creating safe, supportive workplaces reflected in our Code of Conduct and embedded across our value chain, from sourcing and logistics"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "cute) framework. For distribution center associates, \u2022 Program evaluation and continuous improvement, informed by topics include ergonomics, material handling, and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1618673/000119312526346886/pfgc-20260627.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1618673/000119312526346886/pfgc-20260627.htm",
+      "sha256": "7bab3e1121389c8fdbb505b8c0040f037f0a2dbceec37d1acbb415cb4facd39f",
+      "accessedOn": "2026-12-22",
+      "characters": 381724,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "them for future growth. By reviewing strategic needs, compliance training requirements, and associate engagement survey data, we create and implement"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,22 @@
+{
+  "companySlug": "qvc-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000004/qvc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000004/qvc-20251231.htm",
+      "sha256": "2676bbee4e922e618f2cbb1d0cba787644579ffb46579019e7bd529dc21f4646",
+      "accessedOn": "2026-12-22",
+      "characters": 445755,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "ures were effective as of December 31, 2025 to provide reasonable assurance that information required to be disclosed in its"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

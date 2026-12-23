@@ -1,0 +1,52 @@
+{
+  "companySlug": "j-m-smucker",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.jmsmucker.com/assets/jmsmucker/news-stories/corporate-publications/2026-corporate-impact-report.pdf",
+      "resolvedUrl": "https://www.jmsmucker.com/assets/jmsmucker/news-stories/corporate-publications/2026-corporate-impact-report.pdf",
+      "sha256": "2324c24469220ce75a3deb5fbb76dcf4c54aa5957f68ed16b2c6f91bb6b23c6b",
+      "accessedOn": "2026-12-22",
+      "characters": 106163,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "employees are supported through professional employee volunteer hours in 2025, supporting important 90% of U.S. households development, benefits, and well-being"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "wavering dedication to ethical and our Global Supplier Code of Conduct and responsible practices across our supply chain Responsible Sourcing"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ally different measurements. the examination to obtain reasonable assurance about whether The precision of different measurement techniques may also vary."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000050/sjm-20260430.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/91419/000009141926000050/sjm-20260430.htm",
+      "sha256": "a1ff2cb0a4dfb740ba45123f605763dc6eeade5cda688d5b0595f6a72b9c7178",
+      "accessedOn": "2026-12-22",
+      "characters": 429936,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "passionate. One way we do this is through our Company Matching Gift Program, which gives employees the opportunity to donate"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ailers, health, safety, data privacy and security, and anti-corruption, as well as environmental policies relating to climate change, regulating greenhouse"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ed. Our internal control system is designed to provide reasonable assurance that we have the ability to record, process, summarize,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

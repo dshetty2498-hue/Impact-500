@@ -1,0 +1,48 @@
+{
+  "companySlug": "general-dynamics",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://assets.ctfassets.net/cvtx8nff3lgl/5j0fuKyvL02Z5j3rJAeYI9/d13098ecf3f87be0d2c108d743022502/GD_2026_Sustainability_Report.pdf",
+      "resolvedUrl": "https://assets.ctfassets.net/cvtx8nff3lgl/5j0fuKyvL02Z5j3rJAeYI9/d13098ecf3f87be0d2c108d743022502/GD_2026_Sustainability_Report.pdf",
+      "sha256": "17f30daff6bd32f0daa0c8a81ede4b0724b987a2a8eae07177a230716b618543",
+      "accessedOn": "2026-12-22",
+      "characters": 107414,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "rticipation in social welfare organizations, promoting volunteerism, and undertaking initiatives to mitigate our environmental impact. 10 Governance Expeditionary Sea Base"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "access to a model customers and/or suppliers. supplier Code of Conduct, a small-business tool kit and networking opportunities within the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+      "sha256": "0a280c4eb88997f478a754d3f6e5cae21b51a5ad8e7379ce6cf0c11dcc839b07",
+      "accessedOn": "2026-12-22",
+      "characters": 334271,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rs, the Foreign Corrupt Practices Act (FCPA) and other anti-corruption laws, and the International Traffic in Arms Regulations (ITAR). An"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ax-advantaged accounts, primarily Voluntary Employees\u2019 Beneficiary Association (VEBA) trusts, to fund the obligations for some of our other post-retirement benefit"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

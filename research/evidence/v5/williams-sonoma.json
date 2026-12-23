@@ -1,0 +1,26 @@
+{
+  "companySlug": "williams-sonoma",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000059/wsm-20260201.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/719955/000071995526000059/wsm-20260201.htm",
+      "sha256": "db8e4117fe3fb07e77863c3ec35d59b05f915bc4ce6f5642f9224f987e7a2da4",
+      "accessedOn": "2026-12-22",
+      "characters": 287453,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ive program; long-term equity awards; paid time off to volunteer; and matching donations to qualifying nonprofit organizations. As we strive"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "is based upon certain assumptions and can provide only reasonable assurance that the objectives of the control system will be"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

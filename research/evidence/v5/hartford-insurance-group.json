@@ -1,0 +1,30 @@
+{
+  "companySlug": "hartford-insurance-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000012/hig-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/874766/000087476626000012/hig-20251231.htm",
+      "sha256": "88462d6c1df2af4a382c4f76f910be55a7056f2185d6a04212a239ee8c2fd838",
+      "accessedOn": "2026-12-22",
+      "characters": 1095304,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "results through education, networking, mentorship and volunteer opportunities. As of December 31, 2025, over 60% of employees were members of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000874766 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000874766 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0000874766 us-gaap:Collateraliz"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

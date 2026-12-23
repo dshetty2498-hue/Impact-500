@@ -1,0 +1,44 @@
+{
+  "companySlug": "expeditors-intl-of-washington",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.expeditors.com/media/x3qfhcs4/expeditorssustainabilityreport2025.pdf",
+      "resolvedUrl": "https://www.expeditors.com/media/x3qfhcs4/expeditorssustainabilityreport2025.pdf",
+      "sha256": "f1dddd1f9edc348501bd172655e82ddc9e39ae807004ec54d18d3805385adfff",
+      "accessedOn": "2026-12-22",
+      "characters": 100759,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ter Employees About Expeditors Community Involvement & Charitable Giving Culture Service Provider Recognition About this Report Security, Health, and Safety"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "bour Organization\u2019s Declaration (ILO) on Fundamental \u2022 Anti-Corruption Principles and Rights at Work, the \u2022 Code of Business Conduct International"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/746515/000119312526071569/expd-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/746515/000119312526071569/expd-20251231.htm",
+      "sha256": "b4de8cb4dfd72dc1f30f30279adc0d050251c1c66a804034aaf72c797486f362",
+      "accessedOn": "2026-12-22",
+      "characters": 274437,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "y inability to safeguard our operations or comply with anti-corruption laws and trade compliance regulations would adversely impact our reputation"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance to our management and Board of Directors regarding the reliability"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,48 @@
+{
+  "companySlug": "conocophillips",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf",
+      "resolvedUrl": "https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf",
+      "sha256": "0f48965648ecca2f8aed404eb212ae50d62c7f87cbbf4ecae19ebc3e8a3c6e07",
+      "accessedOn": "2026-12-22",
+      "characters": 217887,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "y. \u2022 Political/regulatory risk management. \u2022 Corporate philanthropy and corporate reputation. Sustainability is a standing agenda item at PPSC meetings"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "key topics including business ethics, competition law, anti-corruption, gifts and entertainment, conflicts of interest and political involvement. All new employees"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ISSB IFRS S2 and SASB. LRQA Inc. provided independent limited assurance of the 2025 data for the GHG metrics in"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+      "sha256": "410057cff40ec009c1719028c4004804d282c9bae921b9fe3b006e54d9b16d80",
+      "accessedOn": "2026-12-22",
+      "characters": 573533,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "e, variable interest entities where we are the primary beneficiary. The equity method is used to account for investments in"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "llips\u2019 internal control system was designed to provide reasonable assurance to the company\u2019s management and directors regarding the preparation and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,52 @@
+{
+  "companySlug": "emerson-electric",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/1060/9800/document/Emerson+2025+Sustainability+Report.pdf",
+      "resolvedUrl": "https://ir.emerson.com/_assets/_0e9bdb9dd1e23e4c710e0d99c762acc5/emerson/db/1060/9800/document/Emerson+2025+Sustainability+Report.pdf",
+      "sha256": "c27af4ba4c4234a90ea86abaed1c29d5f80b4aa53bd42057f2311fa05bf2ae73",
+      "accessedOn": "2026-12-22",
+      "characters": 331372,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ing the next unique generation of big thinkers and our charitable and goodwill outreach efforts. in work that is relevant"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "people remain the driving force behind our conduct and anti\u2011corruption, improving processes In 2025, we supported a broad range of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ions. In addition, an independent third party provides limited assurance verification for our Scope 1 and 2 emissions totals (as"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+      "sha256": "0e147f100c4581311d0de83ca6a9e2ca3c0e4ef2c746a1ba7a4e293bd55cbb65",
+      "accessedOn": "2026-12-22",
+      "characters": 330698,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ustment (0.15) 0.05 (0.01) IEEPA tariff refunds net of charitable trust contribution \u2014 \u2014 (0.12) Discrete taxes (0.10) 0.06 0.05"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s, regulations and policies, including laws related to anti-corruption, anti-bribery, export and import compliance, anti-trust and money 9 laundering, due"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ccounting controls. This system is designed to provide reasonable assurance that assets are safeguarded and transactions are executed in accordance"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "costco-wholesale",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:6df027a5-f17a-463d-83d7-221313ee3a8d/original/as/costco-sustainability-report-2025.pdf",
+      "resolvedUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:6df027a5-f17a-463d-83d7-221313ee3a8d/original/as/costco-sustainability-report-2025.pdf",
+      "sha256": "863dc746e3b3e36eda04c1b437309276e9264bbc0f329966159ae34461e48228",
+      "accessedOn": "2026-12-22",
+      "characters": 270923,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": ".................................... 6 Communities and Charitable Reports. ..................................................... 81 Forests and Land Stewardship.................. 39 Strategy....."
+        },
+        {
+          "category": "conduct",
+          "excerpt": "l levels of our managers and supervisors, and includes ethics hotline available globally in multiple leadership team to ensure they"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

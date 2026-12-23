@@ -1,0 +1,26 @@
+{
+  "companySlug": "celanese",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1306830/000130683026000031/ce-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1306830/000130683026000031/ce-20251231.htm",
+      "sha256": "212f6f236d7b2b982485e115940685af493b91d2396ea37beccadcf514b966a2",
+      "accessedOn": "2026-12-22",
+      "characters": 511674,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001306830 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0001306830 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001306830 us-gaap:Vari"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ntrol over financial reporting is a process to provide reasonable assurance regarding the reliability of our financial reporting for external"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "synchrony",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/syf-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000006/syf-20251231.htm",
+      "sha256": "3febb524fa3fb251c1e083b204db89d3650d73b145ce3575a2cd32c9b5055aff",
+      "accessedOn": "2026-12-22",
+      "characters": 647246,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "t,\u201d \u201cElection of Directors,\u201d \u201cGovernance Principles,\u201d \u201cCode of Conduct\u201d and \u201cCommittees of the Board of the Directors\u201d in our definitive"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001601712 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0001601712 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-01-01 2024-12-31 0001601712 u"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

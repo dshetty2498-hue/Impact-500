@@ -1,0 +1,31 @@
+{
+  "companySlug": "mastec",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.mastec.com/user_area/content_media/raw/MasTec-Sustainability-Report-2021-122021.pdf",
+      "resolvedUrl": "https://www.mastec.com/user_area/content_media/raw/MasTec-Sustainability-Report-2021-122021.pdf",
+      "sha256": "8e2b7487c8de3970d287a4fc19d5aa88f357e73e447335bda558f83dd966dfc0",
+      "accessedOn": "2026-12-22",
+      "characters": 125304,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "are active in our local communities and participate in charitable giving, community outreach and community building programs, including disaster relief"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "liance with insider trading policies, anti-bribery and anti-corruption guidelines and the Foreign Corrupt Practices Act. Our Code of Business Conduct"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/15615/000001561526000020/mtz-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/15615/000001561526000020/mtz-20251231.htm (Caused by NameResolutionError(\"HTT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

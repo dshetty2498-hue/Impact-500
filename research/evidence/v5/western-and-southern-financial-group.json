@@ -1,0 +1,12 @@
+{
+  "companySlug": "western-and-southern-financial-group",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.westernsouthern.com/-/media/files/wsfg/2025-corporate-responsibility-report.pdf?rev=8d51f9d208f7434cb688949b5265a735",
+      "error": "HTTPSConnectionPool(host='www.westernsouthern.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

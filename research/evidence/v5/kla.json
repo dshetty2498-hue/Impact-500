@@ -1,0 +1,31 @@
+{
+  "companySlug": "kla",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+      "sha256": "51a24d09806437c04fa1e9334c034e4fc7ea8ae93e37bff547c70700ac574da9",
+      "accessedOn": "2026-12-22",
+      "characters": 497327,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "not limited to, laws, rules and regulations related to anti-corruption, antitrust, data privacy requirements, employment, environmental, foreign exchange controls, health"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "its. Government assistance is recognized when there is reasonable assurance that (1) the Company will comply with relevant conditions, such"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.kla.com/wp-content/uploads/KLA-2026-CDP-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.kla.com', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

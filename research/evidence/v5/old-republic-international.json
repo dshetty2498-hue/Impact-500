@@ -1,0 +1,30 @@
+{
+  "companySlug": "old-republic-international",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000008/ori-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000008/ori-20251231.htm",
+      "sha256": "7b90d7dce007de54c88079dfbaa24ce55b60ca37efbe1fdcd08fbf7487ea1c65",
+      "accessedOn": "2026-12-22",
+      "characters": 428327,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "opportunities to interact with industry, professional, charitable, and community organizations. \u2022 Planning Ahead \u2013 Offering the right compensation and benefit"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "t its long-term obligations to policyholders and their beneficiaries. To achieve these objectives, adherence to insurance risk management principles is"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "gular stress tests of the investment portfolio to gain reasonable assurance that periodic downdrafts in market prices do not undermine"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

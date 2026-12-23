@@ -1,0 +1,31 @@
+{
+  "companySlug": "expand-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/895126/000089512626000011/exe-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/895126/000089512626000011/exe-20251231.htm",
+      "sha256": "35550d3bc58ba6ed59b7a64b48c57b756b190b332b8fafea158cb720e7beea1e",
+      "accessedOn": "2026-12-22",
+      "characters": 455442,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "variable interest entities in which we are the primary beneficiary. We consolidate subsidiaries in which we hold, directly or indirectly,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.expandenergy.com/download/2025-sustainability-report/?wpdmdl=18256",
+      "error": "HTTPSConnectionPool(host='www.expandenergy.com', port=443): Max retries exceeded with url: /download/2025-sustainability-report/?wpdmdl=18256 (Caused by NameResolutionError(\"HTTPSC"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

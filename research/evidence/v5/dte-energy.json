@@ -1,0 +1,48 @@
+{
+  "companySlug": "dte-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/dte-impact-and-news/our-impact/2024ESGReport.pdf",
+      "resolvedUrl": "https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/dte-impact-and-news/our-impact/2024ESGReport.pdf",
+      "sha256": "51fb5490cd4cdd3cf26fbdd90d7976e476413db16f4a17e3a304a13fccd8c889",
+      "accessedOn": "2026-12-22",
+      "characters": 225036,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "r diversity 21 Task Force on Climate-related Financial Volunteerism 21 Disclosures (TCFD) Report 62 Table of contents 2024 DTE Sustainability"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "vocacy A cleaner and sustainable natural gas supply 11 Code of conduct 20 Organizations 54 Water management 11 Supplier safety"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/936340/000093634026000054/dte-20251231.htm",
+      "sha256": "c86476a88fc59efb3429660860490ce1e209840d91c238d348a38ead3de60056",
+      "accessedOn": "2026-12-22",
+      "characters": 638779,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "yforwardsStateAndLocalMember 2024-12-31 0000936340 dte:CharitableContributionsCarryforwardMember 2025-12-31 0000936340 dte:CharitableContributionsCarryforwardMember 2024-12-31 0000936340 dte:DTEE"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000936340 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000936340 dte:DTEElectricMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000936340 u"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ure controls and procedures are effective in providing reasonable assurance that information required to be disclosed by DTE Energy in"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

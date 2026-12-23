@@ -1,0 +1,40 @@
+{
+  "companySlug": "avery-dennison",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/csr-report-2026-publication.pdf",
+      "resolvedUrl": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/csr-report-2026-publication.pdf",
+      "sha256": "558ce6074bfef02175c8cfb6eff8fe92ec0daf3db6cfb7c838f269ca0787ef5c",
+      "accessedOn": "2026-12-22",
+      "characters": 7615,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ishes Granting Wishes is an employee-driven giving and volunteer program that empowers employees globally to identify local NGOs to receive"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000015/avy-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000015/avy-20251231.htm",
+      "sha256": "fdbada6cecc389a4f1cac5ae63a67ad1bca7535ed97f04cc604861545ef021fe",
+      "accessedOn": "2026-12-22",
+      "characters": 381327,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "proceedings, including with respect to compliance and anti-corruption, environmental, health and safety, and trade compliance \u2022 Other Financial Matters \u2014"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

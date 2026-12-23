@@ -1,0 +1,30 @@
+{
+  "companySlug": "johnson-and-johnson",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+      "sha256": "0b1d97c259458302c5bb54b8bf53818ae795715899c4ac03a745d84e90a0e3c8",
+      "accessedOn": "2026-12-22",
+      "characters": 519748,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "onal business practices require strict compliance with anti-corruption standards and certain prohibitions with respect to payments to any foreign government"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "te on behalf of Medicare, Medicaid, and private sector beneficiaries, in part due to continued consolidation among healthcare providers, could"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

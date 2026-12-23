@@ -1,0 +1,30 @@
+{
+  "companySlug": "amgen",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+      "sha256": "e31bc4d4a70b6244a6b796f42e7e6362515e8e53d4164744bece7382e051ad48",
+      "accessedOn": "2026-12-22",
+      "characters": 697250,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ain allegations relating to our support of independent charitable organizations that provide patients with financial assistance to access their medicines"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "January 1, 2024, Medicare Part D was redesigned to cap beneficiary out-of-pocket costs and reduce Federal reinsurance in the catastrophic"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "atter how well designed and operated, can provide only reasonable assurance of achieving the desired control objectives, and in reaching"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

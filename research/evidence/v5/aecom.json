@@ -1,0 +1,39 @@
+{
+  "companySlug": "aecom",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
+      "sha256": "f9e9aff91ab717b813084c1cab599992162a942c97e18db16ec3e11b5e46f53a",
+      "accessedOn": "2026-12-22",
+      "characters": 407973,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ic nonprofit partnerships, pro-bono work, skills-based volunteering and philanthropy, our corporate responsibility platform is focused on delivering access to safe"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "stigations, criminal prosecution, civil fraud actions, whistleblower lawsuits, and other legal actions and liabilities to which purely private sector companies"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-09-30 0000868857 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-09-30 0000868857 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-09-30 0000868857 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://aecom.com/wp-content/uploads/documents/reports/2026/AECOM_2026_Sustainability_Report.pdf",
+      "error": "Document retrieval exceeded 45 seconds"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

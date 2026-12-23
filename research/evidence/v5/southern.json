@@ -1,0 +1,30 @@
+{
+  "companySlug": "southern",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm",
+      "sha256": "556da635289565b62c5bcebe238047191fc7b730e7e688807eaa510b8aa5c191",
+      "accessedOn": "2026-12-22",
+      "characters": 1664709,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "red to 2024 primarily due to a $40 million increase in charitable donations at the traditional electric operating companies, primarily"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "HoldingsILPMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember so:SouthernPowerMember 2025-12-31 0000092122 so:SPSolarHoldingsILPMember us-gaap:VariableInterestEntityPrimaryBeneficiaryM"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

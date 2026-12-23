@@ -1,0 +1,34 @@
+{
+  "companySlug": "hertz-global-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1657853/000165785326000008/htz-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1657853/000165785326000008/htz-20251231.htm",
+      "sha256": "e3531455607ca7bb6a1d7c28ff7323dd2c7bc167703b47caac99de9316ee593f",
+      "accessedOn": "2026-12-22",
+      "characters": 681572,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "communities where we work, live and serve through our charitable giving and volunteer programs. Our Business Governance We are committed"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "risk of a violation or alleged violation of applicable anti-corruption or anti-bribery laws, and our ability to repatriate cash from"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "CorporationMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001657853 htz:TheHertzCorporationMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "plement required new or improved controls that provide reasonable assurance of the reliability of the financial reporting and preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

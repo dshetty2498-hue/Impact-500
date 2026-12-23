@@ -1,0 +1,26 @@
+{
+  "companySlug": "paramount-skydance",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000011/psky-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000011/psky-20251231.htm",
+      "sha256": "3474bc9dd24d35c8c6318f1c62c9076449094ee599a97282d1964d55358819c6",
+      "accessedOn": "2026-12-22",
+      "characters": 588026,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0002041610 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0002041610 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0002041610 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "he transactions and disposition of assets; (b) provide reasonable assurance that transactions are recorded as necessary to permit preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

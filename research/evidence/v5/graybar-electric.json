@@ -1,0 +1,17 @@
+{
+  "companySlug": "graybar-electric",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/205402/000020540226000018/c402-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/205402/000020540226000018/c402-20251231x10k.htm",
+      "sha256": "5e480f69e486d4b2f8d966106de546fe81314847fe4238c386e238508db21d9d",
+      "accessedOn": "2026-12-22",
+      "characters": 11225,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

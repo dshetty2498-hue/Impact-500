@@ -1,0 +1,30 @@
+{
+  "companySlug": "american-financial-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1042046/000104204626000010/afg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1042046/000104204626000010/afg-20251231.htm",
+      "sha256": "72eadda03c42db7effd534c9b81f79bd72e2550d2825933ae7c0cd4cec1e9aa5",
+      "accessedOn": "2026-12-22",
+      "characters": 496384,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "and market conduct regulations, including Solvency II; anti-corruption and anti-terrorist financing guidelines, laws and regulations; various privacy, insurance, tax, tariff,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001042046 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001042046 us-gaap:SubordinatedDebtObligationsMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 202"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tive internal controls and procedures can only provide reasonable assurance of achieving their control objectives. Based on AFG\u2019s evaluation, management"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

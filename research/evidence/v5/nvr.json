@@ -1,0 +1,26 @@
+{
+  "companySlug": "nvr",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/906163/000090616326000018/nvr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/906163/000090616326000018/nvr-20251231.htm",
+      "sha256": "99a6541a48444348d37e6f182254b71a96f76384dd485932262dbc1941099e5d",
+      "accessedOn": "2026-12-22",
+      "characters": 239159,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000906163 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000906163 nvr:RawGroundContractsVariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000906163 2025-0"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ures as of December 31, 2025 were effective to provide reasonable assurance that information required to be disclosed in our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

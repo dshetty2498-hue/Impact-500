@@ -1,0 +1,34 @@
+{
+  "companySlug": "dow",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178826000018/dow-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1751788/000175178826000018/dow-20251231.htm",
+      "sha256": "7a7b4b578346f0be4f0c5b5bf0d87de7640d3b50f3a49e7acbd21b3099c1ad94",
+      "accessedOn": "2026-12-22",
+      "characters": 698842,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "empowered to accelerate positive social change through volunteerism. Guided by the passion of its people, powerful partnerships and a commitment"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "be compromised and are the foundation of the Company's Code of Conduct. The Company is dedicated to employee health and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001751788 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0001751788 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001751788 us-gaap:Vari"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

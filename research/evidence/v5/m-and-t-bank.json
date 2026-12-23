@@ -1,0 +1,52 @@
+{
+  "companySlug": "m-and-t-bank",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.mtb.com/about-us/protecting-environment/sustainability-report#planet",
+      "resolvedUrl": "https://www.mtb.com/about-us/protecting-environment/sustainability-report#planet",
+      "sha256": "a6938f02c3b4e1eb11bbe2d74def9150c2c99cbacdb7ed0cc11e81a963030c5c",
+      "accessedOn": "2026-12-22",
+      "characters": 9370,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nated in SBA FY 2025, totaling $294.0 million ~194,000 volunteer hours reported by M&T employees $6.9 billion committed in social"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "lations > Sustainability Bonds > Employee Data Table > Code of Conduct & Business Ethics > Antitrust Policy and Anti-bribery"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "urance Statement We engaged a third party to perform a limited assurance engagement over certain greenhouse gas (GHG) emissions and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm",
+      "sha256": "8019025a6e1a2e8c998c10920f4fcbc5d4418d6ff1a8de1bedb956406a2c2fe7",
+      "accessedOn": "2026-12-22",
+      "characters": 699721,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "communities through the allotment of 40 hours of paid volunteer time each year. M&T employees volunteer thousands of hours and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "mtb:MTBankMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000036270 mtb:MTBankMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000036270 mtb:MA"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

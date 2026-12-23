@@ -1,0 +1,52 @@
+{
+  "companySlug": "cleveland-cliffs",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_372d519d45d4296805520e0873025638/clevelandcliffs/files/pages/clevelandcliffs/db/1149/description/2026+Documents/CLF_SustainabilityReport_2025.pdf",
+      "resolvedUrl": "https://d1io3yog0oux5.cloudfront.net/_372d519d45d4296805520e0873025638/clevelandcliffs/files/pages/clevelandcliffs/db/1149/description/2026+Documents/CLF_SustainabilityReport_2025.pdf",
+      "sha256": "8e48d54ac61bc81ee2da38aa76aee2a28726b6d39fc39331a3aa9120d77a5f6d",
+      "accessedOn": "2026-12-22",
+      "characters": 84532,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "s our host communities. The collections are Giving and Matching Gift Program and a college donated to local food banks"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ded to the Board of Directors via documentation on our code of conduct annually, and the Audit Committee. 100% of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the review to obtain limited assurance about whether any material modifications should be made"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000025/clf-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000025/clf-20251231.htm",
+      "sha256": "d1e38b45e85ce568f7aca6ac2b33fdcb1bfd5ccf7573e9dbe3e728a07b27cde0",
+      "accessedOn": "2026-12-22",
+      "characters": 564560,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "to satisfy our operational, employment, environmental, charitable or other undertakings made to the Canadian government. If one or more of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "eMiddletownMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0000764065 clf:SunCokeMiddletownMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-0"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,39 @@
+{
+  "companySlug": "darden-restaurants",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/dri-20260531.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000025/dri-20260531.htm",
+      "sha256": "3f9d8c62cff5554b6b441219def3b759b86c60cfb660f57034977080d5051e34",
+      "accessedOn": "2026-12-22",
+      "characters": 363657,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ks to bring this spirit of service to life through its philanthropic support of charitable organizations across the country and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "the PCI Security Standards Council. We are subject to anti-corruption laws in the United States and in the international jurisdictions"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "fe insurance or TOLI). The trust is the owner and sole beneficiary of the TOLI policies. The policies were purchased"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "C provided statements of third-party verification to a limited assurance level for the above stated values for fiscal years 2026,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.darden.com/wp-content/uploads/2026/08/DRI-2026-Impact-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.darden.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/08/DRI-2026-Impact-Report.pdf (Caused by NameResolutionError(\"HTTPSCon"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

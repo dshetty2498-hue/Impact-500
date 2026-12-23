@@ -1,0 +1,56 @@
+{
+  "companySlug": "merck",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/08/PurposeforProgressMerckImpactReport2025-2026.pdf",
+      "resolvedUrl": "https://www.merck.com/wp-content/uploads/sites/124/2026/08/PurposeforProgressMerckImpactReport2025-2026.pdf",
+      "sha256": "834321533a9d16b04cf063ebb3c297c3239b96b84ce4234a765c7829e19342b3",
+      "accessedOn": "2026-12-22",
+      "characters": 418065,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "panion animal species. We regularly communicate on the Philanthropy page on our corporate website. environments are conducive to ethical business"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "havior (pages 97-100, \u2022 Labor practices \u2022 Transparency Code of Conduct & Compliance) \u2022 Business model resilience \u2022 Waste and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "* (a) We engaged an external third-party to perform a limited assurance engagement over select 2025 GHG emissions metrics. Scope"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "sha256": "442feca56a8c9b401d8a6944e8d62c95ce096dd5665b0ec5ab0f633a9fe8878b",
+      "accessedOn": "2026-12-22",
+      "characters": 788873,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "es. In addition, through social investments, including philanthropic programs and impact investing, Merck is helping to strengthen health systems and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "males 9-45 years of age. Furthermore, the government's anti-corruption campaign, particularly the increased number of inspections and audits, could substantially"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "te on behalf of Medicare, Medicaid, and private sector beneficiaries, have contributed to pricing pressure. In several international markets, government-mandated"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

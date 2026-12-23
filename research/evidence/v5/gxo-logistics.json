@@ -1,0 +1,52 @@
+{
+  "companySlug": "gxo-logistics",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://gxo.com/wp-content/uploads/2026/08/2025-Impact-Report.pdf",
+      "resolvedUrl": "https://gxo.com/wp-content/uploads/2026/08/2025-Impact-Report.pdf",
+      "sha256": "bb0df96c333c0b111b52f603e43d9ca0b8c428fd75c20aeffa342ab2c0d70f56",
+      "accessedOn": "2026-12-22",
+      "characters": 233214,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "d of 2025, 88 sites listed items, our sites, employees volunteer for beach cleanups recycling outcomes and maximize rebate and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ance, working conditions that respect labor protecting whistleblowers, and rights and protect team members from maintaining compliance with laws and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ional regulations. associated with operations received limited assurance from external auditors. HOME ENVIRONMENT SOCIAL GOVERNANCE \u00a9GXO Logistics, Inc. 2025 Impact"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1852244/000185224426000007/gxo-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1852244/000185224426000007/gxo-20251231.htm",
+      "sha256": "25cfd72ca78cc59d1a8dd8602dbb5c59e84839f34c4b24cd495c77a230c2af00",
+      "accessedOn": "2026-12-22",
+      "characters": 278223,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "reign Corrupt Practices Act and other anti-bribery and anti-corruption statutes. Environmental Sustainability Environmental sustainability is a key pillar of our"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ble interest entities where the Company is the primary beneficiary. The Company has eliminated intercompany accounts and transactions. Certain amounts"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

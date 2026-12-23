@@ -1,0 +1,30 @@
+{
+  "companySlug": "aramark",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1584509/000158450926000160/cik0-20261002.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1584509/000158450926000160/cik0-20261002.htm",
+      "sha256": "d6fa04d71d1f70743e0d3e21553ecdc33bb854c082e4d1ed85e82314caf009ca",
+      "accessedOn": "2026-12-22",
+      "characters": 446371,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "d the world. In fiscal 2026, more than 7,000 employees volunteered to host and participate in over 400 service projects"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ms and cost and accounting principles; \u2022 false claims, whistleblowers and consumer protection; \u2022 environmental protection and environmental sustainability matters,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "by this report, are functioning effectively to provide reasonable assurance that the information required to be disclosed by us in"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

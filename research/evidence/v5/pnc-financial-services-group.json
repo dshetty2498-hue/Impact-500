@@ -1,0 +1,35 @@
+{
+  "companySlug": "pnc-financial-services-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf",
+      "resolvedUrl": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf",
+      "sha256": "d2292af7bd5c9484109bccd9752ab5646e2be2a4db8ec401cbea9d3678eb02d1",
+      "accessedOn": "2026-12-22",
+      "characters": 284687,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "esponsible use of AI through the establishment At PNC, community investment isn\u2019t separate Like education, homeownership is a powerful supplier,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "k management, see pages 27 to comply with our Supplier Code of Conduct \u2022 Partnerships and 29. (Supplier Code). The"
+        },
+        {
+          "category": "assurance",
+          "excerpt": ", an accredited California Lead GHG Verifier, provided limited assurance of PNC\u2019s GHG emissions inventory (Scope 1, Scope 2 and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/pnc-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

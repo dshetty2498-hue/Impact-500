@@ -1,0 +1,26 @@
+{
+  "companySlug": "borgwarner",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/908255/000090825526000011/bwa-20251231.htm",
+      "sha256": "f35a5930c7b6cbdaf6e8c1cffe7c4d72312d64c5c34b2936b8d46657ab6e93a8",
+      "accessedOn": "2026-12-22",
+      "characters": 513284,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ws such as the Foreign Corrupt Practices Act and other anti-corruption laws could adversely affect our business. We have internal"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

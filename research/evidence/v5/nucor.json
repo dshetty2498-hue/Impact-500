@@ -1,0 +1,39 @@
+{
+  "companySlug": "nucor",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://nucor.com/sustainability/#reports",
+      "resolvedUrl": "https://nucor.com/sustainability/#reports",
+      "sha256": "5cab4d30636e9b2a7b57977fe8f65994a05f10c1d0f936820f33aa1f990db0ad",
+      "accessedOn": "2026-12-22",
+      "characters": 19217,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
+      "sha256": "567a037186b588a8b1ced1711c6d88ea0d17b904b8f3a38d957dfbe1e0cf720c",
+      "accessedOn": "2026-12-22",
+      "characters": 331241,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "of Ethics for Senior Financial Professionals, Supplier Code of Conduct and Policy on Eliminating Forced Labor from our Supply Chain."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rating decisions but in which Nucor is not the primary beneficiary are accounted for under the equity method. Each of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "stem of internal evaluation and due diligence provides reasonable assurance as to these types of potential liabilities so that compliance"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

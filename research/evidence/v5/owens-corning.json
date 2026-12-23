@@ -1,0 +1,16 @@
+{
+  "companySlug": "owens-corning",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.owenscorning.com/en-us/corporate/sustainability/docs/2026/2025-Owens-Corning-Sustainability-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.owenscorning.com', port=443): Max retries exceeded with url: /en-us/corporate/sustainability/docs/2026/2025-Owens-Corning-Sustainability-Report.pdf (C"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1370946/000137094626000067/oc-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

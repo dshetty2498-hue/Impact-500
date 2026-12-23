@@ -1,0 +1,12 @@
+{
+  "companySlug": "air-products-and-chemicals",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

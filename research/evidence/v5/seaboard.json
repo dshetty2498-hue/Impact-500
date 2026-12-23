@@ -1,0 +1,26 @@
+{
+  "companySlug": "seaboard",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/88121/000008812126000012/seb-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/88121/000008812126000012/seb-20251231x10k.htm",
+      "sha256": "e98ab64bc11fcc1edc7d8fc3878b8140d3310131ae4b43ee3efeda48dc7d604d",
+      "accessedOn": "2026-12-22",
+      "characters": 304703,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "m 1 of this annual report on Form 10-K. Seaboard has a Code of Conduct and Ethics Policy for Senior"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

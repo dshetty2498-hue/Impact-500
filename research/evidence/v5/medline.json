@@ -1,0 +1,30 @@
+{
+  "companySlug": "medline",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+      "sha256": "db4bd5a58aab5a8772ddeed5632f521928f93b652d5145b6e26d8da02c234b17",
+      "accessedOn": "2026-12-22",
+      "characters": 583065,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "e, and opportunities for community involvement through charitable giving, including financial giving and in-kind giving such as product donations. Intellectual"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "has been the result of qui tam \u201crelators\u201d who serve as whistleblowers by filing complaints in the name of the"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

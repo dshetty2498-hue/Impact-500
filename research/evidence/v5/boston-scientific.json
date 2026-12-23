@@ -1,0 +1,39 @@
+{
+  "companySlug": "boston-scientific",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000010/bsx-20251231.htm",
+      "sha256": "7647f625ab2dec73a1c3d41f0d713c54977e946794cc7496ed36901f0a5cca15",
+      "accessedOn": "2026-12-22",
+      "characters": 483049,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "community programs support employee engagement through volunteerism and giving, including an Employee Matching Gifts program. We collaborate with nonprofit organizations"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "rivacy and data protection, governance and securities, anti-corruption, fraud and abuse (including anti-kickback and false claims laws), competition, trade and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "nd the entity is not a VIE in which we are the primary beneficiary in accordance with FASB ASC Topic"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "g. We designed our internal control process to provide reasonable assurance to management and the Board of Directors regarding the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.bostonscientific.com/content/dam/bostonscientific/corporate/corporate-responsibility/impact-report/boston-scientific-2025-impact-report.pdf",
+      "error": "HTTPSConnectionPool(host='www.bostonscientific.com', port=443): Max retries exceeded with url: /content/dam/bostonscientific/corporate/corporate-responsibility/impact-report/boston"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "freddie-mac",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm",
+      "sha256": "76cc9de66a5d3714a4b568090d88d47ffd75c40783a4c78a5ee7ab9590fb966f",
+      "accessedOn": "2026-12-22",
+      "characters": 1084909,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "omebuilders in the country. Mr. Pulte is known for his philanthropic work, including co-founding Detroit's Blight Authority and supporting various"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "duct for our employees and Board members. The employee code of conduct serves as the code of ethics for senior"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001026214 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001026214 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001026214 fmcc:SeniorPreferredSto"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

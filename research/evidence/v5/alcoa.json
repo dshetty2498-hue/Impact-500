@@ -1,0 +1,35 @@
+{
+  "companySlug": "alcoa",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526077167/aa-20251231.htm",
+      "sha256": "fee12eb1399430f70464cc59a744ded51a1bb65e1e040b4b50329320561fffa3",
+      "accessedOn": "2026-12-22",
+      "characters": 673739,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "iance, tailings management, data privacy and security, anti-corruption, human rights, competition, and trade, such as tariffs or other import or"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "interest entity and whether the Company is the primary beneficiary. Consolidation is required if both of these criteria are met."
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.alcoa.com/sustainability/pdf/2025-Sustainability-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.alcoa.com', port=443): Max retries exceeded with url: /sustainability/pdf/2025-Sustainability-Report.pdf (Caused by NameResolutionError(\"HTTPSConnecti"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

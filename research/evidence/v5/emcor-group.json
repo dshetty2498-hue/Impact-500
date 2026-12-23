@@ -1,0 +1,44 @@
+{
+  "companySlug": "emcor-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://emcorgroup.com/application/files/5717/8034/6833/EME_SustainabilityReport_FY25_260602.pdf",
+      "resolvedUrl": "https://emcorgroup.com/application/files/5717/8034/6833/EME_SustainabilityReport_FY25_260602.pdf",
+      "sha256": "9e8e2bab7603c76b605005eabf90ce06b52b02b9df9d3ffbf12340098a4a3e55",
+      "accessedOn": "2026-12-22",
+      "characters": 79526,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "olved. You\u2019ll find our people engaging in a variety of charitable causes, community outreach programs, and other philanthropic activities in"
+        },
+        {
+          "category": "conduct",
+          "excerpt": ", we maintain a and United Kingdom. At December Vendor Code of Conduct that sets Conflict Economic 31, 2025, we"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+      "sha256": "7776edd8dbb053e1d9606385306c117fc85b993377c4668b4636e5ee255dec0c",
+      "accessedOn": "2026-12-22",
+      "characters": 440312,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "p interest in the joint venture or are not the primary beneficiary of the joint venture. The results of operations"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

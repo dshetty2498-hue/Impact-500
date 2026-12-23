@@ -1,0 +1,30 @@
+{
+  "companySlug": "raymond-james-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000086/rjf-20260930.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000086/rjf-20260930.htm",
+      "sha256": "0b68fd13677f518e63375a62d9f4f548a24e2c56833340fe66e42a9ec6f09b97",
+      "accessedOn": "2026-12-22",
+      "characters": 769430,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "of our clients. Anti-money laundering, sanctions, and anti-corruption compliance The U.S. Bank Secrecy Act (\u201cBSA\u201d), as amended by the USA"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-09-30 0000720005 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember rjf:LIHTCInvestmentsMember 2026-09-30 0000720005 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember rjf:RestrictedStoc"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "iness continuity program has been developed to provide reasonable assurance that we will continue to operate in the event of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

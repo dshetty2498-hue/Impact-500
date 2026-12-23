@@ -1,0 +1,26 @@
+{
+  "companySlug": "progressive",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000086/pgr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000086/pgr-20251231.htm",
+      "sha256": "1782a76c582190c47bc113d87c8cfbf026181401b58241d14fa8d58ab7deafca",
+      "accessedOn": "2026-12-22",
+      "characters": 286926,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "charity to receive a fixed amount of the Foundation\u2019s charitable giving without requiring the employee to make an out-of-pocket donation."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": ") at a target of over 100% of the recoverable balance. Program Evaluation We evaluate our reinsurance programs during our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

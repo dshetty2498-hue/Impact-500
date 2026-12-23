@@ -1,0 +1,22 @@
+{
+  "companySlug": "automatic-data-processing",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://investors.adp.com/csr/our-csr-report/default.aspx",
+      "resolvedUrl": "https://investors.adp.com/csr/our-csr-report/default.aspx",
+      "sha256": "e5a223ebe6fc62ffacdc48146a4264d36248b44c6784439afded9731c75f2a57",
+      "accessedOn": "2026-12-22",
+      "characters": 1961,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/8670/000000867026000030/adp-20260630.htm (Caused by NameResolutionError(\"HTTP"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

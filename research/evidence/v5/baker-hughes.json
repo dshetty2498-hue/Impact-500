@@ -1,0 +1,56 @@
+{
+  "companySlug": "baker-hughes",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf",
+      "resolvedUrl": "https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf",
+      "sha256": "e72e4ea4ded97371bbecd769f64b144fc6e4212c986443515a19bd24bfef201a",
+      "accessedOn": "2026-12-22",
+      "characters": 530582,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "HSE3 leadership The European Global Champions Employee volunteer hours 41.1% 52.9% engagements of Industrial & Energy Efficiency The European Top"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "d for National Ocean Industries Intensity reduction in Code of Conduct training Association ESG Award 2025 Average training hours per"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "demand responses to our current portfolio. subject to limited assurance by our independent accountants. climate-resilient facilities and workforce safety systems"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
+      "sha256": "aed6776dd759b584d1012580185d1302428b61772533680cd7164a0b3746ae39",
+      "accessedOn": "2026-12-22",
+      "characters": 411957,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "lusion into daily work practices, including nominating charitable organizations for grants from the Baker Hughes Foundation (the \"Foundation\"). We recognize"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ly respond to any potential violations of the law, the Code of Conduct, and other Company policies and procedures. Highlights"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "for which the Company has determined it is the primary beneficiary. All intercompany accounts and transactions have been eliminated. In"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,27 @@
+{
+  "companySlug": "albertsons",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://s29.q4cdn.com/239956855/files/our_impact/sustainability_doc/albcdacsiv199540_aci_23_esg-report-1-2.pdf",
+      "resolvedUrl": "https://s29.q4cdn.com/239956855/files/our_impact/sustainability_doc/albcdacsiv199540_aci_23_esg-report-1-2.pdf",
+      "sha256": "7cc8d605116cebdab74d8a7912d72867d8833aafcc8adaaae2dd99985055d8b6",
+      "accessedOn": "2026-12-22",
+      "characters": 72186,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "insecurity at the local level through meal donations, charitable We\u2019re committed to creating a diverse, equitable and giving, and partnerships"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1646972/000164697226000032/aci-20260228.htm (Caused by NameResolutionError(\"H"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

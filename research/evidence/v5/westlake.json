@@ -1,0 +1,30 @@
+{
+  "companySlug": "westlake",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1262823/000126282326000016/wlk-20251231.htm",
+      "sha256": "edac7a8632196321cd8b3b19167803c101727428c8270d3615dd54d169954487",
+      "accessedOn": "2026-12-22",
+      "characters": 471142,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ortunities include safety training, technical courses, compliance training relating to company policies, business and professional development training, and professional growth"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "has a controlling financial interest or is the primary beneficiary. Investments in majority-owned companies where the Company does not exercise"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

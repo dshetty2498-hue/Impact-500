@@ -1,0 +1,26 @@
+{
+  "companySlug": "corteva",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm",
+      "sha256": "b50b5663f9ada069e029b6eeb1ecbf0d464a238b2dde612d2744dd4be358d750",
+      "accessedOn": "2026-12-22",
+      "characters": 652593,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "rest entities (\"VIEs\"). The company is not the primary beneficiary, as the nature of the company's involvement with each VIE"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "viewed periodically by the plans' actuaries to provide reasonable assurance that there will be adequate funds for the payment of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,35 @@
+{
+  "companySlug": "thermo-fisher-scientific",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://corporate.thermofisher.com/csr/csr-report/?overlay=Letter-from%20CEO",
+      "resolvedUrl": "https://corporate.thermofisher.com/csr/csr-report/?overlay=Letter-from%20CEO",
+      "sha256": "35a6617008f78f7b9032e1f02d263c802628c47b0666c1556f6ee9a24a7cc867",
+      "accessedOn": "2026-12-22",
+      "characters": 4823,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+      "sha256": "cab89ab4afd326007a77c6cc591eae7853fa3813f067182a85a52d69db6264b5",
+      "accessedOn": "2026-12-22",
+      "characters": 395792,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "lly between 20% and 50% ownership), is not the primary beneficiary and has not elected the fair value option. The"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

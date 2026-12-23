@@ -1,0 +1,35 @@
+{
+  "companySlug": "kbr",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000051/kbr-20260102.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000051/kbr-20260102.htm",
+      "sha256": "d77e8d74e6293ef9c2cba04bdc06b1e1a02f90e4b1dd89e852fcd1dee7abba69",
+      "accessedOn": "2026-12-22",
+      "characters": 549441,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "The Business Integrity Team provides an easy to access Ethics Hotline and numerous other channels for employees to receive advice,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-01-03 0001357615 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-01-02 0001357615 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-03 0001357615 2022-12-31 0001357615 u"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tlement of these obligations cannot be determined with reasonable assurance. See Note 12. \"Income Taxes\" to our consolidated financial statements"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.kbr.com/en/who-we-are/sustainability/sustainability-and-corporate-responsibility-reporting#main-content",
+      "error": "HTTPSConnectionPool(host='www.kbr.com', port=443): Max retries exceeded with url: /en/who-we-are/sustainability/sustainability-and-corporate-responsibility-reporting (Caused by Nam"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

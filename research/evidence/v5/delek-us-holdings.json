@@ -1,0 +1,35 @@
+{
+  "companySlug": "delek-us-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1694426/000162828026012664/dk-20251231.htm",
+      "sha256": "76e616108f184068ece3778d37ae5a25e913be47e3bc6ed14098d0c2c7d57250",
+      "accessedOn": "2026-12-22",
+      "characters": 701546,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nts, the Delek Day of Caring, which provides community volunteer opportunities, and the Delek Fund for Hope, which supports 501(c)(3)"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ekLogisticsMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0001694426 dk:DelekLogisticsMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31"
+        },
+        {
+          "category": "assurance",
+          "excerpt": ")) under the Exchange Act that are designed to provide reasonable assurance that the information that we are required to"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://s204.q4cdn.com/601669363/files/doc_downloads/sustainability/reports/2023_Delek_Sustainability_Report.pdf",
+      "error": "HTTPSConnectionPool(host='s204.q4cdn.com', port=443): Max retries exceeded with url: /601669363/files/doc_downloads/sustainability/reports/2023_Delek_Sustainability_Report.pdf (Cau"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

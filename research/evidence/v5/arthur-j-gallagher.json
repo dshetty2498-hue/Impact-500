@@ -1,0 +1,30 @@
+{
+  "companySlug": "arthur-j-gallagher",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
+      "sha256": "8a997050f79dc3ff8efabfa72923fdbdc5a412ae353f0fa991aa7b525687a88c",
+      "accessedOn": "2026-12-22",
+      "characters": 603114,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "bilities such as cybersecurity issues or violations of anti\u2011corruption and sanctions laws; \u2022 Risks related to Woodruff Sawyer, AssuredPartners and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "le interest entity and we are deemed to be the primary beneficiary in accordance with the variable interest model of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "zimmer-biomet-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1136869/000119312526059853/zbh-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1136869/000119312526059853/zbh-20251231.htm",
+      "sha256": "95ad0b93965d4aea688636a7770bdc0f6696c7b7d4bffed776f18129f335aa7d",
+      "accessedOn": "2026-12-22",
+      "characters": 452718,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "\u201d). Our global operations are also subject to non-U.S. anti-corruption laws, such as the United Kingdom Bribery Act. As part"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

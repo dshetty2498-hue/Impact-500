@@ -1,0 +1,34 @@
+{
+  "companySlug": "corebridge-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1889539/000188953926000022/crbg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1889539/000188953926000022/crbg-20251231.htm",
+      "sha256": "3b5bef243fb4f6a3b0e1c33074000936f597504a96847b2e454f0d84f4b8df01",
+      "accessedOn": "2026-12-22",
+      "characters": 1261336,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ployees. SUPPORTING COMMUNITIES: TAKING ACTION THROUGH PHILANTHROPY AND VOLUNTEERISM Operating as a responsible corporate citizen is central to our success"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ital requirements; compliance with the BMA\u2019s Insurance Code of Conduct; provisional restrictions on the payment of dividends and distributions; restrictions"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "atedInvestmentsIncludingVariableInterestEntitiesPrimaryBeneficiaryMember 2025-12-31 0001889539 crbg:ConsolidatedInvestmentsIncludingVariableInterestEntitiesPrimaryBeneficiaryMember 2024-12-31 000"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

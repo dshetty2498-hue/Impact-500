@@ -1,0 +1,30 @@
+{
+  "companySlug": "capital-one-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+      "sha256": "589cf6a69142a3ef5390860b6b5641d7b4b9f74d27a70ace031e03d301609f67",
+      "accessedOn": "2026-12-22",
+      "characters": 1040633,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rporation, Bylaws, Corporate Governance Guidelines and Code of Conduct; and \u2022 charters for the Audit, Compensation, Governance and Nominating and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000927628 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000927628 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000927628 us-gaap:PreferredStockM"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ne Advises & Challenges First Line Third Line Provides Independent Assurance Definition Business areas that are accountable for risk and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

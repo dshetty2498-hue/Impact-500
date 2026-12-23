@@ -1,0 +1,30 @@
+{
+  "companySlug": "metlife",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm",
+      "sha256": "718a270d2672de534eadbe8ec699e6c08599a6c9d4cd118f88b796ef994e00aa",
+      "accessedOn": "2026-12-22",
+      "characters": 1479493,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "liation. Additionally, the MetLife Foundation supports volunteerism and community initiatives, reinforcing our commitment to purpose and impact beyond the workplace."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001099219 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001099219 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001099219 met:ResidentialLoansHel"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "l Audit serves as the third line of defense, providing independent assurance and testing over the risk and control environment"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

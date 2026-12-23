@@ -1,0 +1,44 @@
+{
+  "companySlug": "plains-gp-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://cms.plains.com/wp-content/uploads/2026/09/2025-plains-sustainability-report.pdf",
+      "resolvedUrl": "https://cms.plains.com/wp-content/uploads/2026/09/2025-plains-sustainability-report.pdf",
+      "sha256": "804ce0b712f3d00fdc3c950a718b2b9bc666aee1a4b6695415ddb1854d906c6a",
+      "accessedOn": "2026-12-22",
+      "characters": 74405,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "sk Management partner by contributing more than 24,000 volunteer hours and raising over $850,000 for United Way of Greater Houston\u2014both"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Safety and Environmental Policy Ethics, Integrity and Anti\u2011Corruption CEO Message Policy aimed at protecting the health, safety and environmental The"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/pagp-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/pagp-20251231.htm",
+      "sha256": "5d0602ac6870d19e954b79bb0eadbfa4e15ae23598e0900c6c54f4e0ae20f94c",
+      "accessedOn": "2026-12-22",
+      "characters": 699576,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "(\u201cVIE\u201d); (ii) determining whether PAGP is the primary beneficiary of a VIE, including evaluating which activities of the VIE most"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Directors, management and other personnel, to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

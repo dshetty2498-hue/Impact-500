@@ -1,0 +1,52 @@
+{
+  "companySlug": "tjx",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf",
+      "resolvedUrl": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf",
+      "sha256": "c405dd499bd22162be1c1e890d46839f7beb97c1d4dc0350c7e3b7b2bc1d5a1e",
+      "accessedOn": "2026-12-22",
+      "characters": 237366,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "orporate citizen. This Global Corporate three regional charitable foundations, we focus our community same from those we do business with."
+        },
+        {
+          "category": "conduct",
+          "excerpt": "n. These partnerships reflect our long standing Vendor Code of Conduct, which sets clear expectations for vendors operate responsibly. We"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "TJX has engaged an independent third party to provide limited assurance on a portion of our reported our distribution network."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+      "sha256": "beabb465773d65df5938ca8c759745d9356dc43a8cfffdb1f75f5d47ff41d3c5",
+      "accessedOn": "2026-12-22",
+      "characters": 325883,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ge fees litigation settlement and contributions to our charitable foundations. 36 ANALYSIS OF FINANCIAL CONDITION Liquidity and Capital Resources Our"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "retaliation, work authorization and pay transparency); whistleblower claims; harassment claims; tax; securities; disclosure; real estate; environmental matters; hazardous materials and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "disclosure controls and procedures are effective at a reasonable assurance level in ensuring that information required to be disclosed by"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,56 @@
+{
+  "companySlug": "micron-technology",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf",
+      "resolvedUrl": "https://www.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf",
+      "sha256": "1c83c78fddd10ba5a1dea0b9f62d9757689dc5bd2087ba79d2c194a9e42aa4e7",
+      "accessedOn": "2026-12-22",
+      "characters": 308451,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "hed more than 1 million people in 11 locations through foundation grants, recording more than Sanjay Mehrotra 106,000 team member"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "he public on our website. business with integrity, our anti-corruption policy business action, result or relationship. We are proud prohibits"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "bility report has been prepared Micron commissioned an independent assurance You can contact our corporate sustainability team sustainability performance of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "sha256": "a4d576c6e3bddd894aef38442c29fe91894453852949363ca40fe5e132eabdbc",
+      "accessedOn": "2026-12-22",
+      "characters": 389170,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "n, including higher variable compensation expense, and community investments. SG&A expenses for 2025 increased 7% as compared to 2024 primarily"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "(available on our website, www.micron.com) and the RBA Code of Conduct, which is a demonstration of our commitment to integrity"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-03 0000723125 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2026-09-03 0000723125 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-08-28 0000723125 us-gaap:RevolvingCre"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ipal criteria for earning the incentives when there is reasonable assurance that the conditions of the government incentives are met"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

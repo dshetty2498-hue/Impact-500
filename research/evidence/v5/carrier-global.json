@@ -1,0 +1,35 @@
+{
+  "companySlug": "carrier-global",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000008/carr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000008/carr-20251231.htm",
+      "sha256": "18854440942705edf4541545ef8e406b82a1a28087f0e83ae73692ddfeb6faa0",
+      "accessedOn": "2026-12-22",
+      "characters": 436853,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "orkforce through education, partnerships, programs and volunteering our time and talent. 8 Table of Contents Human Capital Management At Carrier,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": ", personal injury, product safety and taxes as well as anti-corruption, competition and securities laws and other laws governing improper"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://brandportal.carrier.com/asset/405c78a6-2d0f-4b99-b3bf-03bb3bea408e/sustainability-impact-full-report-2026.pdf",
+      "error": "HTTPSConnectionPool(host='brandportal.carrier.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

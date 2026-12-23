@@ -1,0 +1,26 @@
+{
+  "companySlug": "targa-resources",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/trgp-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/trgp-20251231.htm",
+      "sha256": "00d92da42983bbd4f8f0645e12319a1878efb63dd4d15a68cd9ca63bf7087187",
+      "accessedOn": "2026-12-22",
+      "characters": 618444,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "nts to complete regular detailed safety and regulatory compliance training for all applicable individuals. For more information on the laws"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "sure controls and procedures were effective to provide reasonable assurance that information required to be disclosed in our reports filed"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

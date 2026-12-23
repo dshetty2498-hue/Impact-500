@@ -1,0 +1,26 @@
+{
+  "companySlug": "texas-instruments",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+      "sha256": "b008e7e13d492dc9acd6101c02ba8bff89f78f05ee5ab25dec5ff9564eeb0132",
+      "accessedOn": "2026-12-22",
+      "characters": 231165,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ations committees of our board of directors; (iii) our code of conduct; and (iv) our code of ethics for TI\u2019s"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ded by government entities are recognized when we have reasonable assurance that we will comply with the conditions of the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "devon-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2026-Sustainability-Data-Report.pdf",
+      "resolvedUrl": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2026-Sustainability-Data-Report.pdf",
+      "sha256": "b61e2779f6eba0af959c657361cffac5e5ae122e012d792f81879bf3b7e011a4",
+      "accessedOn": "2026-12-22",
+      "characters": 43735,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "d Integrity Ethics and Compliance Helpline, Form 10-K, Anti-Corruption Policy, Code of Business Conduct and Human Rights SOC-2: Suppliers and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "in our next assurance engagement. \u2713 \u0007ERM CVS provided limited assurance on legacy Devon\u2019s 2025 Total Scope 1 and Total"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm (Caused by NameResolutionError(\"H"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

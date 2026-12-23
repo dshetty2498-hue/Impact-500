@@ -1,0 +1,39 @@
+{
+  "companySlug": "expedia-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
+      "sha256": "218e3a711f9b67a78dda1d6bb6c5db1ac97feb9083e09305ed9704b573973d10",
+      "accessedOn": "2026-12-22",
+      "characters": 423231,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "an employee stock purchase program, time-off programs, volunteer days off, a transportation program, and travel discounts, among others. We continuously"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "non-U.S. regulatory laws and requirements relating to anti-corruption, antitrust or competition, economic sanctions, data content and privacy, consumer protection, employment"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "which we have a variable interest and are the primary beneficiary of expected cash profits or losses. We refer to"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ntrol over financial reporting is a process to provide reasonable assurance regarding the reliability of our financial reporting for external"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.expediagroup.com/content/dam/unified/partner/documents/reports/2025-reports/expedia-group-global-impact-report-2025.pdf",
+      "error": "HTTPSConnectionPool(host='www.expediagroup.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

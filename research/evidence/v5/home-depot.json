@@ -1,0 +1,26 @@
+{
+  "companySlug": "home-depot",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+      "sha256": "1c8c859fcd25f4bfff2d5274a62d5d2f355182acd57a31b315120ff34ee932f0",
+      "accessedOn": "2026-12-22",
+      "characters": 363345,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "to hire skilled tradespeople. Our Team Depot associate volunteers also extend the mission of The Home Depot Foundation in communities"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

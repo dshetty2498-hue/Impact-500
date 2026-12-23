@@ -1,0 +1,31 @@
+{
+  "companySlug": "cheniere-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
+      "sha256": "d4a0577fc59baa53ba5cc7452b0e830c4f31703f8a7de5ccbc86999b01502dd4",
+      "accessedOn": "2026-12-22",
+      "characters": 440482,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000003570 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000003570 us-gaap:CommonStockMember 2022-12-31 0000003570 us-gaap:TreasuryStockCommonMember 2022-12-31 0000003"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "issions intensity for 2024, which received third party limited assurance, of less than our methane target of 0.03% across our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.cheniere.com/_assets/_533d5cda1b4c139d2163dca6f9258463/chenierecom/db/3793/36121/file/Cheniere+2025+Corporate+Responsibility+Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.cheniere.com', port=443): Max retries exceeded with url: /_assets/_533d5cda1b4c139d2163dca6f9258463/chenierecom/db/3793/36121/file/Cheniere+2025+Corpo"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "target",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+      "sha256": "856e65245426c266b4feecdbc27283847534368bf3903b3eca6e1a96522618df",
+      "accessedOn": "2026-12-22",
+      "characters": 255496,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ntinuation of our long history of financial giving and volunteering. Through this strategy, we seek to strengthen relevance, deepen engagement,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ensive systems of internal control designed to provide reasonable assurance that assets are safeguarded and transactions are executed in accordance"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

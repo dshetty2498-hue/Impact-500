@@ -1,0 +1,30 @@
+{
+  "companySlug": "world-kinect",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000015/wkc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/789460/000078946026000015/wkc-20251231.htm",
+      "sha256": "17d36ee5b96d85fd51c5333b09627b1c598473a4db96b0929063bf371cabaa23",
+      "accessedOn": "2026-12-22",
+      "characters": 420797,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "nished to, the SEC. Also posted on our website are our Code of Conduct (\"Code of Conduct\"), Board of Directors\u2019"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "stock that may be delivered to participants and their beneficiaries under the 2025 Plan is the sum of (i) 1.85"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "disclosure controls and procedures were effective at a reasonable assurance level as of December 31, 2025. Management\u2019s Report on Internal"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

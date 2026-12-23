@@ -1,0 +1,30 @@
+{
+  "companySlug": "ameren",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1002910/000100291026000009/aee-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1002910/000100291026000009/aee-20251231.htm",
+      "sha256": "dfbf0b97db8594f4f4fc0f551d5c87a300db736274b3ec9074e5424916312882",
+      "accessedOn": "2026-12-22",
+      "characters": 933961,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ent Vice President, Chief Sustainability, Diversity, & Philanthropy Officer; Ameren Services March 2022 \u2013 February 2023 Vice President, Innovation, and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001002910 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001002910 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001002910 2023-12-31 0001002910 2"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

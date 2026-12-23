@@ -1,0 +1,30 @@
+{
+  "companySlug": "uber-technologies",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+      "sha256": "d742b1f2f7448a1dd293107df54e8ca62b2ebef1852c9e19abbbbea2d15813ee",
+      "accessedOn": "2026-12-22",
+      "characters": 645392,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "mation with respect to our compliance with a number of anti-corruption laws to which we are subject. We have operations"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001543151 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001543151 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001543151 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

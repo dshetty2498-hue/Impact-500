@@ -1,0 +1,48 @@
+{
+  "companySlug": "masco",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://masco.com/wp-content/uploads/2026/11/Corporate_ESG_Report.pdf",
+      "resolvedUrl": "https://masco.com/wp-content/uploads/2026/11/Corporate_ESG_Report.pdf",
+      "sha256": "046307600de3f5b9206ce29693bcce87784a25ca608fca9d8d05443e5c5ae387",
+      "accessedOn": "2026-12-22",
+      "characters": 55687,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "coverage and an array of tools and resources for \u2022 1:1 Matching Gift Program for eligible charitable additional support donations*"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "t employees can report concerns, including through our Ethics Hotline, which provides a confidential reporting option. We will not retaliate"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/62996/000006299626000005/mas-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/62996/000006299626000005/mas-20251231.htm",
+      "sha256": "eda03211d3a6d8aa74bd86a8a00fb585e78fe844d29ab3af556ffcad12262235",
+      "accessedOn": "2026-12-22",
+      "characters": 259581,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "e include laws and regulations related to anti-bribery/anti-corruption, competition, data privacy, environmental, sustainability matters, sanctions, tax, trade, including duties and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ariable interest entities for which we are the primary beneficiary. Use of Estimates and Assumptions in the Preparation of Financial"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

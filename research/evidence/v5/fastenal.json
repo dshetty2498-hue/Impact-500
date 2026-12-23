@@ -1,0 +1,26 @@
+{
+  "companySlug": "fastenal",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm",
+      "sha256": "01265a621a4bb16296cae1da21e77aae9f2752fb467272dea17e77c57937fd8e",
+      "accessedOn": "2026-12-22",
+      "characters": 291942,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "upplier Purchase Order Terms & Conditions and Supplier Code of Conduct. Utilizing third-party tools and global databases, Fastenal actively monitors"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "aining effective internal controls designed to provide reasonable assurance regarding the achievement of objectives relating to operations, reporting, and compliance."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

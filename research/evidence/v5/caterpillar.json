@@ -1,0 +1,34 @@
+{
+  "companySlug": "caterpillar",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+      "sha256": "b1dba23366dbaae81561959d09bcbbcbd570588baee50ee1de6bcacbe856e3d1",
+      "accessedOn": "2026-12-22",
+      "characters": 555436,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "September 30, 2022)* 10.18 Caterpillar Inc. Directors\u2019 Charitable Award Program, as amended and restated effective April 1, 2008 (incorporated by"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "force is united by Our Values In Action, Caterpillar\u2019s Code of Conduct. Safety, Integrity, Teamwork, Excellence, and Commitment provide the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000018230 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000018230 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000018230 cat:CustomerMember 2025"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of our financial reporting and the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

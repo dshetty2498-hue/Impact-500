@@ -1,0 +1,39 @@
+{
+  "companySlug": "eastman-chemical",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm",
+      "sha256": "ed8df0660cd9bc3352b7e47001617691b81aebe40fe49e27d2ef3d3b7e5ccc71",
+      "accessedOn": "2026-12-22",
+      "characters": 481957,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "hemical Company's directors and executive officers and charitable foundation, some of whom might not be held to be affiliates upon"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Act (the \"FCPA\") and similar foreign anti-bribery and anti-corruption laws. These anti-bribery laws and regulations generally prohibit companies and their"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "BenefitPlansDefinedBenefitMember emn:VoluntaryemployeesbeneficiaryassociationVEBAtrustMember us-gaap:CashMember 2025-12-31 0000915389 us-gaap:FairValueInputsLevel1Member us-gaap:OtherPostretireme"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ident. The Company's internal audit team also provides independent assurance on the overall operations of the Company's cybersecurity program. The"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.eastman.com/content/dam/eastman/corporate/en/media-center/resources/eastman-sustainability-report-2026.pdf",
+      "error": "HTTPSConnectionPool(host='www.eastman.com', port=443): Max retries exceeded with url: /content/dam/eastman/corporate/en/media-center/resources/eastman-sustainability-report-2026.pd"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

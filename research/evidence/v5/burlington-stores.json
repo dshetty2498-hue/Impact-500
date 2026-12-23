@@ -1,0 +1,22 @@
+{
+  "companySlug": "burlington-stores",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526116001/burl-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526116001/burl-20260131.htm",
+      "sha256": "e5fc40973b77104877a861ac0087c6af8b944eaaf07f9a057462e8dca05a1cb0",
+      "accessedOn": "2026-12-22",
+      "characters": 355121,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "union-pacific",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+      "sha256": "5b3401030780b4f5462c89ff6d17905ba5fe68900cda465cad9e8fad0e32ce78",
+      "accessedOn": "2026-12-22",
+      "characters": 345812,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000100885 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000100885 srt:MinimumMember unp:PersonalInjuryMember 2025-12-31 0000100885 srt:MaximumMember unp:PersonalInjur"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.up.com/content/dam/upcom/strategy-sustainability/documents/building-america-report.pdf",
+      "error": "HTTPSConnectionPool(host='www.up.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

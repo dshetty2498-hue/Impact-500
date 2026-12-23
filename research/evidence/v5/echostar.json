@@ -1,0 +1,26 @@
+{
+  "companySlug": "echostar",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926021817/tmb-20251231x10k.htm",
+      "sha256": "d95f2685228439192009e29584e6def2dc2a71a27e76c6fda7dce9309791f571",
+      "accessedOn": "2026-12-22",
+      "characters": 1000064,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-09-30 0001415404 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember sats:Aws3LicensesMember 2025-01-01 2025-12-31 0001415404 sats:NotesPayableRelatedToSatelliteVendorFinancingAndOtherDebtPay"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

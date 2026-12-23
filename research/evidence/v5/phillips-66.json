@@ -1,0 +1,26 @@
+{
+  "companySlug": "phillips-66",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+      "sha256": "1fa28f93084696c665f60d2ba4ddb397ba69a839dc38924a073318ee7d51956d",
+      "accessedOn": "2026-12-22",
+      "characters": 630962,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "MidstreamLPMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2022-08-17 0001534701 psx:GrayOakPipelineLLCMember psx:DCPMidstreamClassBSegmentMember 2022-08-17 0001534701 psx:GrayOakPi"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s 66\u2019s internal control system was designed to provide reasonable assurance to the company\u2019s management and directors regarding the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

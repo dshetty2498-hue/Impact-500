@@ -1,0 +1,30 @@
+{
+  "companySlug": "valero-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm",
+      "sha256": "3e3a6015a4b8e70c9f9ee229a80c9b300686ff7b5547cc09cdea5b169604941d",
+      "accessedOn": "2026-12-22",
+      "characters": 470568,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "olations of laws or regulations (such as anti-bribery, anti-corruption, anti-money laundering, and foreign corrupt practices violations); expropriation or impoundment of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "2023-12-31 0001035002 vlo:VariableInterestEntityPrimaryBeneficiaryDiamondGreenDieselHoldingsLLCMember 2025-01-01 2025-12-31 0001035002 vlo:VariableInterestEntityPrimaryBeneficiaryDiamondGreenDies"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

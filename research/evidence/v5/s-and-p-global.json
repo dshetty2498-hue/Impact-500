@@ -1,0 +1,26 @@
+{
+  "companySlug": "s-and-p-global",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm",
+      "sha256": "2f0b7038c715486e81efeba40c60afd20e53f723c725a479310e41a07ec802d4",
+      "accessedOn": "2026-12-22",
+      "characters": 596308,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ating to countries such as Iran, Russia and Venezuela, anti-corruption laws such as the U.S. Foreign Corrupt Practices Act and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "nd engages an independent auditor to perform an annual reasonable assurance review of its adherence to the Financial Benchmark Principles."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

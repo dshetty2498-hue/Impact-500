@@ -1,0 +1,30 @@
+{
+  "companySlug": "arista-networks",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+      "sha256": "5544f0602d4765efcacc72eac06abc79bd3853b240ed2183ae89f9caa31cc179",
+      "accessedOn": "2026-12-22",
+      "characters": 428032,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "e named Arista a Most Loved Workplace for Wellness and Volunteering. Equal Opportunity We seek to maintain an environment that"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "a privacy, intellectual property, insider trading, and anti-corruption. Our employees are required to complete Code of Ethics and Business Conduct"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

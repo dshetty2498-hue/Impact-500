@@ -1,0 +1,12 @@
+{
+  "companySlug": "cdw",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000011/cdw-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

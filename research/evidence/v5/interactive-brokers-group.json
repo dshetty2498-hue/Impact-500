@@ -1,0 +1,26 @@
+{
+  "companySlug": "interactive-brokers-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+      "sha256": "03f6ae5a2397ee48b073bfcd3f4482bfc9c190bc9ce8caa63d4d434b2cd4073f",
+      "accessedOn": "2026-12-22",
+      "characters": 450384,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "(\u201cVIEs\u201d) where the Company is deemed to be the primary beneficiary when it has the power to make the decisions"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

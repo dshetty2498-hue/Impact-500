@@ -1,0 +1,48 @@
+{
+  "companySlug": "campbell-s",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.thecampbellscompany.com/wp-content/uploads/2025/06/The-Campbells-Company-2025-Corporate-Responsibility-Data-Update-vupdate.pdf",
+      "resolvedUrl": "https://www.thecampbellscompany.com/wp-content/uploads/2025/06/The-Campbells-Company-2025-Corporate-Responsibility-Data-Update-vupdate.pdf",
+      "sha256": "541b81054261963501c134bd447f38ff08ed2bc21b2ce7a71f9e92c9b9c31c17",
+      "accessedOn": "2026-12-22",
+      "characters": 61993,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "mer recycled content Aluminum: 42% Steel: 35% employee volunteer hours across Campbell\u2019s footprint and incorporate 25% post-consumer recycled content into"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "n Local Suppliers We do not currently track this data. Anti-corruption 3-3 Management of Material Topics Business Ethics; Code of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "(Scope 2) emissions 1 Please refer to our third-party limited assurance statement of select Healthy Environment metrics. 2 Scope 1"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000026/cpb-20260802.htm",
+      "sha256": "4adc6d3064b46717f8235eefc5a90f963be8d0af0c77b8ecc21a23a08855c2e6",
+      "accessedOn": "2026-12-22",
+      "characters": 443105,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-08-03 0000016732 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-08-02 0000016732 2024-07-28 0000016732 2023-07-30 0000016732 us-gaap:CommonStockMember 2023-07-30 0000016732 us-gaap:"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

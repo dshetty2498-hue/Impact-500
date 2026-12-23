@@ -1,0 +1,29 @@
+{
+  "reviewedOn": "2026-12-22",
+  "notes": [
+    {
+      "companySlug": "amazon",
+      "sourceUrl": "https://sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2025-amazon-sustainability-report.pdf",
+      "pages": [
+        40,
+        43,
+        44
+      ],
+      "evidenceType": "company-reported",
+      "communityChannels": [
+        "inKind",
+        "educationWorkforce"
+      ],
+      "analysis": "The community section documents food-delivery support and education/workforce programs. These support channel coverage; revenue-normalized giving and independent outcomes assurance require additional review.",
+      "ethicsEvidence": "The responsible-business section describes a confidential third-party ethics reporting line. Operation of a reporting channel supports implementation evidence but does not establish the effectiveness of remediation or absence of misconduct.",
+      "scoringStatus": "partial evidence; no overall assessment approved"
+    },
+    {
+      "companySlug": "microsoft",
+      "sourceUrl": "https://www.microsoft.com/en-us/corporate-responsibility/reports-hub",
+      "evidenceType": "company-reported",
+      "analysis": "Official reporting hub identifies sustainability and responsibility disclosures. The linked environmental report must not be treated as independent verification of all Ethics or Philanthropy indicators.",
+      "scoringStatus": "source discovery reviewed; criterion review required"
+    }
+  ]
+}

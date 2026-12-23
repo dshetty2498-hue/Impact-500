@@ -1,0 +1,30 @@
+{
+  "companySlug": "eli-lilly",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+      "sha256": "f877ba9114bf23e9d4814ee3ebdb5b7e5b9ba8425193f06f567678bc815b68f9",
+      "accessedOn": "2026-12-22",
+      "characters": 419255,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "nd anticompetitive behavior, including the proposed EU Anti-Corruption Directive, which is expected to be adopted in 2026. We are, and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "tions. As part of these agreements, we expect Medicare beneficiaries will have access to discounted Lilly obesity medicines by July"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "nal accounting control systems are designed to provide reasonable assurance that assets are safeguarded, that transactions are executed in accordance"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

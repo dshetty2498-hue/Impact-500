@@ -1,0 +1,30 @@
+{
+  "companySlug": "aflac",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/afl-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/afl-20251231.htm",
+      "sha256": "83d5616ac31f84acfc015470d41b88095e43cb947b8124c9ab315f63f5f3d0ed",
+      "accessedOn": "2026-12-22",
+      "characters": 827141,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "in all cases. Despite the Company's published Supplier Code of Conduct, due diligence of the Company's alliance partners, and rigorous"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000004977 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000004977 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000004977 2025-12-31 0000004977 2"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

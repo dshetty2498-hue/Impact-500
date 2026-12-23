@@ -1,0 +1,26 @@
+{
+  "companySlug": "api-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1796209/000162828026011620/apg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1796209/000162828026011620/apg-20251231.htm",
+      "sha256": "61f4290954de5e804415ef1d8c4a6f4a86e6c10bc44edc80364647301ca5b903",
+      "accessedOn": "2026-12-22",
+      "characters": 480249,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "on, economic or other trade prohibitions or sanctions, anti-corruption and political law compliance, securities law compliance, and financial services. In"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "quanta-services",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+      "sha256": "984f9036067dde4614a0087b665bc5faa092bb250bb3a1570be6d5d248835e8b",
+      "accessedOn": "2026-12-22",
+      "characters": 579551,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "g and electrical codes; \u2022 applicable U.S. and non-U.S. anti-corruption regulations; \u2022 immigration regulations applicable to U.S. and cross-border employment;"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ment determines whether Quanta is the entity\u2019s primary beneficiary and must consolidate the VIE. The primary beneficiary of a VIE"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

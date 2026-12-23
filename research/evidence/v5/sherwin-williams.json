@@ -1,0 +1,30 @@
+{
+  "companySlug": "sherwin-williams",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm",
+      "sha256": "480b9ebd614e1464a22728143391de2b0a571411405e1ed3adf5962717affdc0",
+      "accessedOn": "2026-12-22",
+      "characters": 443413,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "e Guidelines, our Director Independence Standards, our Code of Conduct and the charters of our Audit Committee, our Compensation and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000089800 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0000089800 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-01-01 2024-12-31 000008980"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "trol over financial reporting was effective to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

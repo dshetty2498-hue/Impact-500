@@ -1,0 +1,35 @@
+{
+  "companySlug": "solventum",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1964738/000196473826000007/solv-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1964738/000196473826000007/solv-20251231.htm",
+      "sha256": "1acf509c071faf64373e8e96f8c6d90233fe72eadf80b6709acf8284418a7cac",
+      "accessedOn": "2026-12-22",
+      "characters": 503146,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "complex and varying regulations related to anti-trust, anti-corruption, export control, privacy and data protection, emerging technologies, such as AI, and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ion, in some circumstances, Solventum and 3M are joint beneficiaries of contracts, and Solventum and 3M may have needed the"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ntrols for Medical Devices are sufficient to provide a reasonable assurance of safety and effectiveness. \u2022 Class II: Class II"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.solventum.com/content/dam/public/language-masters/en/entp/document/2026/sustainability-social-impact-2025-report-entp-en-us.pdf",
+      "error": "HTTPSConnectionPool(host='www.solventum.com', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

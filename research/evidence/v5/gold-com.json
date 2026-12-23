@@ -1,0 +1,26 @@
+{
+  "companySlug": "gold-com",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm",
+      "sha256": "6c1109ae4eb47bb737f93b43c4b7bb64bf295be73547b89a672ca72537ad7a28",
+      "accessedOn": "2026-12-22",
+      "characters": 581337,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "ties where the Company is determined to be the primary beneficiary. Our consolidated financial statements also include the accounts of:"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

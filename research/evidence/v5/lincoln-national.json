@@ -1,0 +1,26 @@
+{
+  "companySlug": "lincoln-national",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000016/lnc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/59558/000005955826000016/lnc-20251231.htm",
+      "sha256": "8fa9e91054e22ca205183cc2c5ba8134feddc5c185301a9cc92710a1238b4ea8",
+      "accessedOn": "2026-12-22",
+      "characters": 1073939,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "etBackedVIEMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000059558 lnc:AssetBackedVIEMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 000005955"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "reporting for Lincoln National Corporation to provide reasonable assurance regarding the reliability of our financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "rockwell-automation",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm",
+      "sha256": "6fc423543e8305d7a07ab3cfa573e9be281c9da82b04d0259601f7458b2728dd",
+      "accessedOn": "2026-12-22",
+      "characters": 380033,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nvestments (7) (3) \u2014 Restructuring charges (25) 5 (97) Charitable contributions (50) \u2014 \u2014 Gain on dissolution of Sensia, net"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ficer, and principal accounting officer. A copy of our Code of Conduct is posted on our Internet site at https://www.rockwellautomation.com"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

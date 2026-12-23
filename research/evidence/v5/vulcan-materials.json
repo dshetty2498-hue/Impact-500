@@ -1,0 +1,30 @@
+{
+  "companySlug": "vulcan-materials",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm",
+      "sha256": "0f98a34626413cfc1147c0da29f4e45b9158a88affae723e2f3912ff0bb0e019",
+      "accessedOn": "2026-12-22",
+      "characters": 443709,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "g that our business grows and thrives. We leverage our charitable foundation and company funds to support food banks, healthcare"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "in the normal course of business, certain third-party beneficiaries with standby letters of credit to support our obligations to pay"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

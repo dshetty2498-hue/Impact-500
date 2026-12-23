@@ -17,8 +17,8 @@ import { companyRiskAnalysis } from "@/lib/company-intelligence";
 import { currentResearchCycle, researchCycles } from "@/data/research-cycles";
 import { PILLAR_PRESENTATION } from "@/lib/pillar-presentation";
 
-export function CompanyComparison() {
-  const [selected, setSelected] = useState(["microsoft", "salesforce"]);
+export function CompanyComparison({ initialSelected }: { initialSelected?: string[] }) {
+  const [selected, setSelected] = useState(initialSelected ?? ["microsoft", "salesforce"]);
   const { recordActivity } = useMemberData();
   const compared = selected
     .map((slug) => companies.find((company) => company.slug === slug))

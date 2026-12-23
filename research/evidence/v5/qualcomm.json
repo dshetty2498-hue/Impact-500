@@ -1,0 +1,30 @@
+{
+  "companySlug": "qualcomm",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+      "sha256": "d652f6f8b6000d4e754fc83f859dc872723045b847159c56f17cfb8d336acc43",
+      "accessedOn": "2026-12-22",
+      "characters": 400489,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ees can pursue their interests and hobbies, connect to volunteering and giving opportunities and enjoy unique recreational experiences with family"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "est entities for which we are deemed to be the primary beneficiary. Intercompany transactions and balances have been eliminated. Financial"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

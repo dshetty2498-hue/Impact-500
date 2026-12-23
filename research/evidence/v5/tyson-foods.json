@@ -1,0 +1,35 @@
+{
+  "companySlug": "tyson-foods",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000079/tsn-20261003.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000079/tsn-20261003.htm",
+      "sha256": "e84dd95d9c1bec036b0c2a0d289e35c264ec2be75e4cebc890bffc23ad90b897",
+      "accessedOn": "2026-12-22",
+      "characters": 520531,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ally, all team members are required to complete annual compliance training, covering essential topics such as team member safety, food"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ariable interest entities for which we are the primary beneficiary. All significant intercompany accounts and transactions have been eliminated in"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.tysonfoods.com/content/dam/tyson-foods/tyson-foods-sustainability-report-2025.pdf",
+      "error": "HTTPSConnectionPool(host='www.tysonfoods.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

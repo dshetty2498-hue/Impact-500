@@ -1,0 +1,48 @@
+{
+  "companySlug": "concentrix",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.concentrix.com/en-gb/2025-sustainability-report/",
+      "resolvedUrl": "https://www.concentrix.com/en-gb/2025-sustainability-report/",
+      "sha256": "a790337ba3d20500262260ed40eb911d45c4810d5f7c246eb29c6e392a305137",
+      "accessedOn": "2026-12-22",
+      "characters": 14009,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "work. In 2025, our game-changers delivered over 369k+ volunteer hours, we donated $6.26 million, and since 2024 supported 419k+ people"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "nstagram Youtube Linkedin LEGAL INFORMATION | SUPPLIER CODE OF CONDUCT | PRIVACY POLICY | CALIFORNIA PRIVACY POLICY | UK CARBON"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000027/cnxc-20251130.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1803599/000180359926000027/cnxc-20251130.htm",
+      "sha256": "9b5facc7c1ebbfd948d2f800d0ff0795affc6841b991937145b8d4b3455035db",
+      "accessedOn": "2026-12-22",
+      "characters": 402771,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "non-conformance to servicing standards or our Supplier Code of Conduct, or financial distress that disrupts business operations. Moreover, with a"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "Corporation, OSYRIS S.\u00e0 r.l., Marnix Lux SA, the other beneficiaries party thereto, and Sandrine Asseraf as the PoA Seller Representative"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "022, ISO 22301:2019, and SOC 2 Type II. Our risk-based independent assurance requirements, as well as client requirements, help define"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

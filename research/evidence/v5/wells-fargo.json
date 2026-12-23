@@ -1,0 +1,22 @@
+{
+  "companySlug": "wells-fargo",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+      "sha256": "ba324f3eaf1d1d2103e1ef3b27ccce36b2c2a70154072e5708a6fa720bd701b8",
+      "accessedOn": "2026-12-22",
+      "characters": 89078,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ding functional training, required risk and regulatory compliance training, leadership and professional development, and early talent development programs. Additionally, we"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

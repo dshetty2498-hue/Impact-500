@@ -1,0 +1,16 @@
+{
+  "companySlug": "eog-resources",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://eogresources.s3.us-east-2.amazonaws.com/EOG_2025_Sustainability_Performance_Report.pdf",
+      "error": "HTTPSConnectionPool(host='eogresources.s3.us-east-2.amazonaws.com', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/821189/000082118926000054/eog-20251231.htm (Caused by NameResolutionError(\"HT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "stanley-black-and-decker",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.stanleyblackanddecker.com/sites/default/files/2026-08/2025_sbd_impact_report_1.pdf",
+      "resolvedUrl": "https://www.stanleyblackanddecker.com/sites/default/files/2026-08/2025_sbd_impact_report_1.pdf",
+      "sha256": "1195f210407871b834600c1308897a136046aa54c8f9446c7f73e591339fb803",
+      "accessedOn": "2026-12-22",
+      "characters": 85434,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "led ~$1.3B learning hours in sales of electric outdoor volunteer hours to Landfill status, at end-of-life completed by salaried and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "cope requirements, we are working to not only decrease Code of Conduct, Supplier Handbook and supplier John Petz the emissions"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93556/000009355626000009/swk-20260103.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/93556/000009355626000009/swk-20260103.htm (Caused by NameResolutionError(\"HTT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

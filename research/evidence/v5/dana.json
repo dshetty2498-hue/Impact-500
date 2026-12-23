@@ -1,0 +1,26 @@
+{
+  "companySlug": "dana",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/26780/000143774926006076/dan20251231_10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/26780/000143774926006076/dan20251231_10k.htm",
+      "sha256": "89a8ef3a10fcc61baa93d5a92f80a3f3bf0e7a2bc88ffadbbdd95f30be700858",
+      "accessedOn": "2026-12-22",
+      "characters": 393388,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "s globally must complete a series of online ethics and compliance training modules as part of the onboarding process, and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s and employ commercially practical efforts to provide reasonable assurance that the risks of such attacks are appropriately mitigated. Challenges"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

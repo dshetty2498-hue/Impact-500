@@ -1,0 +1,31 @@
+{
+  "companySlug": "baxter-international",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
+      "sha256": "9301705f36902727fe9aa0c627c8381c4f1343ce7269d02ce5e1947802f980cc",
+      "accessedOn": "2026-12-22",
+      "characters": 549844,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ov). In addition, our Corporate Governance Guidelines, Code of Conduct, and the charters for the committees of our Board of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://p1.aprimocdn.net/hillrom/6fb27434-6774-4ee1-854a-b3af014c7c54/2024_Baxter_Corporate_Responsibility_Report_Original%20file.pdf",
+      "error": "HTTPSConnectionPool(host='p1.aprimocdn.net', port=443): Max retries exceeded with url: /hillrom/6fb27434-6774-4ee1-854a-b3af014c7c54/2024_Baxter_Corporate_Responsibility_Report_Ori"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

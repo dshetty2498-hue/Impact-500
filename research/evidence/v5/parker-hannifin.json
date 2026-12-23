@@ -1,0 +1,35 @@
+{
+  "companySlug": "parker-hannifin",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
+      "sha256": "afb08a0019aef6a45b899d7f1dd97fe06d330cdc188346c86e428c68828dfda2",
+      "accessedOn": "2026-12-22",
+      "characters": 304789,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "se, professional service fees, information technology, charitable contributions and other discretionary spending. Other Expense (Income), Net For the years ended"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "mples of center-led programs are our annual ethics and compliance training and cybersecurity training that all team members are required"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://d1io3yog0oux5.cloudfront.net/_920c7f13c4dfeae08474d1123238b89b/parker/files/pages/corporate-governance/sustainability-report/Parker-FY25-Sustainability-Report.pdf",
+      "error": "HTTPSConnectionPool(host='d1io3yog0oux5.cloudfront.net', port=443): Max retries exceeded with url: /_920c7f13c4dfeae08474d1123238b89b/parker/files/pages/corporate-governance/sustai"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "ge-healthcare-technologies",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm",
+      "sha256": "831a2f13f6f0f3be883b23549e8388e92b16d851eced8cc9612a90a1989cfe1d",
+      "accessedOn": "2026-12-22",
+      "characters": 522416,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "such as the Foreign Corrupt Practices Act and similar anti-corruption and anti-bribery laws globally, and related changes, claims, inquiries, investigations,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "of internal accounting controls sufficient to provide reasonable assurances of management\u2019s control, authority, and responsibility over our assets. Non-U.S. companies,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.gehealthcare.com/content/dam/gehc/global/about/sustainability/reports/documents/GEHC-2025-Sustainability-Report.pdf",
+      "error": "('Connection broken: IncompleteRead(7372160 bytes read, 6931856 more expected)', IncompleteRead(7372160 bytes read, 6931856 more expected))"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

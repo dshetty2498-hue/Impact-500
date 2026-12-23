@@ -1,0 +1,52 @@
+{
+  "companySlug": "constellation-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2026-Sustainability-Report.pdf",
+      "resolvedUrl": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2026-Sustainability-Report.pdf",
+      "sha256": "b19d668ab318095d10240f13e0c9552964d8f09775346c01c8c930458ba672bc",
+      "accessedOn": "2026-12-22",
+      "characters": 153560,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "e\u2019re stepping up to meet the moment, just as sustained philanthropic support. our country\u2019s founders did. We\u2019re committed to delivering"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Scope 1 and Scope 2 emissions inventory to a level of reasonable assurance and our Scope 3 emissions inventory to"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+      "sha256": "c766b21b961a3c85d3297685febd8c7bcc15a92271546bb7f31ff5eca8677994",
+      "accessedOn": "2026-12-22",
+      "characters": 691338,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ty We actively invest in community development through philanthropic giving and employee volunteerism. We work to build a future in"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "applicable, under the Securities Exchange Act of 1934. Code of Conduct and Ethics In connection with the completion of the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "sCollateralMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001868275 us-gaap:AssetPledgedAsCollateralMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-1"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "licensees of nuclear generating facilities demonstrate reasonable assurance that funds will be available in specified minimum amounts at the end"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

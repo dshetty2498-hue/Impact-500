@@ -1,0 +1,30 @@
+{
+  "companySlug": "chewy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
+      "sha256": "dc8e04b8b537f76238c449765176efe96ae1a7444e04d64cd2997a9d382cd0a1",
+      "accessedOn": "2026-12-22",
+      "characters": 376114,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "for positive societal impact through participation in philanthropic endeavors, and fostering a workplace in which everyone feels empowered to do"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "orate Governance \u2014 Corporate Governance Guidelines and Code of Conduct and Ethics,\u201d \u201cNamed Executive Officer Compensation \u2014 Other Compensation Policies"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

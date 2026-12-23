@@ -1,0 +1,34 @@
+{
+  "companySlug": "centerpoint-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000008/cnp-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000008/cnp-20251231.htm",
+      "sha256": "b13b0d89f52761bfe76efb361b35d6584b1cdb9d95538a242f6da70b7d71c102",
+      "accessedOn": "2026-12-22",
+      "characters": 938312,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "DomesticCountryMember 2025-12-31 0001130310 cnp:FederalCharitableContributionMember 2025-12-31 0001130310 us-gaap:StateAndLocalJurisdictionMember 2025-12-31 0001130310 cnp:HoustonElectricMember u"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "cers; \u2022 our Ethics and Compliance Code; \u2022 our Supplier Code of Conduct; \u2022 our Corporate Governance Guidelines; and \u2022"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001130310 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001130310 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001130310 2025-12-31 0001130310 2"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

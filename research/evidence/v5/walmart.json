@@ -1,0 +1,48 @@
+{
+  "companySlug": "walmart",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://corporate.walmart.com/purpose/esgreport",
+      "resolvedUrl": "https://corporate.walmart.com/purpose/esgreport",
+      "sha256": "cd36456a9cb451ed91246371056b697e95aa3c22f889caea83c69a2ee7783326",
+      "accessedOn": "2026-12-22",
+      "characters": 10051,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "Sustainability Community Ethics & Integrity Belonging Philanthropy ESG & Shared Value Reporting News News Archive Media Library Events Contact Media"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "almart Policies Animal Welfare Position Climate Policy Code of Conduct Deforestation and Conversion Free Policy Governance Government Relations Human Rights"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+      "sha256": "52f0f42309ba6375e3731b0c2716d276b06d7fed4213fbe057b68b307ace6213",
+      "accessedOn": "2026-12-22",
+      "characters": 383293,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "orting Protocols for Senior Financial Officers and our Code of Conduct can be found on our website at www.stock.walmart.com. These"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "it has been determined that the Company is the primary beneficiary of those entities' operations. Investments in common stock or"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

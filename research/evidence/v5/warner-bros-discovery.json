@@ -1,0 +1,30 @@
+{
+  "companySlug": "warner-bros-discovery",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000020/wbd-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1437107/000143710726000020/wbd-20251231.htm",
+      "sha256": "9b9a1dbaaee700b0c2dbb68fc1798a60d727aeefb8a0a153348ce8e1dbb9f874",
+      "accessedOn": "2026-12-22",
+      "characters": 606400,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "the ongoing conflicts in Europe and the Middle East; \u2022 anti-corruption laws and regulations, such as the Foreign Corrupt Practices"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0001437107 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001437107 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0001437107 us-gaap:VariableInte"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "disposition of the assets of the Company; (ii) provide reasonable assurance that transactions are recorded as necessary to permit preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

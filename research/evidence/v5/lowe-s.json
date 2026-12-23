@@ -1,0 +1,30 @@
+{
+  "companySlug": "lowe-s",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+      "sha256": "11293d86fd8c274af0c90066a4672288a53dd01efea159e482dad3002973cf14",
+      "accessedOn": "2026-12-22",
+      "characters": 316336,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "e communities we serve, which is reflected through our philanthropic efforts. Through our community impact programs, nonprofit partnerships and associate"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s policy, our conflict minerals policy, and our Vendor Code of Conduct, which includes enhanced environmental standards. In addition, we"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "amended. Our Internal Control was designed to provide reasonable assurance to our management and the Board of Directors regarding the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

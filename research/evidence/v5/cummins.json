@@ -1,0 +1,30 @@
+{
+  "companySlug": "cummins",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+      "sha256": "5b405beb9224a616036c115897635c82b07bfd616963077261ef5710b6b5713a",
+      "accessedOn": "2026-12-22",
+      "characters": 511037,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ing and managing suppliers to comply with our Supplier Code of Conduct; and \u2022 assuring our suppliers comply with our"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "oval of the board. As a result, we are not the primary beneficiary of the joint venture, and it is"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

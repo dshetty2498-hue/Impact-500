@@ -1,0 +1,26 @@
+{
+  "companySlug": "nextera-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+      "sha256": "1806e1d9ab57b14db93972ddc43b0f3c4a0e35ce6a256b060b778f7e3333ecb9",
+      "accessedOn": "2026-12-22",
+      "characters": 615318,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000753308 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000753308 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000753308 2023-12-31 0000753308 2"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "overall system of internal accounting control provides reasonable assurance that the assets of NEE and FPL and their subsidiaries are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

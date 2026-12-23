@@ -1,0 +1,27 @@
+{
+  "companySlug": "norfolk-southern",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/2024%20CTP_Full%20Report.pdf",
+      "resolvedUrl": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/2024%20CTP_Full%20Report.pdf",
+      "sha256": "215ba51ddb99cd7270e37477bf4c6a65ed5fc5aca13791f2b7541464e281957d",
+      "accessedOn": "2026-12-22",
+      "characters": 130461,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "nitrous oxide We have our GHG inventory verified under limited assurance from an independent registered public accounting firm and will"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/nsc-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

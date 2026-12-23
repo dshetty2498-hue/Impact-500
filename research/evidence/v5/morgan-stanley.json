@@ -1,0 +1,30 @@
+{
+  "companySlug": "morgan-stanley",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+      "sha256": "817a7a69ca89b6beea95addb47e72b812355ef592671c302d05a54b2c7a73f40",
+      "accessedOn": "2026-12-22",
+      "characters": 979520,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "p Commitment; \u2022 Code of Ethics and Business Conduct; \u2022 Code of Conduct; and \u2022 Integrity Hotline Information. Our Code"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "dSecuritiesMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000895421 ms:MortgageAndAssetBackedSecuritiesMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 202"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

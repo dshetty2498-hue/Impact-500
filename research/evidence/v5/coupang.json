@@ -1,0 +1,26 @@
+{
+  "companySlug": "coupang",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000024/cpng-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000024/cpng-20251231.htm",
+      "sha256": "a2b9c6f624d579564d5e801f0fe38e99a524990583fe2624f9c4a9ee24dac141",
+      "accessedOn": "2026-12-22",
+      "characters": 449892,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "Form 10-K 35 Table of Contents Failure to comply with anti-corruption and anti-money laundering laws, including the Foreign Corrupt Practices"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

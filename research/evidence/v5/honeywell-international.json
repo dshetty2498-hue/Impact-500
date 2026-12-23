@@ -1,0 +1,30 @@
+{
+  "companySlug": "honeywell-international",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm",
+      "sha256": "dceeead5acf91532d1f8a9668f36932d5d4d00b8a6e34045e9efd7ad64824515",
+      "accessedOn": "2026-12-22",
+      "characters": 552496,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "e, violations by our employees or business partners of anti-corruption or anti-money-laundering laws (despite our efforts to mitigate such risk),"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "does not control the investee and are not the primary beneficiary of the investee\u2019s activities, to be accounted for using"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

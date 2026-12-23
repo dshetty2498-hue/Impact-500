@@ -1,0 +1,30 @@
+{
+  "companySlug": "dick-s-sporting-goods",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
+      "sha256": "f75742293b430a4abfacad5e8963f9655f94a1a119aeb0f0e2d545cabe383d2b",
+      "accessedOn": "2026-12-22",
+      "characters": 409846,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "r thousands of teams in various sports and support the philanthropic efforts of our private corporate foundation, The DICK\u2019S Sporting"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s, including implicit waivers, from a provision of the Code of Conduct applicable to the Company\u2019s principal executive officer, principal"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ntrol over financial reporting is a process to provide reasonable assurance regarding the reliability of our financial reporting for external"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

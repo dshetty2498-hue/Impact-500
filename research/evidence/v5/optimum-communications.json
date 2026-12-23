@@ -1,0 +1,22 @@
+{
+  "companySlug": "optimum-communications",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000013/optu-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000013/optu-20251231.htm",
+      "sha256": "504b718e723ce43ecc252d1b59afa495919f95f380905fbf86c86d1034f25873",
+      "accessedOn": "2026-12-22",
+      "characters": 587612,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "ecutive Officer and Chief Financial Officer to provide reasonable assurance to our management and Board of Directors regarding the reliability"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

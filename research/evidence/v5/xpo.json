@@ -1,0 +1,30 @@
+{
+  "companySlug": "xpo",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1166003/000116600326000016/xpo-20251231.htm",
+      "sha256": "54b1761a7e513f6923db7bbec856d9880185fda50c01012de79cb053bd0a35e9",
+      "accessedOn": "2026-12-22",
+      "characters": 339396,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "reign Corrupt Practices Act and other anti-bribery and anti-corruption statutes, and trade compliance laws. We are also subject to state"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "iable interest entity (\u201cVIE\u201d) where we are the primary beneficiary. We have eliminated intercompany accounts and transactions. To determine if"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

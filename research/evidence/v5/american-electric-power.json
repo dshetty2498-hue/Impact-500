@@ -1,0 +1,12 @@
+{
+  "companySlug": "american-electric-power",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

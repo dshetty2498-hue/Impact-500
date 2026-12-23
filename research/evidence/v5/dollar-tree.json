@@ -1,0 +1,26 @@
+{
+  "companySlug": "dollar-tree",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/dltr-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/dltr-20260131.htm",
+      "sha256": "9f544da94c8faa9036467e85905ea5e270aad34aad00da97678baef9c622dd13",
+      "accessedOn": "2026-12-22",
+      "characters": 320711,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ion. In addition, associates are encouraged to use our ethics hotline, known as Integrity Matters, to report concerns that they"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

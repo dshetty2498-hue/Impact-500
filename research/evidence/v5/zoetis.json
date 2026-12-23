@@ -1,0 +1,52 @@
+{
+  "companySlug": "zoetis",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.zoetis.com/our-company/corporate-sustainability/downloads/zoetis-2025-sustainability-report.pdf",
+      "resolvedUrl": "https://www.zoetis.com/our-company/corporate-sustainability/downloads/zoetis-2025-sustainability-report.pdf",
+      "sha256": "0e6448b020e5c565689a490848aab60e20346985ab0747f07272fbf5ca3a0c64",
+      "accessedOn": "2026-12-22",
+      "characters": 106300,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ods. That is the heart of One Health outperforming our volunteer goal\u2014devoting more than materials without sacrificing product quality or"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "er world for animals, obtained independent third-party limited assurance over our Scope 1 and 2 emissions for the first time."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000011/zts-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000011/zts-20251231.htm",
+      "sha256": "c31e2812e0837071f4b50184de45a2a1220faccdba7e1d49f123cc69ec774ce8",
+      "accessedOn": "2026-12-22",
+      "characters": 542631,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "supply chain compliance, sustainability and corporate philanthropy. Ms. Ferran Astorga held a variety of leadership roles with increasing responsibility at"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "EPA and some state regulatory agencies. Anti Bribery, Anti Corruption. The U.S. Foreign Corrupt Practices Act (FCPA) prohibits U.S. corporations"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "2024, we concluded that we were no longer the primary beneficiary of a variable interest entity (VIE) that was previously"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,40 @@
+{
+  "companySlug": "lululemon-athletica",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://corporate.lululemon.com/our-impact/reporting-and-governance/impact-governance#main-content-wrapper",
+      "resolvedUrl": "https://corporate.lululemon.com/our-impact/reporting-and-governance/impact-governance#main-content-wrapper",
+      "sha256": "dc24ed60c0750c2e3b833fc0bd6da233eb2ab99c77366bb170733619cc7e4c48",
+      "accessedOn": "2026-12-22",
+      "characters": 7968,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ental sustainability, human rights, social impact, and philanthropy. Approves Impact Agenda goals and reviews quarterly updates on progress. People, Culture,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
+      "sha256": "165cf33e7ca4fdd6cfd3adf473121f886a8baf58127b8e0cc2329fb8843c9482",
+      "accessedOn": "2026-12-22",
+      "characters": 313146,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "employee share purchase plan; \u2022 An annual paid VALUES (Volunteer, Awareness, Life, Unity, Empowerment, Support) Day, competitive paid time off,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

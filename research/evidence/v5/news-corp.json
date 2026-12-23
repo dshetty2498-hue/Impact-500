@@ -1,0 +1,39 @@
+{
+  "companySlug": "news-corp",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm",
+      "sha256": "eee46b97124ee8e601ebc213f0819d8e130068faefe0ea6f9e893a858dec9481",
+      "accessedOn": "2026-12-22",
+      "characters": 500668,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "s and other caregiving support and a company match for charitable donations and volunteer time. Training, Development and Engagement News"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "h respect to workplace conduct, conflicts of interest, anti-corruption and anti-bribery and insider trading. Health, Safety, Security and Wellbeing The"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": ", Consolidation and whether the Company is the primary beneficiary. In determining whether the Company is the primary beneficiary of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "positions of the assets of News Corporation; \u2022 provide reasonable assurance that transactions are recorded as necessary to permit preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://newscorp.com/wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf",
+      "error": "HTTPSConnectionPool(host='newscorp.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf (Caused by NameResolutionE"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

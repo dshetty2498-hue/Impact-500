@@ -1,0 +1,34 @@
+{
+  "companySlug": "primoris-services",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1361538/000110465926018677/prim-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1361538/000110465926018677/prim-20251231x10k.htm",
+      "sha256": "bd5a54d0d7e1fcddb5108ae37ddd199f69d33731d20a305841de06ecf54000ea",
+      "accessedOn": "2026-12-22",
+      "characters": 361113,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "provision of gifts, entertainment and hospitality; and charitable and political contributions. \u200b Website Access and Other Information \u200b Our website"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "g and electrical codes; \u25cf Applicable U.S. and non-U.S. anti-corruption regulations; \u25cf Immigration regulations applicable to the U.S. and cross-border"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "nts that they are disbursing on our behalf, such as to beneficiaries under our self-funded insurance program. In addition, from"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "atter how well designed and operated, can only provide reasonable assurance of achieving the desired control objectives, as ours are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

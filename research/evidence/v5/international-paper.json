@@ -1,0 +1,39 @@
+{
+  "companySlug": "international-paper",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm",
+      "sha256": "d04930c766b718a84eca0fba22fcac476599d5a940036f29c338fe71515d2ee0",
+      "accessedOn": "2026-12-22",
+      "characters": 534622,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "globe and support social and educational needs through charitable giving, volunteerism and product donations. We also partner with agencies to"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "trade, labor and employment, privacy, anti-bribery and anti-corruption, and other U.S. and non-U.S. governmental laws, regulations and policies (including but"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ariable interest entities for which we are the primary beneficiary. All significant intercompany balances and transactions are eliminated. EQUITY METHOD"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "udgments are used, measures have been taken to provide reasonable assurance of the integrity and reliability of the financial information"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.internationalpaper.com/sites/default/files/file/2026-05/2025%20International%20Paper%20Sustainability%20Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.internationalpaper.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

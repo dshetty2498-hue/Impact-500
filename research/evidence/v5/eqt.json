@@ -1,0 +1,52 @@
+{
+  "companySlug": "eqt",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://cdn.prod.website-files.com/6751b0d7add5edb1f0141aef/6b203a3005bcf953050b7e8f_2025%20Sustainability%20Report(1).pdf",
+      "resolvedUrl": "https://cdn.prod.website-files.com/6751b0d7add5edb1f0141aef/6b203a3005bcf953050b7e8f_2025%20Sustainability%20Report(1).pdf",
+      "sha256": "59dbe6dee91e9acf061c0a158e4bbea8d049551256d804aab64a663f933c512b",
+      "accessedOn": "2026-12-22",
+      "characters": 327124,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "workshops leadership engagement sessions, site visits, volunteer and certification programs. A flat organizational structure values employees as individuals opportunities and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "es, including both existing staff and new common goal. Code of Conduct \u2022 Share, respect, and embrace hires, completed training"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": ". Through ongoing feedback, performance management and program evaluation, we Performance reviews focus on individual performance, growth, continually refine our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm",
+      "sha256": "e0bdac51b4b4ae62c5c7f08537866ef481ffbb116acdc182aa251db2806af2ad",
+      "accessedOn": "2026-12-22",
+      "characters": 661910,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "rnity and paternity leave, flexible work arrangements, volunteer time off and a company match on employee donations to qualified non-profits."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ariable interest entities for which EQT is the primary beneficiary. Intercompany accounts and transactions have been eliminated in consolidation. The"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

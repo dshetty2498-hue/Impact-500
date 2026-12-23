@@ -1,0 +1,30 @@
+{
+  "companySlug": "delta-air-lines",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
+      "sha256": "fc525e0f2be06b5f00f861516cd22fb63520b011f0ebe24a18e0a03bb87827af",
+      "accessedOn": "2026-12-22",
+      "characters": 389737,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ily includes employee benefit plans net periodic cost, charitable contributions, our share of our equity method investments' results, dividend income"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rinciples in the U.S. (\"GAAP\"). We are not the primary beneficiary of, nor do we have a controlling financial interest"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

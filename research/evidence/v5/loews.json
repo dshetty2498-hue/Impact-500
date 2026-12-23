@@ -1,0 +1,26 @@
+{
+  "companySlug": "loews",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000008/l-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/60086/000006008626000008/l-20251231.htm",
+      "sha256": "ba879eca5f2933dfb0b3a349f7b16e743cf51a1f4709973131198f5cb6ec9c70",
+      "accessedOn": "2026-12-22",
+      "characters": 692253,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "ngements such as letters of credit and amounts held in beneficiary trusts to mitigate credit risk are considered in the"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s. Our internal control system was designed to provide reasonable assurance to our management and Board of Directors regarding the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

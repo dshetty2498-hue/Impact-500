@@ -1,0 +1,35 @@
+{
+  "companySlug": "consolidated-edison",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1047862/000104786226000031/ed-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1047862/000104786226000031/ed-20251231.htm",
+      "sha256": "2ea04a66942e72e857334be0da6833229d0a1da131d2a09ba1f4eac77cb68607",
+      "accessedOn": "2026-12-22",
+      "characters": 822570,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ded by Con Edison that makes contributions to selected charitable organizations. In March 2025, Con Edison made a contribution of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "e of providing retirement benefits to participants and beneficiaries and payment of plan expenses. Pursuant to resolutions adopted by Con"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://edge-e-dcxprod-web-bechbkdqagefb9ge.a03.azurefd.net/-/media/files/conedison/about-us/sustainability-reports/sustainability-report-2025.pdf?rev=da92fa1d26914ed5a7c0bcc6b527d307",
+      "error": "Document exceeds 25 MB retrieval limit"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

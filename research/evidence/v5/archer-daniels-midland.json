@@ -1,0 +1,30 @@
+{
+  "companySlug": "archer-daniels-midland",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000011/adm-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000011/adm-20251231.htm",
+      "sha256": "3e441fb119ab655ab3c9f91ca49e59e3a4313d96506936aff73d2e4d709e7743",
+      "accessedOn": "2026-12-22",
+      "characters": 417263,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "mwork, and responsibility. ADM has long maintained its Code of Conduct to help the Company achieve the right results, the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "r VIEs, the Company assesses whether it is the primary beneficiary as defined under the applicable accounting standard. Investments in"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

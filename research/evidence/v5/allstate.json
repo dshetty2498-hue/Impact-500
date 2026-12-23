@@ -1,0 +1,30 @@
+{
+  "companySlug": "allstate",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/all-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/all-20251231.htm",
+      "sha256": "01c9a093cb6be5ea9744f5a4a40af77be07bf288d3c6857959f54a34c6490869",
+      "accessedOn": "2026-12-22",
+      "characters": 784378,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "h and development expenditures, new limitations on the charitable deductions, and a phase-out for certain energy tax credits. These changes"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000899051 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0000899051 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-01-01 2024-12-31 0000899051 a"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

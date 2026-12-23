@@ -1,0 +1,30 @@
+{
+  "companySlug": "sonic-automotive",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1043509/000162828026010570/sah-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1043509/000162828026010570/sah-20251231.htm",
+      "sha256": "df719e08a1e0750bd8482c629e911c767c346b432458e2427bfa5be6986ef74e",
+      "accessedOn": "2026-12-22",
+      "characters": 451947,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ck and bereavement leave; \u2022 paid community service and volunteer leave; and \u2022 tuition assistance programs and Company-paid training opportunities."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rts. Further, the Smith family and certain trusts, the beneficiaries of which are members of the Smith family, directly and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "rnal control over financial reporting can provide only reasonable assurance that the objectives of the control system are met and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

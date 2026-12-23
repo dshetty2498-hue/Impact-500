@@ -1,0 +1,34 @@
+{
+  "companySlug": "jabil",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
+      "sha256": "99267267323010f4ad1e2afbab605f7cef1de7ba8082927cfa032395afc96f20",
+      "accessedOn": "2026-12-22",
+      "characters": 387194,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "scal year 2026, Jabil employees completed over 529,000 volunteer hours. Jabil\u2019s commitment to giving back remains for fiscal year 2027"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "zed human rights and labor standards, supported by our Code of Conduct, Supplier Code, and related policies. Culture & Belonging:"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000898293 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2026-08-31 0000898293 jbl:RegulatedIndustriesMember 2024-08-31 0000898293 jbl:IntelligentInfrastructureMember 2024-08-31 0"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

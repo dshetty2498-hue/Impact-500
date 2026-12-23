@@ -1,0 +1,35 @@
+{
+  "companySlug": "doordash",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
+      "sha256": "1352ea53fc881aea0188a52ec2cdae430511b5fa2fa43fd39b6c8a12ae2372a6",
+      "accessedOn": "2026-12-22",
+      "characters": 538615,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "s and fees, anti-discrimination, payments, gift cards, whistleblowing and worker confidentiality obligations, product liability, environmental protection, personal injury, text messaging,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-08-01 0001792789 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001792789 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001792789 us-gaap:ForeignExchange"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://s22.q4cdn.com/280253921/files/doc_downloads/2025/10/2024_DD_Environmental_Sustainability.pdf",
+      "error": "HTTPSConnectionPool(host='s22.q4cdn.com', port=443): Max retries exceeded with url: /280253921/files/doc_downloads/2025/10/2024_DD_Environmental_Sustainability.pdf (Caused by NameR"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "tesla",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "sha256": "f2672ba1f41a85023fc53b2b6f8cfaed677c99bcb452da63324939af748f9341",
+      "accessedOn": "2026-12-22",
+      "characters": 429673,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-08-01 0001318605 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001318605 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001318605 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.tesla.com/impact",
+      "error": "403 Client Error: Forbidden for url: https://www.tesla.com/impact"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

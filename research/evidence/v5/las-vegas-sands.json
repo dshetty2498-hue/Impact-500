@@ -1,0 +1,30 @@
+{
+  "companySlug": "las-vegas-sands",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+      "sha256": "47ed2b89e0fc0a17cb162f1614ea21e2db7f85aa79003dadaf4174ba55bd450f",
+      "accessedOn": "2026-12-22",
+      "characters": 558180,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "al impact through, among other things, our Sands Cares charitable giving and community engagement program. Our industry-leading Integrated Resorts provide"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "r operations. 20 Table of Conte n ts We are subject to anti-corruption laws and regulations, such as the Foreign"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

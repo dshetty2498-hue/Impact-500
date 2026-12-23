@@ -1,0 +1,30 @@
+{
+  "companySlug": "dominion-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm",
+      "sha256": "9813045ae5742070456b358789309ad98d9031fefea58204e4950781df9b25c6",
+      "accessedOn": "2026-12-22",
+      "characters": 1036622,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ate-regulated projects ($67 million) and a decrease in charitable commitments ($30 million), partially offset by a decrease in non-service components"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rCompanyMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember d:DominionEnergyServicesIncMember 2025-12-31 0000715957 d:VirginiaElectricAndPowerCompanyMember d:TaxExemptDebtMember 2025"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

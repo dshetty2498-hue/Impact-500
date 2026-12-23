@@ -1,0 +1,12 @@
+{
+  "companySlug": "general-mills",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/gis-20260531.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/40704/000162828026046466/gis-20260531.htm (Caused by NameResolutionError(\"HTT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

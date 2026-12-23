@@ -1,0 +1,30 @@
+{
+  "companySlug": "eversource-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/72741/000162828026008461/es-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/72741/000162828026008461/es-20251231.htm",
+      "sha256": "f75c676b25c50f7bdd62ea0d981b11ee42d7fd8810eda16aea12ec443ba2f59f",
+      "accessedOn": "2026-12-22",
+      "characters": 937773,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "addition to financial support, our employees actively volunteer their time and expertise to charitable programs focused on high-priority local concerns."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rrentAssetsMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember es:PublicServiceCompanyOfNewHampshirePSNHMember 2025-12-31 0000072741 us-gaap:OtherCurrentAssetsMember us-gaap:VariableInt"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "framework and processes have been designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

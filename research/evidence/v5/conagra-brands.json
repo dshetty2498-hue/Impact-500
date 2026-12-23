@@ -1,0 +1,26 @@
+{
+  "companySlug": "conagra-brands",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
+      "sha256": "184aab40727d7dc5c9b0ccd9b50dc458764d78997e6e68f326f2d83db5608752",
+      "accessedOn": "2026-12-22",
+      "characters": 443730,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": ", (2) Bylaws, (3) Corporate Governance Principles, (4) Code of Conduct, (5) Code of Ethics for Senior Corporate Officers, and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

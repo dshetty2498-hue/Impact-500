@@ -1,0 +1,34 @@
+{
+  "companySlug": "prudential-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm",
+      "sha256": "30f50a8a431b2e0cefca3f87bb58e41bfad7adabae27a05d3f88e6f4fad26a10",
+      "accessedOn": "2026-12-22",
+      "characters": 1595401,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "on costs, corporate governance, corporate advertising, philanthropic activities, deferred compensation, and costs related to certain contingencies and legal matters; (6)"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "on critical topics including, among other things, our code of conduct, security and safety, social media standards, and digital communication."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001137774 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001137774 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001137774 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "executive and principal financial officers to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

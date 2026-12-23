@@ -1,0 +1,22 @@
+{
+  "companySlug": "pacific-life",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.pacificlife.com/crp/public/csr/2025_CSR.pdf",
+      "resolvedUrl": "https://www.pacificlife.com/crp/public/csr/2025_CSR.pdf",
+      "sha256": "0f87b5e198e60fd3aa9ee39a3c8f87e5c26d056735042b38261589a573eeb68c",
+      "accessedOn": "2026-12-22",
+      "characters": 13594,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nvesting in meaningful local and global impact through philanthropy, $9.7M $5M+ volunteerism, community partnerships and employee giving. In global charitable"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

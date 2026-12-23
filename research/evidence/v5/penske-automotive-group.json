@@ -1,0 +1,22 @@
+{
+  "companySlug": "penske-automotive-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026012830/pag-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026012830/pag-20251231.htm",
+      "sha256": "fa0f029d5999278b93caf3b2fe68aee85392a77c3f05a70741c2892a64f6e6a3",
+      "accessedOn": "2026-12-22",
+      "characters": 454104,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "pany's internal control system was designed to provide reasonable assurance to the Company's management and board of directors that the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

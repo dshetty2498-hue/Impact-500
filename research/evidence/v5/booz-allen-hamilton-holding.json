@@ -1,0 +1,26 @@
+{
+  "companySlug": "booz-allen-hamilton-holding",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026037521/bah-20260331.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1443646/000162828026037521/bah-20260331.htm",
+      "sha256": "243183d8d51e58ef0649ead5c7aaafc946c2c787fbd295f755cd92b727a9432a",
+      "accessedOn": "2026-12-22",
+      "characters": 452649,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "raining at least annually, and to participate in other compliance training relevant to their position. Additionally, with respect to our"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

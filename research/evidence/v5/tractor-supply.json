@@ -1,0 +1,26 @@
+{
+  "companySlug": "tractor-supply",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm",
+      "sha256": "7916839ea208ec43b0bbea52c7ec7b49788d0fb3464be057b1263281794eda44",
+      "accessedOn": "2026-12-22",
+      "characters": 319525,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "onal vendors, each of whom are expected to adhere to a code of conduct that guides our relationship. Our business"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

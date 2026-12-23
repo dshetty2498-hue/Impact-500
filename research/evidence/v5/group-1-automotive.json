@@ -1,0 +1,26 @@
+{
+  "companySlug": "group-1-automotive",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000064/gpi-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000064/gpi-20251231.htm",
+      "sha256": "952f54187199c9793b12a38330e9eb0bba190a8ba9bd999e2f5e983087b4ec29",
+      "accessedOn": "2026-12-22",
+      "characters": 368127,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "overnance & Corporate Responsibility Committees; \u2022 Our Code of Conduct for Directors, Officers and Employees (\u201cCode of Conduct\u201d); \u2022 Our"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "losure controls and procedures are designed to provide reasonable assurance that the information required to be disclosed by us in"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "lumen-technologies",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/18926/000001892626000014/lumn-20251231.htm",
+      "sha256": "ff1058a9a603c95ae7b50fe30aa3662705aaadac0ddae0bb1be529536a38c5da",
+      "accessedOn": "2026-12-22",
+      "characters": 567066,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nuary 22, 2024. Registrant 8-K 1/25/24 10.18 D irector Charitable Contribution Program Registrant 10-Q 9/30/25 19 Insider Trading Policy of"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "o unleash the world's digital potential. Guided by our Code of Conduct, we strive to uphold the highest standards of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "disclosure controls and procedures designed to provide reasonable assurances regarding the accuracy and completeness of our SEC reports and internal"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

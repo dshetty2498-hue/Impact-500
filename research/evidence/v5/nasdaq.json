@@ -1,0 +1,26 @@
+{
+  "companySlug": "nasdaq",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1120193/000162828026007703/ndaq-20251231.htm",
+      "sha256": "60679e3a1276c93373af8be86aa7d3525cc8dc4a3041df6eb73a2d31d019fc80",
+      "accessedOn": "2026-12-22",
+      "characters": 550901,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "off for key life events such as bereavement leave and volunteer days. Our North American employees continue to have access"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "system of internal control that is designed to provide reasonable assurance as to the fair and reliable preparation and presentation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "nike",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "sha256": "56d4fe28a6b4dc2eb58272cdda795a141be31aa5e5d003c311197a46eb2f5d99",
+      "accessedOn": "2026-12-22",
+      "characters": 419828,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "the goal of making play and sport more accessible. Our community investments are an important part of our culture, and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s, which represent our core values and, along with our Code of Conduct, feature the fundamental behaviors that help anchor,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "aud. Even effective internal controls can provide only reasonable assurance with respect to the preparation and fair presentation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

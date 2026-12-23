@@ -1,0 +1,30 @@
+{
+  "companySlug": "otis-worldwide",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000011/otis-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000011/otis-20251231.htm",
+      "sha256": "188fa328122dd3b6b697122d4d68571cf2d726ad6c9a8bf8bd06539ed9932ae1",
+      "accessedOn": "2026-12-22",
+      "characters": 441389,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "isition target\u2019s violation of applicable laws, such as anti-corruption, antitrust, anti-collusion, environmental or income tax laws. We also may incur"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "where Otis has a variable interest and is the primary beneficiary as defined by Financial Accounting Standards Board (\"FASB\") Accounting"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ndations. We also engaged third parties for limited or reasonable assurance assessment of certain of our health and safety and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

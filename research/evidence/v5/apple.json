@@ -1,0 +1,48 @@
+{
+  "companySlug": "apple",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.apple.com/mideast/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf",
+      "resolvedUrl": "https://www.apple.com/mideast/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf",
+      "sha256": "294587a989beb1bd2c1688e0bf67d18c601b55dcf582343ca87e917dc2aec38a",
+      "accessedOn": "2026-12-22",
+      "characters": 343686,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "with Apple 2030. Our work combines collaboration with philanthropic contributions, determined based on each organization\u2019s focus and potential to effect"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "olicies that enable renewable energy to Apple Supplier Code of Conduct requires our entire direct compete fairly with fossil fuels"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "eport. Sustainable Fitch does not provide a limited or reasonable assurance on any information presented in an Analytical Product report."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "sha256": "d66ab4f8f1ad14004021b92f85ca81ccf760563b6363620737e67188ca77513a",
+      "accessedOn": "2026-12-22",
+      "characters": 246979,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "mpany relies on its partners to adhere to its supplier code of conduct, violations occur from time to time. Changes"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

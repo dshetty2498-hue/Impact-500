@@ -1,0 +1,35 @@
+{
+  "companySlug": "sprouts-farmers-market",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1575515/000157551526000008/sfm-20251228.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1575515/000157551526000008/sfm-20251228.htm",
+      "sha256": "fc927be9bcfe485a324a15819619ac398a043bcfca8b0db0daf2b131c75a2b6f",
+      "accessedOn": "2026-12-22",
+      "characters": 332713,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ng the Palisades and Eaton Fires; and \u2022 Hosted over 50 volunteer projects coast-to-coast for Annual Day of Service. For"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "hat share this commitment, as included in our Supplier Code of Conduct, which details our expectations regarding workplace standards and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sprouts.com/wp-content/uploads/2026/08/2025-Impact-Disclosure-Progress-Report-Final.pdf",
+      "error": "HTTPSConnectionPool(host='www.sprouts.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/08/2025-Impact-Disclosure-Progress-Report-Final.pdf (Caused by NameRe"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

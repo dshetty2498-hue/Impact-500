@@ -1,0 +1,52 @@
+{
+  "companySlug": "workday",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-global-impact-report.pdf",
+      "resolvedUrl": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-global-impact-report.pdf",
+      "sha256": "4b9a640f68143c80960c77c09e786cae7f5a1b74fb88d6cb74664af6b9c1ede2",
+      "accessedOn": "2026-12-22",
+      "characters": 332008,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ent Profitability. While important, profitability is \u2022 Philanthropy and volunteerism not why we exist. We exist to inspire a brighter"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "brand building \u2022 Human capital as well as the Workday Code of Conduct and Corporate 71\u221280 (1 director) 9% \u2022"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s (GHG) inventory and energy consumption, and received limited assurance of its accuracy and completeness. The scope of this review,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "sha256": "0b78623d406121b704c1f7ba70ded33175371878519f44b0713cb153b9926a25",
+      "accessedOn": "2026-12-22",
+      "characters": 396429,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "rganizational walls, empowering employees to engage in charitable efforts, community service, and volunteerism. On top of our strategic, company-led social"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "e conduct annual compliance and ethics training of our Code of Conduct for all employees. In fiscal 2026, we had"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

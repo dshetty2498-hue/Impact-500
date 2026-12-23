@@ -1,0 +1,39 @@
+{
+  "companySlug": "palo-alto-networks",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy25-cr-report.pdf",
+      "resolvedUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy25-cr-report.pdf",
+      "sha256": "12245e0375294c6ffe4354a79a2e8356c852d51ffb8b498a6db1a2421c043fe9",
+      "accessedOn": "2026-12-22",
+      "characters": 146453,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "our communities on safer cyber practices and creating charitable matching of donations and volunteer hours. pathways to cyber careers. In"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ough accountability and deliver value to completed our Code of Conduct training, and safer and more secure than the one"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ce with the Lobbying Disclosure Act and all subsequent beneficiary. amendments to the law. 46 Topic Disclosure Fiscal 2025 Response"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tream Leased Assets (Market). * A third party provided limited assurance of our progress toward this target. \u2206 Revised for"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

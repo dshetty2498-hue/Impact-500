@@ -1,0 +1,26 @@
+{
+  "companySlug": "chevron",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+      "sha256": "780bc6ef6d1820f7ca2d65c147006134f692cac7224742db445782592010c502",
+      "accessedOn": "2026-12-22",
+      "characters": 569218,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "interest entities in which the company is the primary beneficiary. Undivided interests in oil and gas joint ventures and certain"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

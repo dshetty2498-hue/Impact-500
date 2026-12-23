@@ -1,0 +1,30 @@
+{
+  "companySlug": "pbf-energy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000010/pbf-20251231.htm",
+      "sha256": "959cd013452caa4e5952acb66d43db67928b5deaf46765e29fa6d1f733f8ede9",
+      "accessedOn": "2026-12-22",
+      "characters": 591562,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "l communities through supportive educational programs, philanthropic and volunteer activities. We believe that a combination of competitive compensation and career"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "entities (\u201cVIE\u201d), of which the Company is the primary beneficiary. The Company evaluates all legal entities in which it holds"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ct. Our internal control system is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "newmont",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+      "sha256": "83ce48bdfbb1255efe563f51a52f5c34d8f6c0a98003adde06516de93bc2053d",
+      "accessedOn": "2026-12-22",
+      "characters": 1020350,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "oversight can be found in our annual Proxy Statement. Code of Conduct. Our global Code of Conduct (the \u201cCode\u201d), which"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "GoldProjectMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-01 2025-12-31 0001164727 us-gaap:DiscontinuedOperationsDisposedOfBySaleMember nem:BatuHijauAndElangMember 2024-07-"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ersion 2023-12). Select data is subject to an external limited assurance review and reflects Newmont\u2019s commitment to transparency and reporting"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

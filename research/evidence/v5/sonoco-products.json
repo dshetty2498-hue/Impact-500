@@ -1,0 +1,48 @@
+{
+  "companySlug": "sonoco-products",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sonoco.com/sites/default/files/images/PDFs/2025_CSR_SON_073026b.pdf",
+      "resolvedUrl": "https://www.sonoco.com/sites/default/files/images/PDFs/2025_CSR_SON_073026b.pdf",
+      "sha256": "e686a2d804dbea8013e646550eca3c8cfdda32f77b9f1a60a711d68c4c35a16e",
+      "accessedOn": "2026-12-22",
+      "characters": 148346,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "rts transformation of the community organizations, and charitable groups to empower our teammates development programs continued to create opportunities for"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "y Services 100% Targeted Suppliers Aligned to Supplier Code of Conduct 98 % Invested Annually In Community Programs (with focus"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91767/000009176726000008/son-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/91767/000009176726000008/son-20251231.htm",
+      "sha256": "67f54b1587c62d6686ff6133d1eef14ab8b1e5e56fbee3fe45783ddd6bcc69be",
+      "accessedOn": "2026-12-22",
+      "characters": 600976,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "al export and import control laws, economic sanctions, anti-corruption laws and other regulations in certain jurisdictions where we do business"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "he investee or in which the Company is not the primary beneficiary but has the ability to exercise significant influence"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "fective internal control over financial reporting at a reasonable assurance level, we may not be able to accurately report our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

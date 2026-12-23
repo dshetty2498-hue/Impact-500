@@ -1,0 +1,48 @@
+{
+  "companySlug": "gilead-sciences",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.gilead.com/-/media/files/pdfs/company/annual-impact-reports/2025-impact-report.pdf",
+      "resolvedUrl": "https://www.gilead.com/-/media/files/pdfs/company/annual-impact-reports/2025-impact-report.pdf",
+      "sha256": "adf13873e6ccd7507640e6b7678025ccb21d54c23a9188a531d0147e0a6586a6",
+      "accessedOn": "2026-12-22",
+      "characters": 150900,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "E is one of the largest private funders of HIV-related philanthropic T H ER A P IES TO PAT IEN"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+      "sha256": "d5623f45868c4ce66c91238bf99541fa717e50ccab794b7a085572e7191c1971",
+      "accessedOn": "2026-12-22",
+      "characters": 473314,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "d marketing activities and donations to an independent charitable foundation violated the federal False Claims Act and various state false"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "conduct, as applicable, including the EU member states anti-corruption laws and the UK Bribery Act 2010. 14 In addition, the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "art D benefit to cap out-of-pocket expenses for Part D beneficiaries beginning in 2024 and, effective January 1, 2025, increases"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

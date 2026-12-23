@@ -1,0 +1,31 @@
+{
+  "companySlug": "ross-stores",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://corp.rossstores.com/wp-content/uploads/2026/12/Ross-2025-Corporate-Social-Responsibility-Report.pdf",
+      "resolvedUrl": "https://corp.rossstores.com/wp-content/uploads/2026/12/Ross-2025-Corporate-Social-Responsibility-Report.pdf",
+      "sha256": "1f7491b45f8faac4757197d32f16c8fbbb1120ced27422c614fd3912048ad1f0",
+      "accessedOn": "2026-12-22",
+      "characters": 118600,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nt of all our Associates and our Customers. Creating \u2022 Matching Gift Program of our Associates to deliver the great"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "endor with Ross\u2019 requirements or procedures, including Code of Conduct. any applicable local, national, or international labor Ross\u2019 standards and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/rost-20260131.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/745732/000074573226000006/rost-20260131.htm (Caused by NameResolutionError(\"H"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

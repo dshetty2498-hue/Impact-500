@@ -1,0 +1,35 @@
+{
+  "companySlug": "andersons",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000010/ande-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000010/ande-20251231.htm",
+      "sha256": "d35aecae2ead121a29b63166bfda428fd179205823d4bc6a7d8a37d95cdb271e",
+      "accessedOn": "2026-12-22",
+      "characters": 281900,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "urages employees to share their time and gifts through volunteerism, participation in its annual workplace giving campaign and gift match"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "al interest and was no longer deemed to be the primary beneficiary in the subsidiary. Accordingly, the Company deconsolidated ELEMENT"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://andecdn.andersonsinc.com/andersonsinc-umbraco-production/media/g2snqmfa/2024-sustainability-report_the-andersons-0719.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

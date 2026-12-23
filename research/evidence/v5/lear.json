@@ -1,0 +1,30 @@
+{
+  "companySlug": "lear",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/842162/000084216226000011/lear-20251231.htm",
+      "sha256": "b7fcebbb31dfd1eacf634e170f0a0e9f642e07bd6d3f8a86128a2209148855d6",
+      "accessedOn": "2026-12-22",
+      "characters": 507722,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ent in 2025. In addition, our teams completed numerous volunteer projects to support the global communities where we live and"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "stainability Policy and Global Requirements Manual and Code of Conduct for Suppliers. We monitor and assess their compliance both internally"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

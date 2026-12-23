@@ -1,0 +1,30 @@
+{
+  "companySlug": "block",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm",
+      "sha256": "ee3aad10fefbc3d50b409ab2e8a4af70aaef45e2570977ce82f608ef715db0c0",
+      "accessedOn": "2026-12-22",
+      "characters": 599637,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ns that affect our business. 17 Anti-Money Laundering, Anti-Corruption, and Sanctions We are subject to anti-money laundering (\"AML\"), anti-corruption, and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001512673 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0001512673 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001512673 xyz:HardwareMember srt:"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "sysco",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm",
+      "sha256": "a9b9334946a93bdf44f61ca12afc5cabba7bc26b6c667620eb80dd06add14738",
+      "accessedOn": "2026-12-22",
+      "characters": 543542,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "corded. We have implemented and continue to develop an anti-corruption compliance program applicable to our global operations intended to detect"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ne 28, 2025, respectively. Sysco is the sole owner and beneficiary of such policies. 99 The amounts recognized on Sysco\u2019s"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Sysco\u2019s internal control system is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

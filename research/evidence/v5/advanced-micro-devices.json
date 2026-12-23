@@ -1,0 +1,26 @@
+{
+  "companySlug": "advanced-micro-devices",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "sha256": "4cddbecbcda6c23c4f8e04551333703b25164ee40fd979dd078154a04806c396",
+      "accessedOn": "2026-12-22",
+      "characters": 425188,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "security, tax, employment, competition and anti-trust, anti-corruption, anti-bribery, conflict minerals, corporate governance, financial and other disclosures, and AI. Compliance with"
+        },
+        {
+          "category": "assurance",
+          "excerpt": ". Our progress towards some goals receives third-party limited assurance and not reasonable assurance, or may rely on receipt of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

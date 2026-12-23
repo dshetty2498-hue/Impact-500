@@ -1,0 +1,31 @@
+{
+  "companySlug": "kyndryl-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/kyndryl-foundation-annual-impact-2026.pdf",
+      "resolvedUrl": "https://www.kyndryl.com/content/dam/kyndrylprogram/doc/en/2026/kyndryl-foundation-annual-impact-2026.pdf",
+      "sha256": "ab68375511bad10686a788d20fbf2da3d9bb5883cdeb084a699103dd15ccbbb8",
+      "accessedOn": "2026-12-22",
+      "characters": 19129,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "as a Kyndryl cybersecurity careers. Kyndryl Foundation Foundation grantee, JEDI served beneficiaries via three grantee Girl Security will support this"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rs. Kyndryl Foundation Foundation grantee, JEDI served beneficiaries via three grantee Girl Security will support this pledge 30-hour IT Bootcamps,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1867072/000110465926067881/kd-20260331x10k.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1867072/000110465926067881/kd-20260331x10k.htm (Caused by NameResolutionError"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

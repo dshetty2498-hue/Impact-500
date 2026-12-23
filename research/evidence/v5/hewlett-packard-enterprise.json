@@ -1,0 +1,30 @@
+{
+  "companySlug": "hewlett-packard-enterprise",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+      "sha256": "2772843ffa28c00ccb0075bca25c5e039f96348a80c98e86209e736f9d0ae00c",
+      "accessedOn": "2026-12-22",
+      "characters": 710638,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "people may engage in business practices prohibited by anti-corruption laws or our policies and procedures. Violations or alleged violations of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-10-31 0001645590 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-10-31 0001645590 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-10-31 0001645590 us-gaap:NotesAndLoansRe"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "northwestern-mutual",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.northwesternmutual.com/assets/pdf/sustainability/2025-sustainability-and-impact-report.pdf",
+      "resolvedUrl": "https://www.northwesternmutual.com/assets/pdf/sustainability/2025-sustainability-and-impact-report.pdf",
+      "sha256": "51371cb55c6e0fa7c0f8629584bb77839618d6294209797b74254e5dacf9ea4b",
+      "accessedOn": "2026-12-22",
+      "characters": 177649,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ethically, approach to building financial security by philanthropic contributions and comprehensive benefits and robust practices across our corporate campuses honestly,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ncluding employees and contractors, complete mandatory code of conduct training Standards as part of their onboarding to ensure Our Guidelines"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "nvestment fund last 30+ years and S&P18 65,000 52,000+ beneficiaries/claimants impacted 860,000+ hours of volunteer time contributed $42B through $6.7B"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

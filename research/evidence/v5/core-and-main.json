@@ -1,0 +1,30 @@
+{
+  "companySlug": "core-and-main",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000031/cnm-20260201.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000031/cnm-20260201.htm",
+      "sha256": "4131de97d384a8c1c336f984deffc787364494e295791839e09be56c6af70cf1",
+      "accessedOn": "2026-12-22",
+      "characters": 397527,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ch serves as an umbrella to our mental health council, philanthropic activity and a recently established Veteran\u2019s Network. Through our"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "violation of various laws including the FCPA and other anti-corruption laws, even though these parties are not always subject to"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

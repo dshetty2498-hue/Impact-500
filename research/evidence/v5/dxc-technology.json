@@ -1,0 +1,26 @@
+{
+  "companySlug": "dxc-technology",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1688568/000168856826000022/dxc-20260331.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1688568/000168856826000022/dxc-20260331.htm",
+      "sha256": "09cc76813cc0cacccf28b3446247f916b2e728a7d80d4e1384bc0b84dac91be8",
+      "accessedOn": "2026-12-22",
+      "characters": 454735,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ate Governance Committee) and code of ethics entitled \"Code of Conduct\" are also available on our website. The information on"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

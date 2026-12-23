@@ -1,0 +1,48 @@
+{
+  "companySlug": "nvidia",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+      "resolvedUrl": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+      "sha256": "7a318d8a8f19a7ab07bed2f02437c8c9e408a61e629b0c91784cc1e6c9e4502a",
+      "accessedOn": "2026-12-22",
+      "characters": 113123,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "els makes We are investing in energy innovators across volunteer hours to support more than 11,000 weather AI accessible worldwide,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ss the framework recommended by the OECD. with the RBA Code of Conduct. region, promote transparency, and bolster these suppliers"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Sustainable Development Goals auditors engaged for the limited assurance cadence of our open AI model platforms, (UN SDGs). These topics"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "sha256": "92da0d69d783ecff319d5889ceaedec8c7bb278beb9e190b78bd44282e287a26",
+      "accessedOn": "2026-12-22",
+      "characters": 360422,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "nt, taxes, import and export requirements and tariffs, anti-corruption, business acquisitions, foreign exchange controls and cash repatriation restrictions, data privacy"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "5(e) under the Exchange Act) were effective to provide reasonable assurance that the information we are required to disclose in"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

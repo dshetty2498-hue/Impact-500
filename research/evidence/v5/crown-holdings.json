@@ -1,0 +1,39 @@
+{
+  "companySlug": "crown-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026012904/cck-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026012904/cck-20251231.htm",
+      "sha256": "9f3b211161ac045418ddfca7ce5c646d5f6092479aa094dfe1fe5317a245c7bd",
+      "accessedOn": "2026-12-22",
+      "characters": 421268,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "levate its commitments to community engagement through volunteer opportunities and a charitable giving program, which donates to various non-profit organizations"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "and Ethics (the \"Code\") outlining policies related to anti-corruption, fair trade, protection of confidential information, and environmental, health, and safety"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "VIE, the Company determines whether it is the primary beneficiary and therefore, should consolidate the VIE. If an entity is"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.crowncork.com/sites/default/files/2026-10/CrownSustReport25_v_0.pdf",
+      "error": "HTTPSConnectionPool(host='www.crowncork.com', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

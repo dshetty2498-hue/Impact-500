@@ -1,0 +1,26 @@
+{
+  "companySlug": "lam-research",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+      "sha256": "2bc987d19ee26a95d92a4be32efc9d32d35aebfa02faf8b6e6c40985ab149d0e",
+      "accessedOn": "2026-12-22",
+      "characters": 374298,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "sures, corporate governance, data protection, privacy, anti-corruption, such as the Foreign Corrupt Practices Act and other local laws prohibiting corrupt"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "over the duration of the program when the Company has reasonable assurance that it will comply with the conditions under"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

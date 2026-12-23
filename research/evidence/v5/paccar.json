@@ -1,0 +1,30 @@
+{
+  "companySlug": "paccar",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/pcar-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/pcar-20251231.htm",
+      "sha256": "1b4b84a5cd1fbd425c094d6d4e26d2761f428ef7e7ca9c640c6edda599881b2e",
+      "accessedOn": "2026-12-22",
+      "characters": 346834,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ations are subject to extensive trade, competition and anti-corruption laws and regulations that could impose significant compliance costs. 11 Environmental"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "l of the board. As a result, PACCAR is not the primary beneficiary and the Company uses the equity method"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s attached to the incentive have been met and there is reasonable assurance of the receipt. Government incentives are recorded"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

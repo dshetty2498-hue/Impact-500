@@ -1,0 +1,26 @@
+{
+  "companySlug": "molson-coors-beverage",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/24545/000002454526000006/tap-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/24545/000002454526000006/tap-20251231.htm",
+      "sha256": "82e08648a34d07e96874d58c1b22ed5213e0da0f101b23333ab87739ac566029",
+      "accessedOn": "2026-12-22",
+      "characters": 598005,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "2025-12-31 0000024545 tap:VariableInterestEntityPrimaryBeneficiaryRMMCRMBCMember 2025-12-31 0000024545 tap:VariableInterestEntityPrimaryBeneficiaryRMMCRMBCMember 2024-12-31 0000024545 tap:BRIBDLM"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

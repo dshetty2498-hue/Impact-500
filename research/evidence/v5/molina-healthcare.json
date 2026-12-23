@@ -1,0 +1,30 @@
+{
+  "companySlug": "molina-healthcare",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh-20251231.htm",
+      "sha256": "f8cec0ccc0402498a7b75585a335aa8eb3fd75046f290b2d8456f5b7f4b555a3",
+      "accessedOn": "2026-12-22",
+      "characters": 405067,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ental leave to support bonding time for new parents; \u2022 Volunteer time off that provides employees with paid time away"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ith managed care plans to provide Medicaid services to beneficiaries, seeking to increase budget predictability, constrain spending, improve access to"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

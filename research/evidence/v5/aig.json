@@ -1,0 +1,34 @@
+{
+  "companySlug": "aig",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527226000023/aig-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/5272/000000527226000023/aig-20251231.htm",
+      "sha256": "4ecc2b7d17911f90e7e5d0ca50bd3e7d0c5c3c1efa9274261da2ff57bfd2a246",
+      "accessedOn": "2026-12-22",
+      "characters": 951227,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "legal assistance plan, paid time off, 16 hours of paid volunteer time off, 2:1 matching grants for eligible charitable donations,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "o monitor for suspicious activities. U.S. and non-U.S. anti-corruption laws, such as the Foreign Corrupt Practices Act, the Foreign Extortion"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "edInvestmentsIncludingVariableInterestEntitiesPrimarilyBeneficiaryMember 2025-12-31 0000005272 aig:ConsolidatedInvestmentsIncludingVariableInterestEntitiesPrimarilyBeneficiaryMember 2024-12-31 00"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ine consists of our Internal Audit Group that provides independent assurance to AIG\u2019s Board of Directors. Our Board of Directors"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

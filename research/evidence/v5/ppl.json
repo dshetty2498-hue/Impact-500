@@ -1,0 +1,48 @@
+{
+  "companySlug": "ppl",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.pplweb.com/wp-content/uploads/2026/11/PPL-Corporation-2025-Sustainability-Report_NEW.pdf",
+      "resolvedUrl": "https://www.pplweb.com/wp-content/uploads/2026/11/PPL-Corporation-2025-Sustainability-Report_NEW.pdf",
+      "sha256": "0ef630f30d7ce897dff7eff2afd593ed6411b6dd7e4d6d84548c853aa4e766ad",
+      "accessedOn": "2026-12-22",
+      "characters": 158164,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "diverse businesses 231 193 202 COMMUNITY SUPPORT Total charitable giving in communities served, including Foundation donations (in millions $) $13.6"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "uman rights, PPL\u2019s Standards of Integrity and Supplier Code of Conduct provide a framework for operations that reflects these values"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000008/ppl-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/922224/000092222426000008/ppl-20251231.htm",
+      "sha256": "d5d5ae6d84a752b36efe92aab8a16691fe6653740c5517a9146aa0367a6f903d",
+      "accessedOn": "2026-12-22",
+      "characters": 862631,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "erating losses $ 4,281 $ 181 $ ( 181 ) 2026-2045 State charitable contributions 1 \u2014 \u2014 2026-2030 Foreign capital"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "s was sold on June 14, 2021. VEBA - Voluntary Employee Beneficiary Association, a tax-exempt trust under the Internal Revenue"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

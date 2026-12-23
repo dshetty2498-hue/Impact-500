@@ -1,0 +1,52 @@
+{
+  "companySlug": "oneok",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://edge.sitecorecloud.io/oneokinc1-oneok-prod-d654/media/Project/Sites/SUSTAINABILITY/Files/Report/ONEOK-Corporate-Sustainability-Report-2025-2026.pdf?sc_lang=en",
+      "resolvedUrl": "https://edge.sitecorecloud.io/oneokinc1-oneok-prod-d654/media/Project/Sites/SUSTAINABILITY/Files/Report/ONEOK-Corporate-Sustainability-Report-2025-2026.pdf?sc_lang=en",
+      "sha256": "6300d5063e1e0cf38e38097f3bee90bebd1c3eae5738d7bcb4dccf37e3392ffc",
+      "accessedOn": "2026-12-22",
+      "characters": 199815,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "llectively our homes, fuels transportation and enables volunteered more than 27,000 hours in support economic growth. The importance of secure,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "or developing operations-level ESH programs, processes Compliance Training: ONEOK maintains an and performance expectations operator\u2019s qualification program that aligns with"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "hird-party gas\u2011driven pneumatic devices with low-bleed limited assurance from an independent or zero-bleed devices, including all known registered public accounting"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+      "sha256": "5df18115748c3751a8287dbb82aca86d765e6f9fa45a9512a186b6ac22fcbb3f",
+      "accessedOn": "2026-12-22",
+      "characters": 552609,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "o support underrepresented community members and local charitable organizations. We conduct employee engagement surveys, typically on an annual basis. In"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0001039684 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001039684 oke:RestrictedIncentiveUnitsPerformanceUnitsMember 2025-01-01 2025-12-31 0001039684 oke:TimeVestedPh"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

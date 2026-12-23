@@ -1,0 +1,12 @@
+{
+  "companySlug": "csx",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/277948/000027794826000006/csx-20251231.htm (Caused by NameResolutionError(\"HT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

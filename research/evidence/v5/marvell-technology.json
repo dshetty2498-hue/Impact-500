@@ -1,0 +1,26 @@
+{
+  "companySlug": "marvell-technology",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+      "sha256": "eecd3c2dd74565b9192ba8518485b448ae293c3629e1aefc7553bb7ff3a21423",
+      "accessedOn": "2026-12-22",
+      "characters": 482476,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "and infringement; tax; import and export requirements; anti-corruption; foreign exchange controls and cash repatriation restrictions; conflict minerals; data privacy requirements;"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "es payable or be refunded in cash. We believe there is reasonable assurance that we will meet the conditions of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

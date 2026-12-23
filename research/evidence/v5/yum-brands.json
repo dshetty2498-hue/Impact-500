@@ -1,0 +1,30 @@
+{
+  "companySlug": "yum-brands",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/yum-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/yum-20251231.htm",
+      "sha256": "ea756e23c8f36e98de1c5c7164268924aa2f7020d42694b5e88b51e2663b64c6",
+      "accessedOn": "2026-12-22",
+      "characters": 469363,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "aws regulating foreign investment and anti-bribery and anti-corruption laws. See Item 1A \u201cRisk Factors\u201d of this Form 10-K for a"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "(\u201cVIE\u201d), is required to be consolidated by its primary beneficiary. The primary beneficiary is the entity that possesses the power"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

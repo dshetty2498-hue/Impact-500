@@ -1,0 +1,39 @@
+{
+  "companySlug": "truist-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://filecache.investorroom.com/mr5ir_truist/1139/Truist2025CorporateResponsibilityReport.pdf",
+      "resolvedUrl": "https://filecache.investorroom.com/mr5ir_truist/1139/Truist2025CorporateResponsibilityReport.pdf",
+      "sha256": "6ad13c91ab55322e5a7fc8784fe32c0f9899f363c7941f2ab329ca8fbe55c58d",
+      "accessedOn": "2026-12-22",
+      "characters": 152207,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "s. report offering data-backed evidence that strategic philanthropy It also led to a $2.5 million charitable impact that focused on"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "e Risk Management Framework and overall risk appetite. compliance training within deadlines. Comply with applicable Truist\u2019s risk appetite is defined"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "surrected Community Development in capital commitments people served in LMI NMTC transactions. Corporation\u2019s renovation of its early childhood learning center."
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ties, maintaining independent oversight, and providing independent assurance. assessment, measurement, monitoring, mitigating, and reporting of Truist has established an Enterprise"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/92230/000009223026000030/tfc-20251231.htm (Caused by NameResolutionError(\"HTT"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "goldman-sachs-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+      "sha256": "99772dbf126f5b40905182c3d0490c3be8f83af1be387aadd5dddb46909099dd",
+      "accessedOn": "2026-12-22",
+      "characters": 1283627,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "r job satisfaction. We also believe that being able to volunteer together with colleagues and support community organizations through completing"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "sanctions for certain BSA violations; and expands BSA whistleblower incentives and protections. Certain statutory provisions in the AMLA require rulemakings"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000886982 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000886982 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0000886982 us-gaap:RetainedInte"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ology Resilience Program has been developed to provide reasonable assurance of business continuity in the event of disruptions at our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

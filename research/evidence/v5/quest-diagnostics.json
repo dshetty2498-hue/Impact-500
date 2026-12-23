@@ -1,0 +1,39 @@
+{
+  "companySlug": "quest-diagnostics",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
+      "sha256": "95dacae0cdc1087c451a2f30921ff88124ee8fcbe36a8562d90f440e43ced4df",
+      "accessedOn": "2026-12-22",
+      "characters": 502864,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ticipation, through our Employee Business Networks and Matching Gift Program. All Employee Business Networks are open to all employees to"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "o qui tam claims brought by former employees or other \u201cwhistleblowers.\u201d The federal and state governments continue aggressive enforcement efforts"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "push toward value-based care for Medicare and Medicaid beneficiaries, and set goals for value-based reimbursement to be achieved. CMS has"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.questdiagnostics.com/content/dam/corporate/restricted/documents/our-company/corporate-responsibility/responsibility-report/2025-2026-TCFD-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.questdiagnostics.com', port=443): Max retries exceeded with url: /content/dam/corporate/restricted/documents/our-company/corporate-responsibility/resp"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

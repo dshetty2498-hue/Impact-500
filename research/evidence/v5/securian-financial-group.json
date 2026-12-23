@@ -1,0 +1,12 @@
+{
+  "companySlug": "securian-financial-group",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.securian.com/content/dam/doc/sf/sustainability-report_93706-9.pdf",
+      "error": "HTTPSConnectionPool(host='www.securian.com', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "citigroup",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+      "sha256": "7aa34e9c9787b4f2942353d3d2fb2933e5285363c25366ba89d275d55caecc2f",
+      "accessedOn": "2026-12-22",
+      "characters": 1507548,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nings. The Act also limited deductibility of corporate charitable contributions that do not exceed 1% of total taxable income, which"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ies, processes and controls \u2022 developing and providing compliance training to ensure employees are aware of and understand the key"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000831001 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000831001 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000831001 us-gaap:ConsumerPortfol"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "it serves as Citi\u2019s third line of defense and provides independent assurance to the Audit Committee of the Board on"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

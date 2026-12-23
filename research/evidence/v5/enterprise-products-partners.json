@@ -1,0 +1,34 @@
+{
+  "companySlug": "enterprise-products-partners",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/epd-20251231.htm",
+      "sha256": "bf46c29e3b94c5ecc4e12f2145d2998a14c1484c44206f18cca7c8c17c71721d",
+      "accessedOn": "2026-12-22",
+      "characters": 833276,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "currently serves on the board of trustees for numerous charitable organizations. Ms. Duncan Williams is the daughter of the late"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ee, each consisting entirely of independent directors. Code of Conduct and Ethics and Corporate Governance Guidelines Enterprise GP has adopted"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "nt variable interest entities where we are the primary beneficiary. If such criteria are met, we consolidate the financial statements"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "d. Our internal control system was designed to provide reasonable assurance to the management of Enterprise Products Partners L.P. and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

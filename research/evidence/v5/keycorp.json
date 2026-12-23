@@ -1,0 +1,30 @@
+{
+  "companySlug": "keycorp",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm",
+      "sha256": "3da3c77c4ed901ca36f10971a94a49219d4d6cd9c2c7a08804269fee0708ee1a",
+      "accessedOn": "2026-12-22",
+      "characters": 853948,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "KCDC: Key Community Development Corporation. KCIC: Key Community Investment Capital LLC. LCR: Liquidity coverage ratio. LGD: Loss given default. LIHTC:"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ecurringMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember us-gaap:FairValueMeasuredAtNetAssetValuePerShareMember 2025-12-31 0000091576 key:PrincipalIndirectInvestmentsMember us-gaa"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "and dispositions of the assets of KeyCorp; (2) provide reasonable assurance that transactions are recorded as necessary to permit preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

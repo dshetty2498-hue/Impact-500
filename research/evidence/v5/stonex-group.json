@@ -1,0 +1,30 @@
+{
+  "companySlug": "stonex-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/intl-20260930.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/intl-20260930.htm",
+      "sha256": "4f25df419723fcc858786beb760d6d471c127e3fb523ae8750992e6ed79340cb",
+      "accessedOn": "2026-12-22",
+      "characters": 670577,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "a \u201cCollective Giving\u201d program with a company match for charitable contributions and volunteer hours. \u2022 A global personal day off"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "n. Our operations are required to comply with specific anti-corruption and record-keeping laws and regulations applicable to companies conducting business"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

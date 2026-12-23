@@ -1,3 +1,4 @@
+import { PILLAR_PRESENTATION } from "@/lib/pillar-presentation";
 import { ProfileSectionNav } from "@/components/impact/profile-section-nav";
 import { ProfilePeerTable } from "@/components/impact/profile-peer-table";
 import { companyCount } from "@/lib/counts";
@@ -9,7 +10,7 @@ import Link from "next/link";
 import { ExecutiveAvatar, EvidenceBadge } from "@/components/impact/executive";
 import { companies, companyDetails, research } from "@/lib/data";
 import { Badge } from "@/components/ui/primitives";
-import { InteractiveLineChart, InteractiveRadarChart } from "@/components/impact/charts";
+import { InteractiveLineChart, MultiRadarChart } from "@/components/impact/charts";
 import { pageMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
 import { ProfileActions } from "@/components/impact/profile-actions";
 import { ArrowUpRight, CheckCircle2, CircleAlert, ExternalLink, FileText } from "lucide-react";
@@ -221,6 +222,23 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           {company.executiveSummary ?? company.summary}
         </p>
       </div>
+      <dl className="mt-4 flex gap-8 overflow-x-auto rounded-xl border bg-panel p-5 text-sm tabular-nums">
+        {[
+          ["Score", company.score.toFixed(1)],
+          ["Rank", `#${impactRank}`],
+          ["Industry rank", `#${industryRank}`],
+          ["Revenue", company.revenueBillions > 0 ? `$${company.revenueBillions.toFixed(1)}B` : ""],
+          ["Employees", company.employees > 0 ? company.employees.toLocaleString("en-US") : ""],
+          ["Last reviewed", company.lastReviewed],
+        ]
+          .filter(([, value]) => value)
+          .map(([label, value]) => (
+            <div key={label} className="shrink-0">
+              <dt className="text-xs text-zinc-500">{label}</dt>
+              <dd className="mt-2 font-semibold">{value}</dd>
+            </div>
+          ))}
+      </dl>
       <div className="mt-7">
         <ProfileActions name={company.name} slug={company.slug} />
       </div>
@@ -299,10 +317,23 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           />
         </div>
         <div className="surface-card">
-          <InteractiveRadarChart
+          <MultiRadarChart
             title="Pillar performance"
-            description={`${company.name} score across four responsibility pillars.`}
-            data={Object.entries(company.pillars).map(([subject, value]) => ({ subject, value }))}
+            description="Company, industry and published index averages."
+            data={pillarBenchmarks.map((item) => ({
+              subject: item.pillar,
+              company: item.company,
+              industry: item.industry,
+              index:
+                average(
+                  companies.map((peer) => peer.pillars[item.pillar as keyof typeof peer.pillars]),
+                ) ?? 0,
+            }))}
+            series={[
+              { key: "company", label: company.name, color: "#6fb6c4" },
+              { key: "industry", label: "Industry", color: "#86efac" },
+              { key: "index", label: "Index", color: "#fbbf24" },
+            ]}
           />
         </div>
       </div>
@@ -312,7 +343,14 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </h2>
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {Object.entries(company.pillars).map(([pillar, value]) => (
-            <article key={pillar} className="surface-card p-6">
+            <article
+              key={pillar}
+              className="surface-card p-6"
+              style={{
+                borderTopColor: PILLAR_PRESENTATION.find((item) => item.key === pillar)?.color,
+                borderTopWidth: 2,
+              }}
+            >
               <div className="flex items-center justify-between gap-4">
                 <h3 className="text-sm font-semibold text-slate-300">{pillar}</h3>
                 <strong className="text-2xl text-cyan">{value}</strong>
@@ -565,6 +603,39 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           })}
         </ol>
       </section>
+      {!!company.cycleHistory?.length && (
+        <section className="mt-12 overflow-x-auto rounded-xl border">
+          <table className="w-full text-left text-sm tabular-nums">
+            <caption className="p-5 text-left font-semibold">Published cycle history</caption>
+            <thead>
+              <tr>
+                {["Cycle", "Methodology", "Score", "Rank", "Grade"].map((label) => (
+                  <th scope="col" key={label} className="p-4">
+                    {label}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {company.cycleHistory.map((snapshot) => (
+                <tr key={snapshot.cycleId} className="border-t">
+                  <th scope="row" className="p-4">
+                    {researchCycles.find((cycle) => cycle.id === snapshot.cycleId)?.dateLabel ??
+                      snapshot.cycleId}
+                  </th>
+                  <td className="p-4">
+                    {researchCycles.find((cycle) => cycle.id === snapshot.cycleId)
+                      ?.methodologyVersion ?? "—"}
+                  </td>
+                  <td className="p-4">{snapshot.score.toFixed(1)}</td>
+                  <td className="p-4">#{snapshot.rank}</td>
+                  <td className="p-4">{snapshot.grade}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
       <ProfilePeerTable rows={industryMembers} selected={company.slug} />
       <section id="initiatives" className="mt-16 scroll-mt-40">
         <p className="text-xs uppercase tracking-[.18em] text-cyan">CSR initiatives</p>

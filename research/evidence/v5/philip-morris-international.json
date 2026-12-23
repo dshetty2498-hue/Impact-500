@@ -1,0 +1,40 @@
+{
+  "companySlug": "philip-morris-international",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-tnfd-report-2026.pdf",
+      "resolvedUrl": "https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-tnfd-report-2026.pdf",
+      "sha256": "1a058983cf353feb2fd41b83d6f822a2d45fc707d8998f3008256690c285fecf",
+      "accessedOn": "2026-12-22",
+      "characters": 153525,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "sk framework are available on PMI.com. charters, PMI\u2019s Code of Conduct, and PMI\u2019s Policy on Related- drivers. Climate- and nature-related"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm",
+      "sha256": "053a8e21b08409d0019a6fa33fbab2bc433d8ebbe7020b7d072a43e011bdd0c4",
+      "accessedOn": "2026-12-22",
+      "characters": 604269,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "and programs related to human capital management. Our Code of Conduct and Corporate Governance Guidelines highlight our commitment to ethical"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

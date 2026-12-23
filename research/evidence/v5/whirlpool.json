@@ -1,0 +1,39 @@
+{
+  "companySlug": "whirlpool",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000009/whr-20251231.htm",
+      "sha256": "4a20752947a13ed50a0adbc3749f77cf543058692932e4031b40980adf6d7af1",
+      "accessedOn": "2026-12-22",
+      "characters": 454198,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ting of stockholders] 10(iii)(b) Whirlpool Corporation Charitable Award Contribution and Additional Life Insurance Plan for Directors (effective April 20, 1993)"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "tment to win the right way. Additionally, our Supplier Code of Conduct formalizes the key principles under which Whirlpool\u2019s suppliers"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "rlpoolIndiaMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000106640 us-gaap:DisposalGroupDisposedOfBySaleNotDiscontinuedOperationsMember whr:WhirlpoolIndiaMember 2025-0"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ecurities Exchange Act\")) that are designed to provide reasonable assurance that information required to be disclosed in our filings under"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://cr.whirlpoolcorp.com/Whirlpool_2025_IR.pdf",
+      "error": "HTTPSConnectionPool(host='cr.whirlpoolcorp.com', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

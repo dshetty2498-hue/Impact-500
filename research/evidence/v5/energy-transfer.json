@@ -1,0 +1,26 @@
+{
+  "companySlug": "energy-transfer",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1276187/000127618726000013/et-20251231.htm",
+      "sha256": "76b7f4d29539b45658e11728a38fe1407f5d0bfbd339274ebf4ad38677a5ce9e",
+      "accessedOn": "2026-12-22",
+      "characters": 1201216,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "nd USAC. We also consolidate SunocoCorp as its primary beneficiary under the variable interest model, based on the Partnership\u2019s interests"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

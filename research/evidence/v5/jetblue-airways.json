@@ -1,0 +1,16 @@
+{
+  "companySlug": "jetblue-airways",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://cms.jetblue.com/public/dam/ui-assets/p/sustainability/2025-JetBlue-Sustainability-Report-.pdf",
+      "error": "HTTPSConnectionPool(host='cms.jetblue.com', port=443): Read timed out."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846326000007/jblu-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "cisco-systems",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+      "sha256": "619b489bf0cc0cccd84adb40e98fb138dd754a16cedac4643e5d283df9f7a2ad",
+      "accessedOn": "2026-12-22",
+      "characters": 436923,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-25 0000858877 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2026-07-25 0000858877 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-07-26 0000858877 us-gaap:SeniorNotesM"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

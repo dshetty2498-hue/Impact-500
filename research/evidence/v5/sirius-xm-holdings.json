@@ -1,0 +1,26 @@
+{
+  "companySlug": "sirius-xm-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/siri-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/siri-20251231.htm",
+      "sha256": "b7a3056e4821b22a95d65a628c235289c9b966ad021f6cab31bc911c84646b60",
+      "accessedOn": "2026-12-22",
+      "characters": 471222,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ss. How We Give Back SiriusXM Cares is the name of our philanthropic effort to promote charitable giving. SiriusXM Cares"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "atter how well designed and operated, can provide only reasonable assurance of achieving the desired control objectives. An evaluation was"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

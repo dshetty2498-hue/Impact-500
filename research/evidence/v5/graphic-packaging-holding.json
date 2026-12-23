@@ -1,0 +1,48 @@
+{
+  "companySlug": "graphic-packaging-holding",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.graphicpkg.com/custom-content/uploads/2026/07/GraphicPackaging_2025_ImpactReport_Accessible.pdf",
+      "resolvedUrl": "https://www.graphicpkg.com/custom-content/uploads/2026/07/GraphicPackaging_2025_ImpactReport_Accessible.pdf",
+      "sha256": "888f1ddd090984160dac61c28593ab7de1530ec465e8f0ff41c5b7dd23fac41e",
+      "accessedOn": "2026-12-22",
+      "characters": 372928,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "to be covered by two VPPAsa >120 New patents filed $4M Community investment ~4% Reduction in Scope 1 & CO2"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "institutional knowledge held by our to include global compliance training and a broader enables new hire success by clarifying expectations"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "fairly represent sustainability performance. The 2025 Limited Assurance Statement for our energy, emissions, and water data, as well as the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1408075/000140807526000009/gpk-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1408075/000140807526000009/gpk-20251231.htm",
+      "sha256": "5fe10e03933fa21a814a0736a0d4d7e240dec5e06ef34c40792045349e4a6c5e",
+      "accessedOn": "2026-12-22",
+      "characters": 351918,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "the strategy for its community service activities and philanthropic commitments: (i) putting food on the table, (ii) preserving the environment,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

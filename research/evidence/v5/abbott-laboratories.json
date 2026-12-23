@@ -1,0 +1,26 @@
+{
+  "companySlug": "abbott-laboratories",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+      "sha256": "43b0d20c7c563661e2beec064c3600e60d213cd171548ce06d63a7347b1d1255",
+      "accessedOn": "2026-12-22",
+      "characters": 371977,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "able interest entities for which Abbott is the primary beneficiary. Intercompany transactions are eliminated in consolidation. Investments in affiliates over"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "bott\u2019s internal control system was designed to provide reasonable assurance to the company\u2019s management and board of directors regarding the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

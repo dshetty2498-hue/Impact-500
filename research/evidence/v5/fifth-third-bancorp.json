@@ -1,0 +1,12 @@
+{
+  "companySlug": "fifth-third-bancorp",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/35527/000003552726000124/fitb-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

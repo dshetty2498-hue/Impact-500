@@ -1,0 +1,52 @@
+{
+  "companySlug": "vistra",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://vistracorp.com/documents/sustainability/reporting-year/2025/Vistra-Corp-2026-CDP-Report-publish.pdf",
+      "resolvedUrl": "https://vistracorp.com/documents/sustainability/reporting-year/2025/Vistra-Corp-2026-CDP-Report-publish.pdf",
+      "sha256": "ab77273ea697713f8b11d08be0bb10fcbac715832cec6776e1ec2c965b30ea07",
+      "accessedOn": "2026-12-22",
+      "characters": 401082,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "liers are asked to sign and agree to Vistra's Supplier Code of Conduct. The supplier code of conduct expects suppliers"
+        },
+        {
+          "category": "assurance",
+          "excerpt": ".1.3) Type of verification or assurance Select from: \u2611 Limited assurance (7.9.1.4) Attach the statement Vistra GHG Review Report 2025.pdf"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+      "sha256": "5357e384f3df2f9a9e34f1ca1401a5a5e14276dbd261889811f10c8275507adb",
+      "accessedOn": "2026-12-22",
+      "characters": 798061,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": ". This investment is through both corporate giving and volunteerism. Employees have ample opportunities to give back through corporate initiatives"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s Vistra has adopted a code of ethics entitled \"Vistra Code of Conduct\" that applies to directors, officers, and employees,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ent of the Bridge Loans is guaranteed by Vistra as the beneficiary of the underlying investment tax credits expected to"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "licensees of nuclear generating facilities demonstrate reasonable assurance that funds will be available in certain minimum amounts at the end"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

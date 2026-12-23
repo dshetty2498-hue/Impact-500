@@ -1,0 +1,39 @@
+{
+  "companySlug": "cigna-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
+      "sha256": "a8d45b5129bd5243051a305e8c7a0464ea376fb88aeff432b783a3773e6d1379",
+      "accessedOn": "2026-12-22",
+      "characters": 592123,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ers, expense associated with our frozen pension plans, charitable contributions, operating severance, certain overhead and enterprise-wide project costs, and eliminations"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "e individuals have brought and may bring qui tam , or \"whistleblower,\" suits under the False Claims Act, which authorizes"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "EntitiesMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001739940 ci:OperatingResultsOfCertainNonstrategicBusinessesMember ci:StrategicOptimizationProgramMember 2025-"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.thecignagroup.com/static/www-thecignagroup-com/docs/2025-corporate-impact-report.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

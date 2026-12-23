@@ -1,0 +1,30 @@
+{
+  "companySlug": "caesars-entertainment",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089526000011/czr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1590895/000159089526000011/czr-20251231.htm",
+      "sha256": "fcf57c95a7732ac38705b66ac198894aae5155f0c5f8284bd82a87b0f0ba6d83",
+      "accessedOn": "2026-12-22",
+      "characters": 441462,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "er square foot by 5% in 2024 against a 2019 base year. Community Investment Caesars contributes to our local communities"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "VAHoldcoLLCMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember us-gaap:CorporateJointVentureMember 2025-01-01 2025-12-31 0001590895 czr:CVAHoldcoLLCMember us-gaap:VariableInterestEntity"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

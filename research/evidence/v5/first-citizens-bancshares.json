@@ -1,0 +1,30 @@
+{
+  "companySlug": "first-citizens-bancshares",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/798941/000079894126000015/fcnca-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/798941/000079894126000015/fcnca-20251231.htm",
+      "sha256": "84527ebf9225ec55ef0b30e59e001217eae4ea20419bc80d39bffc25fe57d463",
+      "accessedOn": "2026-12-22",
+      "characters": 779046,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "other time away such as holidays, parental leave, and volunteer leave; and \u2022 a comprehensive mental health and well-being offering."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ProjectsMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000798941 fcnca:InvestmentInQualifiedAffordableHousingProjectsMember us-gaap:VariableInterestEntityNotPrimaryB"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Lines Model is our internal audit team, which provides independent assurance that enterprise cybersecurity controls are designed appropriately and operating"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

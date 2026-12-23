@@ -1,0 +1,35 @@
+{
+  "companySlug": "keurig-dr-pepper",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.keurigdrpepper.com/wp-content/uploads/2026/06/impact-report.pdf",
+      "resolvedUrl": "https://www.keurigdrpepper.com/wp-content/uploads/2026/06/impact-report.pdf",
+      "sha256": "42f218e1124a82219f66067b7c2e30ced5ff3b6be9ec1b726d4b6fc0179f744d",
+      "accessedOn": "2026-12-22",
+      "characters": 130079,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "reduction in added sugar \u2022 We nearly doubled employee volunteerism and Tim Cofer elements of our strategy and laid the"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ernments play an essential role Statement and Supplier Code of Conduct. 2025 KEURIG DR PEPPER IMPACT REPORT 7 2025 Climate"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "gged in the Data Table and SASB Standards. The ERM CVS Independent Assurance Report can also be viewed on our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000016/kdp-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/1418135/000141813526000016/kdp-20251231.htm (Caused by NameResolutionError(\"H"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

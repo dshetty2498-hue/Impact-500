@@ -1,0 +1,26 @@
+{
+  "companySlug": "bj-s-wholesale-club",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
+      "sha256": "a03e74b372108d673d300fb08bf32832022d361edbb2f663096606c662a63920",
+      "accessedOn": "2026-12-22",
+      "characters": 336904,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "esting in the communities where we live and work. BJ\u2019s Charitable Foundation (the \u201cFoundation\u201d) was established with the mission to"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

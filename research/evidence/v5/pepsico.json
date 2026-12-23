@@ -1,0 +1,30 @@
+{
+  "companySlug": "pepsico",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "sha256": "02c5d838b7f29fa86be99f9f4c7133e7396375ec5be7f47bc035601ff39e420e",
+      "accessedOn": "2026-12-22",
+      "characters": 478210,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "taxes and the global tax environment; competition; and anti-corruption and data privacy, including the European Union General Data Protection Regulation."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "or 2031 through 2035. These future benefit payments to beneficiaries include payments from both funded and unfunded plans. 88 Table"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

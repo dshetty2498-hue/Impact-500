@@ -1,0 +1,30 @@
+{
+  "companySlug": "regions-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/rf-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1281761/000128176126000019/rf-20251231.htm",
+      "sha256": "94d941a8561d0c838402d83eb3d507add2e5640cdbebf8ab0ef098bb5b0d793b",
+      "accessedOn": "2026-12-22",
+      "characters": 803734,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "d regulations (collectively, fair lending laws) impose community investment and nondiscriminatory lending requirements on financial institutions. The CFPB, the DOJ"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "estmentsMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001281761 rf:TaxCreditInvestmentsMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "risk management framework to manage risks and provide reasonable assurance of the achievement of the Company\u2019s strategic objectives. The primary"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

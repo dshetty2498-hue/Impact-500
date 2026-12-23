@@ -1,0 +1,44 @@
+{
+  "companySlug": "manpowergroup",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.manpowergroup.com/-/media/project/manpowergroup/mpg-marketing/pdf/insights/2026/mpg_2026_sustainability_report.pdf?rev=b8cdf87c387b4fd7a07a49dda29676d9&hash=56BBD1FFA5DEA77D95BE80E601A1186C",
+      "resolvedUrl": "https://www.manpowergroup.com/-/media/project/manpowergroup/mpg-marketing/pdf/insights/2026/mpg_2026_sustainability_report.pdf?rev=b8cdf87c387b4fd7a07a49dda29676d9&hash=56BBD1FFA5DEA77D95BE80E601A1186C",
+      "sha256": "09cdee235703f7b753bbcbe45d867452743c914896983bdf81377b9dc8b5942a",
+      "accessedOn": "2026-12-22",
+      "characters": 71051,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "erm value creation. Risk Management Ethics & Integrity Code of Conduct & Managing risk with discipline helps protect our business,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/871763/000119312526064113/man-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/871763/000119312526064113/man-20251231.htm",
+      "sha256": "2179f862bb8a693486609418957fb334ca110133c776d6eafbefbeb51a5fe9bd",
+      "accessedOn": "2026-12-22",
+      "characters": 426572,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rnance guidelines; \u2022 our insider trading policy; \u2022 our anti-corruption policy; \u2022 the charters of the Audit, People, Culture &"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "tual or economic interests in which we are the primary beneficiary. We account for equity investments in companies over which"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "quirements and reporting timelines or fail to meet the limited assurance requirements. \u2022 Our ability to achieve our sustainability commitments"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

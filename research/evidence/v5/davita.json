@@ -1,0 +1,39 @@
+{
+  "companySlug": "davita",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
+      "sha256": "1cdf488e9d0d2157419808f0a7fae326d41ef9b3c8e58d834bb40ff06277d4b5",
+      "accessedOn": "2026-12-22",
+      "characters": 569278,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ided to patients with commercial insurance who receive charitable premium assistance (reimbursement cap). The implementation of AB 290 has been"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "reas of weakness or potential noncompliance. We have a code of conduct that each of our teammates, members of our"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000927066 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000927066 us-gaap:FairValueMeasurementsRecurringMember 2025-12-31 0000927066 us-gaap:FairValueMeasurementsRecu"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "es that these controls and procedures can provide only reasonable assurance of desired outcomes, and that estimates and judgments are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://davita.com/wp-content/uploads/sites/2/2026/05/2025-davita-community-care-report.pdf",
+      "error": "Document exceeds 25 MB retrieval limit"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "cintas",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
+      "sha256": "9531f2ead725646a6ea10c4ba76cbfd5216f0713c1565622739bf50e81e9e8a6",
+      "accessedOn": "2026-12-22",
+      "characters": 284242,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "com, each and every supplier must comply with a vendor code of conduct as a condition of doing business with"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "se systems determined to be effective can provide only reasonable assurance with respect to the consolidated financial statement preparation and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

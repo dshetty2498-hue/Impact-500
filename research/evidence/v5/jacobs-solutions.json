@@ -1,0 +1,34 @@
+{
+  "companySlug": "jacobs-solutions",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm",
+      "sha256": "1ba50ac4820c49fb50dd69e640903905a0f26c586e7b774e0d959307c44908b2",
+      "accessedOn": "2026-12-22",
+      "characters": 589700,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "r values. Through Collectively\u2120, our global giving and volunteering program, we empower employees to support causes aligned to our values,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ed operations. Our Values in Action Jacobs' ethics and code of conduct, rooted in our values, set clear standards and"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-09-27 0000052988 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember us-gaap:ConsolidatedEntitiesMember 2026-10-02 0000052988 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember us-gaap:Co"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

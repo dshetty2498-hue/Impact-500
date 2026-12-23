@@ -1,0 +1,30 @@
+{
+  "companySlug": "cbre-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1138118/000113811826000005/cbre-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1138118/000113811826000005/cbre-20251231.htm",
+      "sha256": "f8263562295d951a29c6b2d5dbd1bbb90c6186bc4864fa84b78363e952512723",
+      "accessedOn": "2026-12-22",
+      "characters": 531269,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "law and regulatory environments (including relating to anti-corruption, anti-money laundering, trade sanctions, tariffs, currency controls and other trade control laws),"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0001138118 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001138118 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0001138118 us-gaap:USTreasurySe"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "plement required new or improved controls that provide reasonable assurance of the reliability of the financial reporting and preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

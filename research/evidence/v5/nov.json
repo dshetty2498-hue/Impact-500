@@ -1,0 +1,44 @@
+{
+  "companySlug": "nov",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://assets.nov.com/NCP4N68N/at/pwhgmm67f67699zkfmmrkh7/2025_NOV_Sustainability_Report.pdf?v=20260421#view=FitH&zoom=page-width",
+      "resolvedUrl": "https://assets.nov.com/NCP4N68N/at/pwhgmm67f67699zkfmmrkh7/2025_NOV_Sustainability_Report.pdf?v=20260421#view=FitH&zoom=page-width",
+      "sha256": "4f1a0727ee7d0c7f7969c38cb60cff3b75e08b2c63243a59973805376c12ac89",
+      "accessedOn": "2026-12-22",
+      "characters": 106638,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ces Investing In Local Communities Through Good Energy Community investment is rooted in the same principles that guide our business:"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "establishes engagement. In 2025, we delivered 50,7362 compliance training sessions globally, clear expectations for employees, officers, directors, and third parties"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm",
+      "sha256": "2dc6767840f0cd2f219cfb432ee0acbf574de018255b2726f8336d29a78f06f6",
+      "accessedOn": "2026-12-22",
+      "characters": 326235,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "s implemented training programs covering the Company\u2019s Code of Conduct and Business Ethics and Harassment in the Workplace. Across NOV\u2019s"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "losure controls and procedures are designed to provide reasonable assurance that the information required to be disclosed by the Company"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

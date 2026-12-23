@@ -1,0 +1,30 @@
+{
+  "companySlug": "assurant",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm",
+      "sha256": "9f41138e4f2e802171999c052b294ec54bf28c040bd52d822d2247571ff69b41",
+      "accessedOn": "2026-12-22",
+      "characters": 663549,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ons, which vary depending on the jurisdiction, include anti-corruption laws; solvency and market conduct regulations; various privacy, insurance, tax, tariff"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "have the controlling financial interest (the \u201cprimary beneficiary\u201d) as a result of having both the power to direct the activities"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ure controls and procedures were effective and provide reasonable assurance that information we are required to disclose in our reports"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

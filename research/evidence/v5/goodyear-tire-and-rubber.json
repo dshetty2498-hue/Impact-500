@@ -1,0 +1,34 @@
+{
+  "companySlug": "goodyear-tire-and-rubber",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/42582/000162828026006708/gt-20251231.htm",
+      "sha256": "9c418d638aee6061e6a0dfac79a1e42b37ec6604df2a3502920742442574e4be",
+      "accessedOn": "2026-12-22",
+      "characters": 575052,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ge our associates to participate in our Global Week of Volunteering. Compliance and Ethics \u2014 To \u201cAct with Integrity\u201d is"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "tegrity, privacy and data protection, competition law, anti-corruption and anti-bribery, and being a compliance leader. Patents and Trademarks We own"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "terest entities if we are considered to be the primary beneficiary. Investments in companies in which we do not own"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "r financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

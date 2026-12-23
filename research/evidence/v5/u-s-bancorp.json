@@ -1,0 +1,26 @@
+{
+  "companySlug": "u-s-bancorp",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+      "sha256": "b6d53936ba94cfde2ad9ab20c25361cfd49c1cef005868a53ddbcf94edf8d61f",
+      "accessedOn": "2026-12-22",
+      "characters": 260223,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "duals, estates, foundations, business corporations and charitable organizations. Other U.S. Bancorp non-banking subsidiaries offer investment and insurance products to the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "4-12-31 0000036104 usb:VariableInterestEntityNotPrimaryBeneficiaryCommunityDevelopmentAndTaxAdvantagedInvestmentsMember 2025-12-31 0000036104 usb:VariableInterestEntityNotPrimaryBeneficiaryCommun"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

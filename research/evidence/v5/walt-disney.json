@@ -1,0 +1,30 @@
+{
+  "companySlug": "walt-disney",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+      "sha256": "62a0cac96d1c973ddb72f68091b915f72c2eae6a209409f54e38f15c86191cc7",
+      "accessedOn": "2026-12-22",
+      "characters": 484301,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "act by supporting children and communities through our philanthropic efforts, including through our support of wish granting and children\u2019s hospitals."
+        },
+        {
+          "category": "conduct",
+          "excerpt": "and other physical locations. \u2022 U.S. and international anti-corruption laws, sanction programs, trade restrictions, tariffs, anti-money laundering laws or currency"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ispositions of the assets of the Company; (ii) provide reasonable assurance that transactions are recorded as necessary to permit preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

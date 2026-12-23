@@ -1,0 +1,48 @@
+{
+  "companySlug": "ovintiv",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.ovintiv.com/wp-content/uploads/2026/05/sustainability-report-full.pdf",
+      "resolvedUrl": "https://www.ovintiv.com/wp-content/uploads/2026/05/sustainability-report-full.pdf",
+      "sha256": "a85f63ffefe836b9d4ee54a85589128ea3a303d01ab90b51aaac066ad509c63b",
+      "accessedOn": "2026-12-22",
+      "characters": 180328,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "2 Waste Management 46 Social 48 Community Relations 50 Community Investment 52 Indigenous Relations 56 Our People and Culture 60"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "hare our high safety standards. We maintain a Supplier Code of Conduct as well as a Service Provider Expectations Manual"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+      "sha256": "8a921b8e37efee297707b0d303617a9a644fe0b555a547eda99c23a5a0ba6eb8",
+      "accessedOn": "2026-12-22",
+      "characters": 568483,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "iv has adopted a code of ethics entitled the \u201cBusiness Code of Conduct\u201d (the \u201cCode of Ethics\u201d), that applies to"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "variable interests in VMLP. Ovintiv is not the primary beneficiary as the Company does not have the power to direct"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "g. The internal control system was designed to provide reasonable assurance to the Company\u2019s Management regarding the preparation and presentation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

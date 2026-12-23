@@ -1,0 +1,30 @@
+{
+  "companySlug": "oscar-health",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000011/oscr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000011/oscr-20251231.htm",
+      "sha256": "d624ce00a71c8331bc1544a385297882229160a40819ddfe62baacc77be5064a",
+      "accessedOn": "2026-12-22",
+      "characters": 529793,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "can be brought by private individuals (for example, a \u201cwhistleblower,\u201d such as a disgruntled current or former competitor, member, or"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "tantially completed the unwinding-related renewals for beneficiaries enrolled in Medicaid or the Children's Health Insurance Program (\u201cCHIP\u201d). We believe these"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

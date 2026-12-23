@@ -1,0 +1,30 @@
+{
+  "companySlug": "deere",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+      "sha256": "7e819a61a5613b257abc6df205f8974f4e502d1d8cd493bac144fda734403683",
+      "accessedOn": "2026-12-22",
+      "characters": 529127,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "a range of trade, antitrust, product, anti-bribery and anti-corruption, data protection and privacy, foreign exchange, tax, labor and employment, environmental,"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-02 0000315189 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember de:BancoJohnDeereSaMember us-gaap:OtherAssets 2026-11-01 0000315189 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMem"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "g. Our internal control system was designed to provide reasonable assurance regarding the preparation and fair presentation of published financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

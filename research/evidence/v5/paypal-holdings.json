@@ -1,0 +1,34 @@
+{
+  "companySlug": "paypal-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm",
+      "sha256": "0842775a16938a4daf76e8c737d6ab1b03b90e507a3c6d05e944500e0d7b4017",
+      "accessedOn": "2026-12-22",
+      "characters": 535720,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": ", labor and employment, commercial disputes, services, charitable fundraising, contract disputes, escheatment of unclaimed or abandoned property, product liability, use"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "s to increased regulatory scrutiny and business costs. Anti-corruption. PayPal is subject to applicable anti-corruption laws, such as the U.S."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0001633917 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0001633917 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0001633917 pypl:RevolvingCredit"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ed detailed policies and control procedures to provide reasonable assurance that the methods used to make estimates and assumptions are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

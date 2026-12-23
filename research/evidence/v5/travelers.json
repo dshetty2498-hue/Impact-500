@@ -1,0 +1,34 @@
+{
+  "companySlug": "travelers",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm",
+      "sha256": "5439a629bfcaf5384c1a7229293b85f950ce7539b0f8d7e3da4eedd64d66b5ec",
+      "accessedOn": "2026-12-22",
+      "characters": 944186,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "A corporate discount program; and \u2022 Paid time off for volunteering. Board Oversight of Human Capital Management The Company\u2019s Board"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "nternally. In addition, the Company maintains a formal Whistleblowing and Non-Retaliation Policy that prohibits retaliation against, or discipline of, an"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "dual returns, or both, is considered to be the primary beneficiary of the VIE and is required to consolidate the"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "atter how well designed and operated, can provide only reasonable assurance that the control system\u2019s objectives will be met. If"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

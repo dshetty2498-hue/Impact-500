@@ -1,0 +1,30 @@
+{
+  "companySlug": "charter-communications",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/chtr-20251231.htm",
+      "sha256": "c1a86bb3c63bb872249561f0ca8aaa198610d8c70fbcd9795653b2adcf3778c2",
+      "accessedOn": "2026-12-22",
+      "characters": 523166,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "eservation Foundation and the John C. Malone June 2003 Charitable Unitrust (incorporated by reference to Exhibit 10.1 to the Current"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "nterest entities (\u201cVIEs\u201d) where Charter is the primary beneficiary. The Company consolidates based upon evaluation of the Company\u2019s power, through"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "sure controls and procedures were effective to provide reasonable assurances that information required to be disclosed in the reports we"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

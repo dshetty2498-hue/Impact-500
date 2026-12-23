@@ -1,0 +1,39 @@
+{
+  "companySlug": "fox",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.foxcorporation.com/#CSR-Report",
+      "resolvedUrl": "https://www.foxcorporation.com/#CSR-Report",
+      "sha256": "312f2e9afbf856037d7feb5b26ad101bf6f3c44a49a59894118db3a9aac1d7d8",
+      "accessedOn": "2026-12-22",
+      "characters": 1911,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+      "sha256": "dc004a13c71bc82234fdd06a21c010da0cb9828431cdeee8c8db388861e7b82f",
+      "accessedOn": "2026-12-22",
+      "characters": 423597,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "term disability, basic long-term disability insurance, charitable gift matching, and an employee assistance program that offers onsite counseling in our"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "terest entities and whether the Company is the primary beneficiary. Consolidation is required if both of these criteria are met."
+        },
+        {
+          "category": "assurance",
+          "excerpt": "spositions of the assets of Fox Corporation; \u2022 provide reasonable assurance that transactions are recorded as necessary to permit preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

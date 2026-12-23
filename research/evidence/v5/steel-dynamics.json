@@ -1,0 +1,22 @@
+{
+  "companySlug": "steel-dynamics",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926021395/stld-20251231x10k.htm",
+      "sha256": "fbd6dd53cc8178af8345c81b4c2f8e457a7c84eb978152a87b9ad92aceb7c414",
+      "accessedOn": "2026-12-22",
+      "characters": 328132,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "internal control systems which are intended to provide reasonable assurance that assets are safeguarded against loss from unauthorized use or"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

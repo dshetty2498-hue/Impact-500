@@ -1,0 +1,26 @@
+{
+  "companySlug": "lpl-financial-holdings",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm",
+      "sha256": "a947a803f499c7e7b91285dc85c0ab8c0b372cea499ae8c0920110fe427d49fe",
+      "accessedOn": "2026-12-22",
+      "characters": 528629,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "tances, where possible. In addition, the LPL Financial Charitable Foundation continues to support the LPL Care Fund, an employee-to-employee relief"
+        },
+        {
+          "category": "assurance",
+          "excerpt": ": This is the internal audit function, which provides independent assurance. They assess the effectiveness of our risk management and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

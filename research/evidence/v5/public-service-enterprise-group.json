@@ -1,0 +1,30 @@
+{
+  "companySlug": "public-service-enterprise-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/788784/000119312526077446/peg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/788784/000119312526077446/peg-20251231.htm",
+      "sha256": "7218209b39d27c9fd75e72cfc9feee2f54f72037c6530917e53ec62ff736d5a4",
+      "accessedOn": "2026-12-22",
+      "characters": 685095,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ssible to all employees, including community outreach, volunteerism, mentorship, recognition and professional development. To determine if we are being responsive"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000788784 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000788784 us-gaap:FairValueInputsLevel2Member peg:RabbiTrustMember us-gaap:OtherDebtSecuritiesMember 2025-12-3"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "licensees of nuclear generating facilities demonstrate reasonable assurance that funds will be available to decommission a nuclear facility at the"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,31 @@
+{
+  "companySlug": "colgate-palmolive",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/cl-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/cl-20251231.htm",
+      "sha256": "9f784ffa93febabcb0455872a7b9e032bc993de55be57b77937c9388efc6ee54",
+      "accessedOn": "2026-12-22",
+      "characters": 378671,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "and local levels and comparable authorities overseas. Anti-Corruption, Anti-Bribery, Commercial Bribery and Competition : We are subject to anti-corruption laws"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.colgateinvestors.co.in/esg-report",
+      "error": "HTTPSConnectionPool(host='www.colgateinvestors.co.in', port=443): Max retries exceeded with url: /esg-report (Caused by NameResolutionError(\"HTTPSConnection(host='www.colgateinvest"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "pfizer",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+      "sha256": "91f354d3ef568e92889129f6f1c48c339429eb4ed9d0a351ff40533c1d3fb977",
+      "accessedOn": "2026-12-22",
+      "characters": 742216,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "(a) ( 71 ) ( 0.9 ) Non-taxable or non-deductible items Charitable contributions ( 99 ) ( 1.3 ) Compensation"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "e Item 1A. Risk Factors \u2014 Managed Care Trends section. Anti-Corruption. The FCPA prohibits U.S. corporations and their representatives from"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "n 2025, added a maximum out-of-pocket cap for Medicare beneficiaries (set at $2,100 for 2026), and created a new program,"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

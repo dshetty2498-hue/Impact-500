@@ -1,0 +1,16 @@
+{
+  "companySlug": "exelon",
+  "status": "retrieval blocked",
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report",
+      "error": "HTTPSConnectionPool(host='www.exeloncorp.com', port=443): Max retries exceeded with url: /sustainability/interactive-sustainability-report (Caused by NameResolutionError(\"HTTPSConn"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109357/000110935726000018/exc-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out."
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

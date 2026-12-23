@@ -1,0 +1,26 @@
+{
+  "companySlug": "ecolab",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm",
+      "sha256": "5e4623aa40af87a7b543c0d8c3d9232917f0ed2f0b9743559d3faca345ddc5ec",
+      "accessedOn": "2026-12-22",
+      "characters": 521899,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "Board's Corporate Governance Principles; and (iii) our Code of Conduct. \u200b We include our website addresses throughout this report for"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,43 @@
+{
+  "companySlug": "alphabet",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "resolvedUrl": "https://sustainability.google/reports/google-2026-environmental-report/",
+      "sha256": "696d32dd3c73f5e57b439da5bbbef8e4091835e9b5ded1bb9fd41c509a96fe84",
+      "accessedOn": "2026-12-22",
+      "characters": 1157,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "sha256": "0bfc94a11d948e14535051f5e2943faec598e1b5226c7a85dab9ba7f2fd27232",
+      "accessedOn": "2026-12-22",
+      "characters": 384058,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "general AI models; \u2022 corporate initiatives such as our philanthropic activities; and \u2022 corporate shared costs such as certain finance,"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ly, and review their compliance with Google\u2019s Supplier Code of Conduct. Government Regulation We are subject to numerous United States"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "sCollateralMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0001652044 us-gaap:AssetPledgedAsCollateralMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-1"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

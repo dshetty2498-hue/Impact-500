@@ -1,0 +1,35 @@
+{
+  "companySlug": "comfort-systems-usa",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926017530/fix-20251231x10k.htm",
+      "sha256": "fa425be4c70a843b13ae31760de4a9acb7ca0e66fae296ba4360807b4bbc9c32",
+      "accessedOn": "2026-12-22",
+      "characters": 355647,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "collaborative. These values set the foundation for our Code of Conduct, which applies to all employees, officers, and directors of"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "amounts they are disbursing on our behalf, such as to beneficiaries under our self-funded insurance programs. We have also occasionally"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "directors, management, and other personnel to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://comfortsystemsusa.com/wp-content/uploads/2025_Comfort_Systems_USA_Sustainability_Report.pdf",
+      "error": "403 Client Error: Forbidden for url: https://comfortsystemsusa.com/wp-content/uploads/2025_Comfort_Systems_USA_Sustainability_Report.pdf"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

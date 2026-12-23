@@ -1,0 +1,30 @@
+{
+  "companySlug": "cincinnati-financial",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
+      "sha256": "a171bc9ca855fca8be1c634682b9c110e7440670211fd60f89a4a89a692e84aa",
+      "accessedOn": "2026-12-22",
+      "characters": 687271,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "of open communications and fundamental respect for our Code of Conduct, continue to help us manage risks on an ongoing"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "igned with the bank as the policy owner and the policy beneficiary. We legally segregate and record as separate accounts"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "aining adequate internal controls, designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

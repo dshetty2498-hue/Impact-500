@@ -1,0 +1,30 @@
+{
+  "companySlug": "northern-trust",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000016/ntrs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000016/ntrs-20251231.htm",
+      "sha256": "3b9d62c196330d7507501d3386c68d31bfa91e25ec82ab68be925d3fc8efa710",
+      "accessedOn": "2026-12-22",
+      "characters": 857561,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "nt provides trust, investment management, custody, and philanthropic services; financial consulting; guardianship and estate administration; family business consulting; family financial"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-31 0000073124 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000073124 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0000073124 ntrs:AffordableHousi"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "e. Audit Services, the third line of defense, provides independent assurance as to the effectiveness of the integrated risk framework."
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

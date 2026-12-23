@@ -1,0 +1,30 @@
+{
+  "companySlug": "c-h-robinson-worldwide",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1043277/000104327726000009/chrw-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1043277/000104327726000009/chrw-20251231.htm",
+      "sha256": "4eed3e8b7d21d65713c35329553a2185ffc241903ab60fb25cb4daa3a122e05f",
+      "accessedOn": "2026-12-22",
+      "characters": 331762,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "aster relief and humanitarian aid, and employee-driven philanthropy to support the organizations our people care about most. Environmental Sustainability We"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "we are subject to and maintain compliance with various anti-corruption and anti-bribery statutes such as the U.S. Foreign Corrupt Practices"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,30 @@
+{
+  "companySlug": "td-synnex",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026003598/snx-20251130.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1177394/000162828026003598/snx-20251130.htm",
+      "sha256": "060b18b52bd40bca8111b590e5ebdc5f70f319f568af8da417c589de0158331d",
+      "accessedOn": "2026-12-22",
+      "characters": 401559,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "ebsite is not a part of this Report. We have adopted a code of conduct applicable to our co-workers including"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "riable interest entities if the Company is the primary beneficiary. All intercompany accounts and transactions have been eliminated. Investments in"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

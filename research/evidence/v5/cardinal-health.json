@@ -1,0 +1,30 @@
+{
+  "companySlug": "cardinal-health",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000038/cah-20260630.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000038/cah-20260630.htm",
+      "sha256": "e84e7dd0d3605caf8a7e0d15d2e982962dcab69d75f999d7465c492cb833c843",
+      "accessedOn": "2026-12-22",
+      "characters": 423550,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "mpliance with laws such as healthcare fraud and abuse, anti-corruption, or anti-bribery laws. When we become aware of such possible"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-06-30 0000721371 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-06-30 0000721371 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-06-30 0000721371 cah:August2023Member us"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ocedures were effective as of June 30, 2026 to provide reasonable assurance that information required to be disclosed in our"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

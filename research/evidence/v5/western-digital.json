@@ -1,0 +1,30 @@
+{
+  "companySlug": "western-digital",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm",
+      "sha256": "47b13145bbcf9ed55f3f69927ad4dfda1047743982d6a1263df0c602ab14476d",
+      "accessedOn": "2026-12-22",
+      "characters": 393407,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "tive year. Our employees also regularly participate in philanthropy to support the communities in which they work and live. In"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "pics, publish guidance on ethical issues in our Global Code of Conduct and support the reporting of concerns through global"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

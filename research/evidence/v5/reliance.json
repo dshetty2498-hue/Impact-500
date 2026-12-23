@@ -1,0 +1,30 @@
+{
+  "companySlug": "reliance",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/861884/000110465926020651/rs-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/861884/000110465926020651/rs-20251231x10k.htm",
+      "sha256": "1bee7a0f397715b6f540abb6cadd14e6bfa803a2c49e1dcc71c68f8e25e92cd5",
+      "accessedOn": "2026-12-22",
+      "characters": 286340,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "have developed and implemented company-wide export and anti-corruption policies designed to provide our employees with clear statements of our compliance"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": ", Earle M. Jorgensen Company (\u201cEMJ\u201d), is the owner and beneficiary of life insurance policies on certain former and current"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

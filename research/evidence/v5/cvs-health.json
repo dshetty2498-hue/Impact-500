@@ -1,0 +1,34 @@
+{
+  "companySlug": "cvs-health",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+      "sha256": "6ed439094bef633a43a4f0b3773b55d1579f91bded6be75d964a1607b4fd8384",
+      "accessedOn": "2026-12-22",
+      "characters": 849592,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "g needs locally. Our colleagues amplify impact through volunteerism and collaboration in communities where we live and work. Healthy Planet"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ms laws permit private individuals to file qui tam or \u201cwhistleblower\u201d lawsuits on behalf of the federal or state government."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "2023-12-31 0000064803 cvs:VariableInterestEntityPrimaryBeneficiaryRedOakSourcingLLCMember 2014-01-01 2014-12-31 0000064803 cvs:VariableInterestEntityPrimaryBeneficiaryRedOakSourcingLLCMember 2021"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether effective internal control over financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

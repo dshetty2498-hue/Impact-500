@@ -1,0 +1,27 @@
+{
+  "companySlug": "dollar-general",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/documents/ServingOthersReportFY25_MasterFinaUpdated.pdf",
+      "resolvedUrl": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/documents/ServingOthersReportFY25_MasterFinaUpdated.pdf",
+      "sha256": "9a3535682eef2fa8282cdbdbf61161b046236d552b9f1ffea6fda668b5077aa1",
+      "accessedOn": "2026-12-22",
+      "characters": 79441,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ment trainings deliver three to five team outings, and volunteer activities. life\u2019s most challenging moments, such as Reimbursement: Employees are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Max retries exceeded with url: /Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm (Caused by NameResolutionError(\""
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

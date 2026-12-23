@@ -1,0 +1,31 @@
+{
+  "companySlug": "danaher",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://filecache.investorroom.com/mr5ir_danaher/995/Danaher_2026_Sustainability_Report_FINAL.pdf",
+      "resolvedUrl": "https://filecache.investorroom.com/mr5ir_danaher/995/Danaher_2026_Sustainability_Report_FINAL.pdf",
+      "sha256": "1e300ec73d4b3a714258f85cc8b6b14f49687281341b7d9c558ce4240fe9e52c",
+      "accessedOn": "2026-12-22",
+      "characters": 108726,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "izations to drive impact across the world. Through our volunteerism programs, Danaher associates share their time and talent outside of"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "following policies: include the following: \u2022 \u0007Supplier Code of Conduct: Sets forth the requirements and \u2022 \u0007All Tier 1 direct"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

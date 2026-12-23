@@ -1,0 +1,56 @@
+{
+  "companySlug": "williams",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.williams.com/wp-content/uploads/sites/14/2026/07/Williams-2025-Sustainability-Report-Final-8-25-2026.pdf",
+      "resolvedUrl": "https://www.williams.com/wp-content/uploads/sites/14/2026/07/Williams-2025-Sustainability-Report-Final-8-25-2026.pdf",
+      "sha256": "b1d8b86f9dbe3f397777c29b812951d9864e47bddad4da8c9e601cb148a10a93",
+      "accessedOn": "2026-12-22",
+      "characters": 422062,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ersity & Land Use 45 Stakeholder Relations 79 Water 49 Community Investment 82 Waste & Resource Efficiency 50 Economic Impacts"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "tline vendor, NAVEX, to streamline the acknowledge our Code of Conduct for Suppliers Collaborative Courageous and Contractors, which we updated"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "bility. offer accountability for breaches of our Code. beneficiary\u2019s judgment, as outlined in the Code. or facilitate unethical or illegal"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ent indices for GRI, SASB and TCFD and our Independent Limited Assurance Statement. I N TH IS S E C"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm",
+      "sha256": "55a209c087f69581b8b1d72e7f44f51691386994cef5ceb647dbd22de1d0b8d0",
+      "accessedOn": "2026-12-22",
+      "characters": 755476,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "strengthening the communities where we operate through philanthropy and volunteerism. Williams supports Science, Technology, Engineering, and Math education initiatives, community"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "NortheastJVMember us-gaap:VariableInterestEntityPrimaryBeneficiaryMember wmb:WilliamsCompaniesIncMember wmb:NortheastGPMember 2025-01-01 2025-12-31 0000107263 wmb:CardinalGasServicesLLCMember us-"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

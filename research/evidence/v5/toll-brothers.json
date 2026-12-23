@@ -1,0 +1,30 @@
+{
+  "companySlug": "toll-brothers",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/tol-20261031.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/tol-20261031.htm",
+      "sha256": "2151d4f1f013c1a73b4cac7fb44783cf16ef48adac982d09dc33a7be3ee84fc2",
+      "accessedOn": "2026-12-22",
+      "characters": 447438,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "n the workplace. All of our employees must adhere to a code of conduct that sets standards for appropriate behavior"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-10-31 0000794170 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-10-31 0000794170 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-10-31 0000794170 us-gaap:HomeBuildingMem"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "losure controls and procedures are designed to provide reasonable assurance of achieving their objectives. Our Chief Executive Officer and Chief"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

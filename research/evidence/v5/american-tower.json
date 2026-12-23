@@ -1,0 +1,26 @@
+{
+  "companySlug": "american-tower",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000035/amt-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000035/amt-20251231.htm",
+      "sha256": "02af8498da936a28ea9943da6ea387cd62b7f57cf603dc94b8e6ee3c2aeb7e78",
+      "accessedOn": "2026-12-22",
+      "characters": 613238,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "itten Code of Ethics and Business Conduct Policy (the \u201cCode of Conduct\u201d) that applies to all of our employees and"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ct. Our internal control system is designed to provide reasonable assurance to our management and our Board regarding the preparation"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

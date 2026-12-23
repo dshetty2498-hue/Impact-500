@@ -1,0 +1,26 @@
+{
+  "companySlug": "republic-services",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000094/rsg-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1060391/000106039126000094/rsg-20251231.htm",
+      "sha256": "b974a3bed819f8a0ddffa5d1e069a5554e6c58930f054a612bfaea4ffe7457df",
+      "accessedOn": "2026-12-22",
+      "characters": 497467,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "crease beneficial reuse of biogas by 50% by 2030 (2) \u2022 Charitable Giving: Create sustainable neighborhoods through strong community partnerships"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

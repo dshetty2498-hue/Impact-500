@@ -1,0 +1,35 @@
+{
+  "companySlug": "exxon-mobil",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://corporate.exxonmobil.com/-/media/global/files/sustainability-report/2026/2026-acs-and-sr-executive-summary.pdf",
+      "resolvedUrl": "https://corporate.exxonmobil.com/-/media/global/files/sustainability-report/2026/2026-acs-and-sr-executive-summary.pdf",
+      "sha256": "28f5733cda48a329d761fa85d5f3e3304afe354ed935ee4eb20882308d06d758",
+      "accessedOn": "2026-12-22",
+      "characters": 64703,
+      "candidates": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm",
+      "sha256": "1aff457e4a076c83c957353eac039075d7fdd70368cf746ad89c1a65a4b1504d",
+      "accessedOn": "2026-12-22",
+      "characters": 476589,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "iable interest entities where it is deemed the primary beneficiary. They also include the Corporation\u2019s share of the undivided interest"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

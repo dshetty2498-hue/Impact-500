@@ -1,0 +1,30 @@
+{
+  "companySlug": "dell-technologies",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "sha256": "e3cde02b9c26aa71e101b679619d93b98412d390fabf2b10baaed8e28b454cf9",
+      "accessedOn": "2026-12-22",
+      "characters": 542080,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "inually improved. Additionally, we maintain a Supplier Code of Conduct and actively manage recycling processes for our returned products. 8"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-06-13 0001571996 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2026-01-30 0001571996 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-01-31 0001571996 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,48 @@
+{
+  "companySlug": "occidental-petroleum",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf?v=1792518263",
+      "resolvedUrl": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf?v=1792518263",
+      "sha256": "b22424a05ac6c67e80082eee87fb0fbd0e3db0e8b6783698035a127594c4dd31",
+      "accessedOn": "2026-12-22",
+      "characters": 182325,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "icer processing facilities for STRATOS direct \u2022 10,417 volunteer hours air capture8 Achieved Oil and Gas Methane Partnership 1 Refer"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "n Rights Policy, Code of Business Conduct and Supplier Code of Conduct. Our Operating \u2022 Corporate Governance Management System (OMS)"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "arios 55 Uncertainty in Scenario Planning 11 PEOPLE 56 Independent Assurance Statement 61 2025 Executive Engagement 12 Health and Safety"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
+      "sha256": "4b18f93a09b2896e1d912c0df3bea2e10c6fe1dbe73c315d51a7f1b9ccedd004",
+      "accessedOn": "2026-12-22",
+      "characters": 493974,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000797468 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000797468 us-gaap:DiscontinuedOperationsDisposedOfBySaleMember oxy:OxyChemMember 2025-10-01 2025-10-01 0000797"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

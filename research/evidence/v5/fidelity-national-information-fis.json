@@ -1,0 +1,31 @@
+{
+  "companySlug": "fidelity-national-information-fis",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm",
+      "sha256": "96958ebb0931f381b17bf892be27197cae4d6b9203634195d155791267afeb02",
+      "accessedOn": "2026-12-22",
+      "characters": 486611,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "the Investment Advisors Act of 1940 (the \"1940 Act\"), anti-corruption laws including the U.S. Foreign Corrupt Practices Act of 1977"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tive internal controls are necessary for us to provide reasonable assurance with respect to our financial reports and to adequately"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.fisglobal.com/-/media/fisglobal/files/PDF/report/2025-Global-Sustainability-Report.pdf",
+      "error": "HTTPSConnectionPool(host='www.fisglobal.com', port=443): Read timed out. (read timeout=5)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

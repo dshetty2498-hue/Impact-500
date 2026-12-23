@@ -1,0 +1,30 @@
+{
+  "companySlug": "omnicom-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/29989/000002998926000006/omc-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/29989/000002998926000006/omc-20251231.htm",
+      "sha256": "c158502515050043cc0dd0ee3f379ba315fb2ead45322d387985924d77dba313",
+      "accessedOn": "2026-12-22",
+      "characters": 379747,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "United States Foreign Corrupt Practices Act and other anti-corruption and anti-bribery laws and regulations. These laws and regulations are complex"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ovides annual payments to the participants or to their beneficiaries upon termination following at least seven years of service with"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,34 @@
+{
+  "companySlug": "jpmorgan-chase",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+      "sha256": "828c4ee7756e9d969a42aa4a1b18f546d05414f81259ece4e43524de54b4812e",
+      "accessedOn": "2026-12-22",
+      "characters": 1410406,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "and practices on public responsibility matters such as community investment, fair lending, sustainability, consumer practices and other public policy issues"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ules and regulations to which it is otherwise subject. Anti-Corruption: The Firm is subject to laws and regulations relating to"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000019617 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000019617 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000019617 us-gaap:PreferredStockI"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "Directors, management and other personnel, to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,365 @@
+{
+  "results": [
+    {
+      "slug": "amazon",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "microsoft",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "walmart",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "nvidia",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "citigroup",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "ford-motor",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "starbucks",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "valero-energy",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "news-corp",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "tractor-supply",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "amazon",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "microsoft",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "walmart",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "nvidia",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "citigroup",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "ford-motor",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "starbucks",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "valero-energy",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "news-corp",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "tractor-supply",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "amazon",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "microsoft",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "walmart",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "nvidia",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "citigroup",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "ford-motor",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "starbucks",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "valero-energy",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "news-corp",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "tractor-supply",
+      "width": 1280,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "amazon",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "microsoft",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "walmart",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "nvidia",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "citigroup",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "ford-motor",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "starbucks",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "valero-energy",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "news-corp",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    },
+    {
+      "slug": "tractor-supply",
+      "width": 1600,
+      "status": 200,
+      "overflow": false,
+      "peerTable": true,
+      "pillars": true,
+      "h1": 1
+    }
+  ],
+  "issues": []
+}

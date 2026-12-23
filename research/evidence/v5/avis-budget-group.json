@@ -1,0 +1,31 @@
+{
+  "companySlug": "avis-budget-group",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.avisbudgetgroup.com/content/dam/avisbudgetgroup/esg/reports-and-statements/Code-of-Conduct_rev2023_vF.pdf",
+      "resolvedUrl": "https://www.avisbudgetgroup.com/content/dam/avisbudgetgroup/esg/reports-and-statements/Code-of-Conduct_rev2023_vF.pdf",
+      "sha256": "d80e0cd806d80c2386e2029b8ffa7185a8596c0a245c2d4351f7b2f6f5f6e08e",
+      "accessedOn": "2026-12-22",
+      "characters": 86568,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "bribe can take many forms \u2013including payments, favors, charitable or political contributions, sponsorships, gifts, meals, entertainment, or travel \u2013and comply"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "Code of Conduct 2 CODE OF CONDUCT CONTENTS AVIS BUDGET GROUP CORE VALUES WE UNDERSTAND OUR RESPONSIBILITY TO OTHERS WE"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/723612/000072361226000012/car-20251231.htm",
+      "error": "HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "scoringStatus": "requires evidence review"
+}

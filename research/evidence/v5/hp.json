@@ -1,0 +1,30 @@
+{
+  "companySlug": "hp",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm",
+      "sha256": "2d8fb34c231ef2c8873aa8441f5e1d1a99db2001271fb0639359c5cea21176fd",
+      "accessedOn": "2026-12-22",
+      "characters": 467849,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "with U.S. export control and trade sanction laws, and anti-corruption and similar international trade laws, and adverse consequences for any"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "has a controlling financial interest or is the primary beneficiary. All intercompany balances and transactions have been eliminated. Use of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "aud. Even effective internal controls can provide only reasonable assurance with respect to the preparation and fair presentation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

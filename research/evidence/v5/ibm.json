@@ -1,0 +1,30 @@
+{
+  "companySlug": "ibm",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "sha256": "21a0e13d34a79bdd62518802772628699076d407dc53eb21d4383f924fc23fe5",
+      "accessedOn": "2026-12-22",
+      "characters": 211233,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "s, enforcement of IP protection laws, laws relating to anti-corruption, anti-competition regulations, and import, export and trade restrictions. Further, international"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "r plan of another employer), the participant\u2019s estate, beneficiaries or representative, as the case may be, shall have the rights"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "aud. Even effective internal controls can provide only reasonable assurance with respect to the preparation and fair presentation of financial"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

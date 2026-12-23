@@ -1,0 +1,34 @@
+{
+  "companySlug": "entergy",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/65984/000006598426000174/etr-20251231.htm",
+      "sha256": "48a6f4fbb3fff8a2e2d07d1c8895a5694e9063024b0cfa650711b06da604369a",
+      "accessedOn": "2026-12-22",
+      "characters": 2205723,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "fairs of Entergy Services 2022-2024 President, Entergy Charitable Foundation 2022-Present President and Chief Executive Officer, Nicor Gas 2020-2022 Anastasia Minor"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "ittee reviews reports on enterprise risks, ethics, and compliance training and performance, as well as regular reports on calls made"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "l be distributed to Entergy Louisiana and the LURC, as beneficiaries of the storm trust I. Specifically, 1 % of"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "controls over financial reporting designed to provide reasonable assurance regarding the preparation and fair presentation of financial statements in accordance"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

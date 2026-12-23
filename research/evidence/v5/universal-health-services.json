@@ -1,0 +1,34 @@
+{
+  "companySlug": "universal-health-services",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/352915/000119312526071676/uhs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/352915/000119312526071676/uhs-20251231.htm",
+      "sha256": "2cae43334b2ad1eaf21f1ed2da8a13915f0fc589ca714b0d01a312afb2889a42",
+      "accessedOn": "2026-12-22",
+      "characters": 663891,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "it corporations and may be supported by endowments and charitable contributions and exempt from property, sale and income taxes. Such"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "cial Officers, Corporate Governance Guidelines and our Code of Conduct, Corporate Compliance Manual and Compliance Policies and Procedures are available"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "ered and correctly coded services rendered to eligible beneficiaries by legitimate providers. The Centers for Medicare and Medicaid Services (\u201cCMS\u201d)"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ontrol over financial reporting is designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation and"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

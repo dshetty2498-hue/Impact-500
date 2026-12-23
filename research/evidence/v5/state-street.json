@@ -1,0 +1,30 @@
+{
+  "companySlug": "state-street",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000124/stt-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000124/stt-20251231.htm",
+      "sha256": "a3e74288bafa0910ddf9a915fcd7c4611c44d1c93dd6bc7fa4dbe830cefec863",
+      "accessedOn": "2026-12-22",
+      "characters": 902683,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "gn Corrupt Practices Act, but also with the applicable anti-corruption laws of other jurisdictions in which we operate. Beyond the"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-30 0000093751 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2025-12-31 0000093751 us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2024-12-31 0000093751 stt:LowIncomeHousing"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

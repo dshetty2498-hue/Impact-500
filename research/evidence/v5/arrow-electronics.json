@@ -1,0 +1,30 @@
+{
+  "companySlug": "arrow-electronics",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/7536/000110465926012765/arw-20251231x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/7536/000110465926012765/arw-20251231x10k.htm",
+      "sha256": "24528aa0edef19116fe8b3516c883f610cf36f984c4e023d5f922a55bb11842e",
+      "accessedOn": "2026-12-22",
+      "characters": 351419,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "restrictions, data and privacy protection, anti-trust, anti-corruption, anti-money laundering, environmental protection, and labor and employment practices. Additionally, as the company\u2019s"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000007536 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember us-gaap:AssetPledgedAsCollateralMember 2025-12-31 0000007536 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember us-gaa"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

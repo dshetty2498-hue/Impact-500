@@ -1,0 +1,52 @@
+{
+  "companySlug": "ge-aerospace",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.geaerospace.com/sites/default/files/2026-sustainability-report.pdf",
+      "resolvedUrl": "https://www.geaerospace.com/sites/default/files/2026-sustainability-report.pdf",
+      "sha256": "8fa7a786380c97dc34dba2ea2bb9748b984c603de3665c3e9196696ee272d16a",
+      "accessedOn": "2026-12-22",
+      "characters": 170847,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "innovations will help us work toward the In 2025, our volunteer hours increased by over 45% Christoph Pereira next generation"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "benefits Acceleration Center (STAC) 3 Sourcing \u2022 99.7% compliance training completion9 We strive to maintain ethical and responsible supply chains."
+        },
+        {
+          "category": "assurance",
+          "excerpt": "(TCFD) framework; Carbon emissions data has undergone limited assurance industry-specific standards from the Sustainability by Stantec, an external third party,"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+      "sha256": "fa172fabf62a043d4a848e6e051536a3d829da6f500eb136b8e78bd0af98dc66",
+      "accessedOn": "2026-12-22",
+      "characters": 459221,
+      "candidates": [
+        {
+          "category": "conduct",
+          "excerpt": "rity, The Spirit & The Letter, GE Aerospace\u2019s employee code of conduct, sets forth the Company\u2019s integrity and compliance standards."
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "-12-31 0000040545 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2025-12-31 0000040545 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2024-12-31 0000040545 us-gaap:VariableInteres"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "ins accounting and internal control systems to provide reasonable assurance that assets are safeguarded against loss from unauthorized use or"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

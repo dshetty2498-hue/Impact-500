@@ -1,0 +1,52 @@
+{
+  "companySlug": "viatris",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.viatris.com/-/media/project/common/viatris/csrpromo/pdfs/2025-sustainability-report.pdf",
+      "resolvedUrl": "https://www.viatris.com/-/media/project/common/viatris/csrpromo/pdfs/2025-sustainability-report.pdf",
+      "sha256": "de087ceddaab1f4d12da42ed26e46f821be3a7c0308096c3570d7a732a3ac0f0",
+      "accessedOn": "2026-12-22",
+      "characters": 385750,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ury health, climate, water and waste reduction targets philanthropy donations 2024 List Workplaces for 2025 2020 2021 2022 2023 2024"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "es related to human rights, labor, the environment and anti-corruption. 3 \ufffdntroduction Access and Global Health Our People Environment Community"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1792044/000179204426000013/vtrs-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/1792044/000179204426000013/vtrs-20251231.htm",
+      "sha256": "6b13209a5a84b91dbe0b3436a185f46b2fea753c3e992a45ede2ad6324275994",
+      "accessedOn": "2026-12-22",
+      "characters": 734225,
+      "candidates": [
+        {
+          "category": "community",
+          "excerpt": "ities. Whether through in-kind and monetary donations, volunteering time and talents, or engaging with partners to find solutions, the Company"
+        },
+        {
+          "category": "conduct",
+          "excerpt": "xtortion Prevention Act, the U.K. Bribery Act, Chinese anti-corruption laws and similar worldwide anti-corruption laws, which impose restrictions on certain"
+        },
+        {
+          "category": "outcomes",
+          "excerpt": "harmaLtdMember us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember 2023-07-01 2023-09-30 0001792044 vtrs:MapiPharmaLtdMember us-gaap:CollaborativeArrangementMember 2023-01-01 2023-12-31 000"
+        },
+        {
+          "category": "assurance",
+          "excerpt": "tive internal controls are necessary for us to provide reasonable assurance with respect to our financial reports. We spend a"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

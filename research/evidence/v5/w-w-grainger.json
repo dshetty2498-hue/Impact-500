@@ -1,0 +1,22 @@
+{
+  "companySlug": "w-w-grainger",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
+      "sha256": "d703d227b0dbd84ee826057b81d6e694714ad90cd67ddf9c9e06d0c3c63c8c7f",
+      "accessedOn": "2026-12-22",
+      "characters": 257902,
+      "candidates": [
+        {
+          "category": "assurance",
+          "excerpt": "s require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}

@@ -1,0 +1,26 @@
+{
+  "companySlug": "kroger",
+  "status": "candidates collected",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+      "resolvedUrl": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+      "sha256": "182bcf036e3aadb21e434543be19cf71c6ec8bc10b8880214e73b24b89de0c47",
+      "accessedOn": "2026-12-22",
+      "characters": 416488,
+      "candidates": [
+        {
+          "category": "outcomes",
+          "excerpt": "pension plans as it relates to our associates who are beneficiaries of these plans. These under-fundings are not our liability."
+        },
+        {
+          "category": "assurance",
+          "excerpt": "require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free"
+        }
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "errors": [],
+  "scoringStatus": "requires evidence review"
+}
