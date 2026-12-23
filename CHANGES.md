@@ -765,3 +765,7 @@ Added an alternate-source collector for the original 62 retrieval gaps, using co
 Applied shared profile features to all 500 company routes: a dedicated evidence-coverage section, expandable document records with collection dates and source fingerprints, profile skeleton loading, keyboard navigation through section links, native share/copy feedback, and company-specific strengths/watch areas. Neutral source headings distinguish documents from published scoring assessments. The source ledger is generated from the research collection and contains no duplicate scores or ranks. All 500 ledger keys match the central company dataset.
 
 The profile presentation update does not publish methodology v5 scores or declare unreviewed evidence approved. Published cycle metadata and v4.2 scores remain accurate.
+
+## Methodology v5.0 publication
+
+Published the v5.0 rubric on /methodology, including revised Ethics and Philanthropy descriptions and indicator lists, criterion weights and caps, documented conduct deductions, size-normalized giving thresholds, missing-evidence treatment and version history. Thresholds render from V5_RUBRIC to avoid conflicting copies. The page distinguishes the v5.0 rubric from the published v4.2 rankings and identifies calibration objectives as targets rather than measured results. Environmental/Financial rules and equal 25% pillar weights are retained. No v5.0 score-cycle completion claim is introduced.

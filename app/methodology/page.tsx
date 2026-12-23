@@ -1,3 +1,5 @@
+import { V5_RUBRIC } from "@/lib/methodology-v5.mjs";
+import { researchCycles } from "@/data/research-cycles";
 import { SectionTitle } from "@/components/ui/primitives";
 import { pageMetadata } from "@/lib/metadata";
 import { MethodologyFramework } from "@/components/impact/methodology-framework";
@@ -34,24 +36,26 @@ const pillarDetails = [
   ],
   [
     "Philanthropy & Community",
-    "Which needs do community programs address, who participates and what results persist beyond a grant?",
+    "Documented community investment is assessed across contribution channels, relative to company size, with additional credit for disclosed outcomes and independent verification.",
     [
-      "Local investment relative to earnings",
-      "Multi-year grants",
-      "Employee volunteer participation",
-      "Beneficiary reach",
-      "Outcomes evaluated by partners",
+      "Cash, in-kind giving and foundation grants",
+      "Employee matching and volunteer programs",
+      "Community development lending and investment",
+      "Education and workforce partnerships",
+      "Giving relative to revenue or pre-tax profit",
+      "Disclosed outcomes and independent verification",
     ],
   ],
   [
     "Ethics & Corporate Conduct",
-    "How do governance structures protect people, prevent misconduct and provide remedies when controls fail?",
+    "Credit reflects documented implementation, outcomes and verification. Policy statements receive limited credit; material conduct findings receive sourced deductions scaled by severity and recency.",
     [
-      "Board independence",
-      "Worker safety incidents",
-      "Whistleblower protections",
-      "Supplier remediation rates",
-      "Privacy breach response",
+      "Implemented controls and whistleblower remediation",
+      "Measured outcomes and independent assurance",
+      "Regulatory enforcement actions and material fines",
+      "Substantiated labor and human-rights findings",
+      "Privacy breaches with regulatory findings",
+      "Evidence coverage for each criterion",
     ],
   ],
 ] as const;
@@ -95,6 +99,123 @@ export default function Methodology() {
         }
         text="A transparent research framework for measuring the decisions behind corporate responsibility."
       />
+      <section
+        id="v5"
+        className="mt-12 scroll-mt-28 rounded-xl border bg-panel p-6 md:p-8"
+        aria-labelledby="v5-title"
+      >
+        <p className="text-xs uppercase tracking-[.18em] text-cyan">
+          Methodology v{V5_RUBRIC.version} · December 2026
+        </p>
+        <h2 id="v5-title" className="display mt-3 text-3xl">
+          Evidence, implementation and outcomes.
+        </h2>
+        <p className="mt-4 max-w-3xl text-sm leading-7 text-zinc-300">
+          Ethics now requires evidence of implementation and applies documented deductions for
+          material conduct issues. Philanthropy now credits a broader range of community investment
+          and measures giving relative to company size. Environmental and Financial Responsibility
+          retain their existing rules. Each pillar carries 25% of the overall score.
+        </p>
+        <p className="mt-4 text-sm leading-7 text-zinc-400">
+          Rubric publication: v{V5_RUBRIC.version}. Published rankings: methodology v
+          {researchCycles.find((cycle) => cycle.id === companies[0]?.publishedCycleId)
+            ?.methodologyVersion ?? "4.2"}
+          . Cycle-specific scores retain the methodology version under which they were calculated;
+          the v5.0 ranking follows completion of evidence review and publication validation.
+        </p>
+        <div className="mt-7 grid gap-8 md:grid-cols-2">
+          <article>
+            <h3 className="font-semibold text-cyan">Ethics scoring rules</h3>
+            <ul className="mt-4 space-y-2 text-sm leading-7 text-zinc-300">
+              {Object.entries(V5_RUBRIC.ethicsWeights).map(([dimension, weight]) => (
+                <li key={dimension}>
+                  {dimension}: {(weight * 100).toFixed(0)}% of the Ethics pillar.
+                </li>
+              ))}
+              <li>
+                Self-reported criterion credit is capped at {V5_RUBRIC.selfReportedCap}/100.
+                Independent verification is required for credit above that cap.
+              </li>
+              <li>
+                Without sourced implementation and outcome evidence, pillar credit is capped at{" "}
+                {V5_RUBRIC.policyOnlyCap}/100. Unverified criteria earn {V5_RUBRIC.unverified}{" "}
+                points; missing evidence does not establish misconduct.
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3 className="font-semibold text-cyan">Philanthropy scoring rules</h3>
+            <ul className="mt-4 space-y-2 text-sm leading-7 text-zinc-300">
+              {Object.entries(V5_RUBRIC.philanthropyWeights).map(([dimension, weight]) => (
+                <li key={dimension}>
+                  {dimension.replace(/([A-Z])/g, " $1")}: {(weight * 100).toFixed(0)}% of the
+                  Philanthropy pillar.
+                </li>
+              ))}
+              <li>
+                Full relative-giving credit at{" "}
+                {(V5_RUBRIC.givingRevenueFullCredit * 100).toFixed(0)}% of revenue or{" "}
+                {(V5_RUBRIC.givingPretaxProfitFullCredit * 100).toFixed(0)}% of pre-tax profit; only
+                documented ratios qualify.
+              </li>
+              <li>
+                Seven documented contribution channels share breadth credit equally. Missing
+                criteria earn {V5_RUBRIC.unverified} points.
+              </li>
+            </ul>
+          </article>
+        </div>
+        <div className="mt-7 overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <caption className="mb-3 text-left font-semibold">
+              Documented conduct deductions
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" className="py-3">
+                  Severity
+                </th>
+                <th scope="col" className="py-3">
+                  Current-period points
+                </th>
+                <th scope="col" className="py-3">
+                  Prior-period points
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {Object.entries(V5_RUBRIC.deductions).map(([severity, points]) => (
+                <tr key={severity} className="border-t">
+                  <th scope="row" className="py-3 font-medium capitalize">
+                    {severity}
+                  </th>
+                  <td>{points * V5_RUBRIC.recency.current}</td>
+                  <td>{points * V5_RUBRIC.recency.prior}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-xs leading-6 text-zinc-400">
+          Deductions require a cited finding, documented severity and evidence-period
+          classification. They are applied to the Ethics pillar, bounded to 0–100. Targets of 82.1
+          for Philanthropy and 63.7 for Ethics are calibration objectives, not published results;
+          thresholds above have not been calibrated against 500 reviewed assessments.
+        </p>
+      </section>
+      <section id="version-history" className="mt-12 scroll-mt-28 border-y py-7">
+        <h2 className="display text-3xl">Version history</h2>
+        <p className="mt-5 text-sm leading-7 text-zinc-300">
+          <strong>v5.0 · December 2026:</strong> Ethics now requires evidence of implementation and
+          applies documented deductions for material conduct issues. Philanthropy now credits a
+          broader range of community investment and measures giving relative to company size.
+        </p>
+        <p className="mt-4 text-sm leading-7 text-zinc-400">
+          <strong>v4.2 · July–August 2026:</strong> Archived methodology associated with the
+          published baseline. Historical scores and ranks remain available on company profiles and
+          research-cycle pages.
+        </p>
+      </section>
       <section
         className="mt-14 grid border-y sm:grid-cols-2 lg:grid-cols-4"
         aria-label="Research scope"
