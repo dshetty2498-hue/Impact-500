@@ -1,3 +1,4 @@
+import { applyV5Recalibration } from "@/lib/recalibration";
 import type {
   AnnualReport,
   Company,
@@ -954,12 +955,14 @@ const enrichedCompanyRecords: Company[] = currentFortuneCompanies.map((company) 
       })),
   }),
 );
-export const companyRecords: Company[] = applyResearchCyclePackages(
-  enrichedCompanyRecords,
-  publishedResearchCyclePackages,
-  currentResearchCyclePackage,
-  "2026-jul-aug",
-  "2026-08-23",
+export const companyRecords: Company[] = applyV5Recalibration(
+  applyResearchCyclePackages(
+    enrichedCompanyRecords,
+    publishedResearchCyclePackages,
+    currentResearchCyclePackage,
+    "2026-jul-aug",
+    "2026-08-23",
+  ),
 );
 export const leadershipValidationReport = validateCompanyLeadership(companyRecords);
 if (leadershipValidationReport.issues.length) {

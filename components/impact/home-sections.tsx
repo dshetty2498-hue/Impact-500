@@ -118,7 +118,10 @@ export function CompanySpotlight() {
           </div>
           <div className="col-span-2 flex items-center justify-between rounded-2xl border bg-ink/70 p-5">
             <span className="text-sm text-zinc-400">Latest research-cycle momentum</span>
-            <strong className="text-emerald-400">+{company.change}% ↗</strong>
+            <strong className="text-emerald-400">
+              {company.change > 0 ? "+" : ""}
+              {company.change} pts · v5.0 recalibration
+            </strong>
           </div>
         </div>
       </motion.div>

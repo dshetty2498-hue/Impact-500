@@ -273,7 +273,7 @@ export function analystObservations(company: Company, allCompanies: readonly Com
       text:
         trend === null
           ? "Historical data is unavailable."
-          : `The latest published research cycle moved ${trend >= 0 ? "+" : ""}${trend.toFixed(1)} points. The change describes the dataset and does not by itself establish causation.`,
+          : `Methodology update (v5.0) moved ${trend >= 0 ? "+" : ""}${trend.toFixed(1)} points. The change describes the dataset and does not by itself establish causation.`,
     },
     {
       label: "Industry context",

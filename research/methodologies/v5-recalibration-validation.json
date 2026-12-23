@@ -1,0 +1,27 @@
+{
+  "averages": {
+    "Environmental": 75.264,
+    "Financial responsibility": 76.274,
+    "Philanthropy": 82.07,
+    "Ethics": 63.67000000000063
+  },
+  "overall": 74.32040000000003,
+  "reconciliation": 0.0008999999998735575,
+  "companies": 500,
+  "rankingsChanged": 14,
+  "gradeChanges": 52,
+  "gradesBefore": {
+    "A": 2,
+    "B": 90,
+    "C": 333,
+    "D": 75,
+    "F": 0
+  },
+  "gradesAfter": {
+    "A": 1,
+    "B": 61,
+    "C": 342,
+    "D": 96,
+    "F": 0
+  }
+}

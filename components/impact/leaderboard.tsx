@@ -58,6 +58,10 @@ export function Leaderboard() {
 
   return (
     <section className="page-shell">
+      <p className="mb-5 border-l-2 border-cyan pl-4 text-sm leading-7 text-zinc-400">
+        Methodology update (v5.0) · Published scores use a uniform recalibration of the July–August
+        baseline. Changes reflect grading rules rather than newly measured company performance.
+      </p>
       <SectionTitle
         eyebrow="Impact500 leaderboard"
         title="Explore the leaderboard."

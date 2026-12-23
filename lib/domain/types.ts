@@ -10,6 +10,7 @@ export type LetterGrade = "A" | "B" | "C" | "D" | "F";
 export type ResearchCycleStatus = "updating" | "complete" | "archived";
 
 export type ResearchCycle = {
+  publicationType?: "research" | "recalibration";
   id: string;
   name: string;
   dateLabel: string;

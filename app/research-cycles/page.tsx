@@ -54,7 +54,7 @@ export default function ResearchCyclesPage() {
             value={`${currentResearchCycle.companiesReviewed}`}
           />
           <CycleMetric
-            label="Validated score updates"
+            label="Score recalculations"
             value={`${currentResearchCycle.companiesWithUpdatedScores}`}
           />
         </dl>

@@ -1,0 +1,8 @@
+{
+  "version": "5.0",
+  "cycleId": "2026-dec-v5-recalibration",
+  "publishedOn": "2026-12-22",
+  "targets": { "Philanthropy": 82.1, "Ethics": 63.7 },
+  "label": "Methodology update (v5.0)",
+  "method": "Uniform additive pillar offsets solved across the baseline universe, bounded to 0–100 and rounded to one decimal. Environmental and Financial Responsibility are unchanged. This recalibrates existing scores; it does not represent a new evidence review."
+}

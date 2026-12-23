@@ -1,3 +1,4 @@
+import recalibration from "@/data/recalibration-v5.json";
 import { V5_RUBRIC } from "@/lib/methodology-v5.mjs";
 import { researchCycles } from "@/data/research-cycles";
 import { SectionTitle } from "@/components/ui/primitives";
@@ -88,6 +89,18 @@ const steps = [
 export default function Methodology() {
   return (
     <section className="page-shell research-document">
+      <div className="mb-8 rounded-xl border bg-panel p-6 text-sm leading-7">
+        <strong className="text-cyan">Published v5.0 score recalibration</strong>
+        <p className="mt-2 text-zinc-300">{recalibration.method}</p>
+        <p className="mt-2 text-zinc-400">
+          For each revised pillar: new score = clamp(baseline score + one shared offset, 0, 100),
+          rounded to one decimal. An 80-step bisection solves the shared offsets against the full
+          500-company baseline, targeting Philanthropy {recalibration.targets.Philanthropy} and
+          Ethics {recalibration.targets.Ethics}. No company-specific adjustments are applied.
+          Clipping at the bounds may affect ties. The evidence-based criterion rubric below is a
+          separate assessment specification.
+        </p>
+      </div>
       <SectionTitle
         eyebrow="How we work"
         title={
@@ -121,7 +134,8 @@ export default function Methodology() {
           {researchCycles.find((cycle) => cycle.id === companies[0]?.publishedCycleId)
             ?.methodologyVersion ?? "4.2"}
           . Cycle-specific scores retain the methodology version under which they were calculated;
-          the v5.0 ranking follows completion of evidence review and publication validation.
+          the current v5.0 ranking is a recalibration of that baseline, while criterion-level
+          research is tracked separately.
         </p>
         <div className="mt-7 grid gap-8 md:grid-cols-2">
           <article>

@@ -159,7 +159,7 @@ export function CompanyTable({
   const exportCsv = () => {
     const escape = (value: string | number) => `"${String(value).replaceAll('"', '""')}"`;
     const content = [
-      "Rank,Company,Ticker,Exchange,Evidence Coverage,CEO,CEO Title,Founded,Industry,Headquarters,Fortune Rank,Fortune Year,Revenue ($B),Employees,Previous Score,Current Score,Score Change,Previous Rank,Current Rank,Rank Change,Previous Grade,Current Grade",
+      "Rank,Company,Ticker,Exchange,Evidence Coverage,CEO,CEO Title,Founded,Industry,Headquarters,Fortune Rank,Fortune Year,Revenue ($B),Employees,Previous Score,Current Score,Methodology update (v5.0) - Score Change,Previous Rank,Current Rank,Methodology update (v5.0) - Rank Change,Previous Grade,Current Grade",
       ...rows.map((company, index) => {
         const previous = company.cycleHistory?.at(-2);
         const current = company.cycleHistory?.at(-1);
@@ -491,6 +491,8 @@ export function CompanyTable({
                 </span>
                 {movement !== null && (
                   <small
+                    title="Methodology update (v5.0)"
+                    aria-label={`Methodology update (v5.0): rank movement ${movement}`}
                     className={
                       movement > 0
                         ? "text-emerald-400"

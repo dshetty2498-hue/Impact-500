@@ -366,7 +366,12 @@ function selectedCompanies(slug: string, config: TopicConfig) {
   if (slug === "top-100-leaders") rows = [...rows].sort(compareCompanyScores).slice(0, 100);
   if (slug === "most-improved")
     rows = rows
-      .filter((c) => (c.cycleHistory?.length ?? 0) > 1 && c.change > 0)
+      .filter(
+        (c) =>
+          (c.cycleHistory?.length ?? 0) > 1 &&
+          c.change > 0 &&
+          c.publishedCycleId !== "2026-dec-v5-recalibration",
+      )
       .sort((a, b) => b.change - a.change || compareCompanyScores(a, b))
       .slice(0, 100);
   if (config.focus && !config.patterns) {
@@ -393,7 +398,12 @@ function createPublication(
     .sort((a, b) => b.value - a.value);
   const ranked = [...cohort].sort(compareCompanyScores);
   const improved = cohort
-    .filter((c) => (c.cycleHistory?.length ?? 0) > 1 && c.change > 0)
+    .filter(
+      (c) =>
+        (c.cycleHistory?.length ?? 0) > 1 &&
+        c.change > 0 &&
+        c.publishedCycleId !== "2026-dec-v5-recalibration",
+    )
     .sort((a, b) => b.change - a.change || compareCompanyScores(a, b));
   const sourceCount = new Set(
     cohort.flatMap((company) => company.sources.map((source) => source.url)),

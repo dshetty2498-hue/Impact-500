@@ -149,7 +149,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
         </strong>
         <span className="mt-1 block text-xs leading-5 text-slate-500">
           {currentResearchCycle.status === "complete"
-            ? `Updated for Impact500 Research Cycle — ${publishedCycle.dateLabel}.`
+            ? `Methodology update (v5.0) — ${publishedCycle.dateLabel}. Uniform recalibration of existing scores; company source-review dates are retained.`
             : `Current score published in ${publishedCycle.dateLabel}. This profile remains under evidence review and will not receive a new score until validation is complete.`}
         </span>
       </div>
@@ -468,7 +468,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             {company.score >= industryAverage ? "above" : "below"} its industry average.{" "}
             {rankMovement === null
               ? "Score and rank movement remain unavailable until a second validated cycle snapshot is published."
-              : `Its score moved ${company.change >= 0 ? "+" : ""}${company.change.toFixed(1)} points and its index rank moved ${rankMovement >= 0 ? "+" : ""}${rankMovement} places from the prior cycle.`}
+              : `Methodology update (v5.0): its score moved ${company.change >= 0 ? "+" : ""}${company.change.toFixed(1)} points and its index rank moved ${rankMovement >= 0 ? "+" : ""}${rankMovement} places from the prior cycle.`}
           </p>
         </article>
       </section>

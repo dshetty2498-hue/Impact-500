@@ -1,3 +1,4 @@
+import recalibration from "@/data/recalibration-v5.json";
 import { fortune5002026 } from "@/data/fortune-500-2026.generated";
 import type { ResearchCycle } from "@/lib/domain/types";
 import { currentResearchCyclePackage } from "@/data/current-research-cycle.generated";
@@ -36,6 +37,20 @@ export const researchCycles = [
       ]
     : []),
   currentResearchCyclePackage.cycle,
+  {
+    id: recalibration.cycleId,
+    name: "December 2026 · Methodology v5.0 recalibration",
+    dateLabel: "December 2026 · Recalibration",
+    previousCycleId: "2026-jul-aug",
+    publicationType: "recalibration",
+    status: "complete",
+    companiesReviewed: 0,
+    companiesWithUpdatedScores: fortune5002026.length,
+    beganAt: recalibration.publishedOn,
+    completedAt: recalibration.publishedOn,
+    methodologyVersion: recalibration.version,
+    note: recalibration.method,
+  },
 ] as const satisfies readonly ResearchCycle[];
 
 export const currentResearchCycle = researchCycles.at(-1)!;

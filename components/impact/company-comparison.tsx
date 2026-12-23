@@ -144,7 +144,7 @@ export function CompanyComparison({ initialSelected }: { initialSelected?: strin
             ["Published overall score", ...compared.map((company) => company.score)],
             ["Published index rank", ...compared.map((company) => `#${ranks.get(company.slug)}`)],
             [
-              "Score change (last publication)",
+              "Methodology update (v5.0) · score change",
               ...compared.map((company) =>
                 (company.cycleHistory?.length ?? 0) < 2
                   ? "Single cycle"

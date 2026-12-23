@@ -91,6 +91,7 @@ export function calculateIndustryStats(
   const improved = companies
     .filter(
       (company) =>
+        company.publishedCycleId !== "2026-dec-v5-recalibration" &&
         validNumber(company.change) &&
         company.change > 0 &&
         company.historicalScores.filter((point) => validNumber(point.score)).length >= 2,

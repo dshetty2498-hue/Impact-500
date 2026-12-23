@@ -80,7 +80,7 @@ export function validateScoringEngine(
   for (const cycle of cycles.filter((item) => item.status === "complete")) {
     if (!cycle.completedAt)
       issues.push(`${cycle.id}: completed cycle is missing a completion date.`);
-    if (cycle.companiesReviewed !== companies.length) {
+    if (cycle.publicationType !== "recalibration" && cycle.companiesReviewed !== companies.length) {
       issues.push(`${cycle.id}: completed cycle does not include every company.`);
     }
   }
