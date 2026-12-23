@@ -1,12 +1,76 @@
-# Methodology v5.0 evidence audit
+# Methodology v5.0 candidate rescore
 
-Status: publication blocked; v4.2 remains the published score cycle.
+Calculated all 500 companies using the central company API and existing cycle assessment records. This snapshot is not published. 0/500 assessments pass the candidate publication flag. Existing assessment records lack criterion evidence; unverified Ethics and Philanthropy criteria receive the configured 0 points. Retrieved source documents have not been converted into reviewed criterion scores. Candidate positions are mathematical outputs, not validated assessments of current corporate performance.
 
-Assessed 500 existing cycle records; 0 are publishable. All 500 templates lack reviewed criterion evidence. Under the candidate rubric, missing Ethics and Philanthropy evidence earns 0 verified points; this is an evidence-coverage result, not a conclusion about company conduct or investment. The candidate means are therefore Ethics 0.0 and Philanthropy 0.0, versus requested calibration targets 63.7 and 82.1.
+Environmental and Financial Responsibility are preserved exactly from the current dataset. Equal pillar weights, grade thresholds, sequential ranks and Fortune-rank tie-breaking are applied consistently. No individual score was edited.
 
-Environmental and Financial Responsibility are unchanged in production. Their validated baseline has not been joined into this audit. Overall averages, 20 biggest rank movements in each direction, grade distributions and the mean reconciliation cannot be reported until a complete evidence-backed rescore is available. No new ranks or cycle-completion claims were published.
+## Averages
 
-## Candidate thresholds
+- Environmental: 75.264
+- Financial responsibility: 76.274
+- Philanthropy: 0.000
+- Ethics: 0.000
+- overall: 37.909
+
+Requested calibration targets: Philanthropy 82.1; Ethics 63.7. Evidence gaps prevent defensible calibration to these targets. Mean reconciliation difference: 0.0245 (tolerance 0.1).
+
+## Grade distribution
+
+Before: {"A":2,"B":90,"C":333,"D":75,"F":0}
+
+Candidate: {"A":0,"B":0,"C":0,"D":0,"F":500}
+
+## 20 largest upward position changes
+
+| Company | Previous | Candidate | Movement |
+|---|---:|---:|---:|
+| Estee Lauder | 363 | 49 | +314 |
+| Cleveland-Cliffs | 370 | 58 | +312 |
+| Uber Technologies | 367 | 56 | +311 |
+| UnitedHealth Group | 446 | 140 | +306 |
+| American Tower | 452 | 152 | +300 |
+| AbbVie | 429 | 130 | +299 |
+| Expedia Group | 421 | 133 | +288 |
+| GXO Logistics | 423 | 136 | +287 |
+| Public Service Enterprise Group | 383 | 98 | +285 |
+| Avery Dennison | 356 | 77 | +279 |
+| Booz Allen Hamilton Holding | 443 | 175 | +268 |
+| Aflac | 341 | 82 | +259 |
+| Nucor | 368 | 116 | +252 |
+| Ingram Micro Holding | 266 | 21 | +245 |
+| Nasdaq | 380 | 139 | +241 |
+| Halliburton | 277 | 47 | +230 |
+| Packaging Corp. of America | 329 | 100 | +229 |
+| Xylem | 389 | 161 | +228 |
+| J.B. Hunt Transport Services | 228 | 13 | +215 |
+| Wells Fargo | 318 | 103 | +215 |
+
+## 20 largest downward position changes
+
+| Company | Previous | Candidate | Movement |
+|---|---:|---:|---:|
+| Caterpillar | 71 | 389 | -318 |
+| BlackRock | 89 | 406 | -317 |
+| GE HealthCare Technologies | 103 | 413 | -310 |
+| Wayfair | 104 | 386 | -282 |
+| Molson Coors Beverage | 194 | 476 | -282 |
+| Chipotle Mexican Grill | 150 | 422 | -272 |
+| Land O’Lakes | 134 | 392 | -258 |
+| New York Life Insurance | 108 | 363 | -255 |
+| Chevron | 93 | 347 | -254 |
+| Ingersoll Rand | 119 | 373 | -254 |
+| US Foods Holding | 187 | 441 | -254 |
+| EchoStar | 31 | 277 | -246 |
+| Marriott International | 214 | 460 | -246 |
+| Casey’s General Stores | 148 | 381 | -233 |
+| ManpowerGroup | 235 | 461 | -226 |
+| Philip Morris International | 65 | 289 | -224 |
+| Palo Alto Networks | 138 | 362 | -224 |
+| Alcoa | 220 | 443 | -223 |
+| Lowe’s | 121 | 340 | -219 |
+| Ally Financial | 165 | 384 | -219 |
+
+## Rubric thresholds
 
 ```json
 {
@@ -51,12 +115,4 @@ Environmental and Financial Responsibility are unchanged in production. Their va
 }
 ```
 
-These thresholds are uncalibrated. Current-period documented conduct issues use the full severity deduction; prior-period issues use half. Only sourced issues with an explicit severity and recency enter deductions. Policy-only Ethics credit is capped at 20; self-reported observations are capped at 70. Community giving reaches full relative-giving credit at 1% of revenue or 5% of pre-tax profit. Criterion and source verification must precede publication.
-
-## Primary-source collection pass
-
-Processed 500 companies. Retrieved 499 source documents across 438 companies; 62 have no retrieved document and need alternate-source discovery or retrieval fixes. All discovery excerpts remain unreviewed. These counts describe retrieval, not validated criterion assessments. Source records, hashes, access dates and errors are retained under research/evidence/v5. Two initial company review notes are recorded separately.
-
-## Profile verification
-
-Build, lint and TypeScript checks passed for the profile changes. A browser pass loaded 10 profiles at 390, 768, 1280 and 1600 pixels (40 loads), with no page exceptions or horizontal overflow. One H1, pillar section and peer table were present on every load. Compare preselection was added subsequently and passed lint/TypeScript; the full requested cross-site interaction and numerical consistency suite remains outstanding.
+The rubric is uncalibrated. All differences are labeled Methodology update (v5.0). Baseline SHA-256: cfbc4b4bbd8b6c239c521836015c1e86ef35b08ec74f3017589543bf680539b5. Publication remains blocked until evidence and source validation pass.
