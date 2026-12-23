@@ -1,0 +1,49 @@
+{
+  "methodology": "5.0",
+  "companies": 500,
+  "publishable": 0,
+  "publicationBlocked": true,
+  "reason": "Existing assessment templates lack reviewed indicator evidence. Environmental and Financial inputs must be preserved from the validated baseline before an actual rescore.",
+  "rubric": {
+    "version": "5.0",
+    "unverified": 0,
+    "ethicsWeights": {
+      "Commitment": 0.05,
+      "Governance": 0.1,
+      "Implementation": 0.35,
+      "Outcome": 0.3,
+      "Verification": 0.2
+    },
+    "selfReportedCap": 70,
+    "policyOnlyCap": 20,
+    "deductions": {
+      "low": 5,
+      "moderate": 10,
+      "material": 20,
+      "severe": 35
+    },
+    "recency": {
+      "current": 1,
+      "prior": 0.5
+    },
+    "philanthropyWeights": {
+      "breadth": 0.3,
+      "relativeGiving": 0.4,
+      "outcomes": 0.2,
+      "verification": 0.1
+    },
+    "givingRevenueFullCredit": 0.01,
+    "givingPretaxProfitFullCredit": 0.05,
+    "communityChannels": [
+      "cash",
+      "inKind",
+      "matching",
+      "volunteering",
+      "foundation",
+      "communityInvestment",
+      "educationWorkforce"
+    ]
+  },
+  "ethicsMean": 0,
+  "philanthropyMean": 0
+}

@@ -740,3 +740,10 @@ Added Valero Energy from its official executive team page, plus reviewed Commons
 - valero-energy: R. Lane Riggs — https://www.valero.com/about/executive-team — Official leadership photo · copyright retained; Valero Energy (cropped)
 - tractor-supply: Harry A. Lawton III — https://commons.wikimedia.org/?curid=119353503 — CC BY-SA 4.0; Medenenberg11 (cropped)
 - news-corp: Robert J. Thomson — https://commons.wikimedia.org/?curid=65754136 — CC BY 4.0; Department of Foreign Affairs and Trade (cropped)
+
+## Methodology v5.0 and profile implementation
+
+- Added an isolated, versioned v5.0 scoring candidate with source-backed Ethics observations, implementation/outcome requirements, explicit verification caps, severity/recency deductions and missing-evidence rules. Community scoring supports seven contribution channels, size-normalized giving, outcomes and independent verification.
+- Kept the published v4.2 engine and historical scores intact while the v5.0 evidence audit blocks publication. RESCORE_REPORT.md records the missing inputs and uncalibrated thresholds; research/methodologies/v5-audit.json contains machine-readable results.
+- Updated the shared company profile with a compact score badge, index and industry position, percentile context, scroll-aware navigation, pillar peer comparisons, accessible meters and a sortable industry peer table with profile links and current-company highlighting.
+- Remaining scope: verified v5.0 assessments and calibration, complete indicator evidence views, full profile design requirements, cross-site movement labeling, browser/responsive QA and production publication. No claim of a completed 500-company rescore is made.

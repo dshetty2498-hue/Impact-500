@@ -1,3 +1,5 @@
+import { ProfileSectionNav } from "@/components/impact/profile-section-nav";
+import { ProfilePeerTable } from "@/components/impact/profile-peer-table";
 import { companyCount } from "@/lib/counts";
 import { publicationPath } from "@/lib/publication-metadata";
 import { compareCompanyScores } from "@/lib/scoring-engine.mjs";
@@ -6,7 +8,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ExecutiveAvatar, EvidenceBadge } from "@/components/impact/executive";
 import { companies, companyDetails, research } from "@/lib/data";
-import { Badge, Score } from "@/components/ui/primitives";
+import { Badge } from "@/components/ui/primitives";
 import { InteractiveLineChart, InteractiveRadarChart } from "@/components/impact/charts";
 import { pageMetadata, serializeJsonLd, siteUrl } from "@/lib/metadata";
 import { ProfileActions } from "@/components/impact/profile-actions";
@@ -121,7 +123,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
     ],
   };
   return (
-    <section className="page-shell">
+    <section className="page-shell tabular-nums">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
@@ -149,7 +151,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             : `Current score published in ${publishedCycle.dateLabel}. This profile remains under evidence review and will not receive a new score until validation is complete.`}
         </span>
       </div>
-      <div className="mt-8 border-y py-8 md:py-10">
+      <div className="mt-8 rounded-2xl border bg-panel p-6 md:p-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div className="flex min-w-0 items-start gap-4 md:gap-6">
             <CompanyLogo
@@ -198,7 +200,20 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           </div>
           <div className="border-l-2 border-cyan pl-6">
             <p className="text-xs uppercase tracking-wider text-zinc-400">CSR score</p>
-            <Score score={company.score} grade={company.grade} />
+            <div
+              className="mt-3 flex size-32 flex-col items-center justify-center rounded-full border-4 border-cyan/60 bg-cyan/5"
+              aria-label={`Score ${company.score} out of 100, grade ${company.grade}`}
+            >
+              <span className="display text-4xl">{company.score.toFixed(1)}</span>
+              <span className="text-sm text-cyan">Grade {company.grade}</span>
+            </div>
+            <p className="mt-3 font-semibold">
+              #{impactRank} of {companies.length}
+            </p>
+            <p className="mt-1 text-xs text-zinc-400">
+              Top {Math.max(0.1, (impactRank / companies.length) * 100).toFixed(1)}% · Industry #
+              {industryRank} of {industryMembers.length}
+            </p>
           </div>
         </div>
         <p className="mt-10 text-xs uppercase tracking-[.18em] text-cyan">Executive summary</p>
@@ -209,26 +224,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
       <div className="mt-7">
         <ProfileActions name={company.name} slug={company.slug} />
       </div>
-      <nav
-        aria-label="Company report sections"
-        className="sticky top-[4.4rem] z-20 mt-8 overflow-x-auto border-y bg-ink/95 px-1"
-      >
-        <div className="flex min-w-max gap-7 py-4 text-sm text-zinc-400">
-          {[
-            ["performance", "Performance"],
-            ["overview", "Overview"],
-            ["leadership", "Leadership"],
-            ["initiatives", "Initiatives"],
-            ["risks", "Risks"],
-            ["news", "News"],
-            ["sources", "Sources"],
-          ].map(([id, label]) => (
-            <a key={id} href={`#${id}`} className="focus-ring transition hover:text-cyan">
-              {label}
-            </a>
-          ))}
-        </div>
-      </nav>
+      <ProfileSectionNav />
       <section id="overview" className="mt-14 grid scroll-mt-40 gap-5 lg:grid-cols-[1.25fr_.75fr]">
         <article className="surface-card">
           <p className="text-xs uppercase tracking-[.18em] text-cyan">Company overview</p>
@@ -310,7 +306,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           />
         </div>
       </div>
-      <section aria-labelledby="pillar-heading" className="mt-5">
+      <section id="pillars" aria-labelledby="pillar-heading" className="mt-5 scroll-mt-40">
         <h2 id="pillar-heading" className="sr-only">
           CSR pillar scores
         </h2>
@@ -321,13 +317,45 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
                 <h3 className="text-sm font-semibold text-slate-300">{pillar}</h3>
                 <strong className="text-2xl text-cyan">{value}</strong>
               </div>
-              <div className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/10">
+              <div
+                role="meter"
+                aria-label={`${pillar} score`}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={value}
+                className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/10"
+              >
                 <span
                   className="score-fill block h-full rounded-full bg-gradient-to-r from-accent to-cyan"
                   style={{ width: `${value}%` }}
                 />
               </div>
-              <p className="mt-3 text-xs text-zinc-500">Score out of 100</p>
+              <p className="mt-3 text-xs text-zinc-400">
+                {(
+                  value -
+                  (pillarBenchmarks.find((item) => item.pillar === pillar)?.industry ?? value)
+                ).toFixed(1)}{" "}
+                vs. industry average
+              </p>
+              <p className="mt-2 text-xs text-zinc-500">
+                Industry rank #
+                {[...industryMembers]
+                  .sort(
+                    (a, b) =>
+                      b.pillars[pillar as keyof typeof b.pillars] -
+                        a.pillars[pillar as keyof typeof a.pillars] ||
+                      (a.fortuneRank ?? Infinity) - (b.fortuneRank ?? Infinity),
+                  )
+                  .findIndex((item) => item.slug === company.slug) + 1}{" "}
+                · Percentile{" "}
+                {Math.round(
+                  (companies.filter(
+                    (item) => item.pillars[pillar as keyof typeof item.pillars] < value,
+                  ).length /
+                    companies.length) *
+                    100,
+                )}
+              </p>
             </article>
           ))}
         </div>
@@ -537,6 +565,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           })}
         </ol>
       </section>
+      <ProfilePeerTable rows={industryMembers} selected={company.slug} />
       <section id="initiatives" className="mt-16 scroll-mt-40">
         <p className="text-xs uppercase tracking-[.18em] text-cyan">CSR initiatives</p>
         <h2 className="display mt-3 text-4xl">Programs under review.</h2>
